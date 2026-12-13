@@ -1,0 +1,13 @@
+## Dependency map
+
+Theorem statements count permutations of Fin N. The label at index i is the value of the permutation plus one.
+
+- Base404, DegreeFinal and UpperBulk establish the upper bound via the prime number theorem and the permanent inequality of [Carles Marín and Claude](https://github.com/karlesmarin/formalizations/blob/d241d1dc9c35f48fd2421960840abf7f45cc054e/Formalizations/Combinatorics/Permanent/Bregman.lean). See LICENSE-Bregman.
+- For the prime number theorem we reuse the PrimeNumberTheoremAnd and Architect sources in the Lean 4.36 port listed in upstreams.txt and PORTS.md. See the corresponding LICENSE files.
+- The permanent lower bound uses [RealRooted](https://github.com/PerAlexandersson/RealRooted/tree/14279cac76355092978d045675d14429baf093c5), with module names and imports flattened under PermLowerRealRooted. See LICENSE-RealRooted.
+- Flow constructs doubly stochastic weights. Ready combines the permanent inequalities with the squared weights. PairCycle bounds the mass of short cycles and Feasible converts the estimate to a counting bound by Cauchy–Schwarz.
+- Join proves the gluing step. The formal proof bounds the multiplicity by a Hamming ball around the successor permutation of the completed row. The logarithm of this factor is absorbed by the remainder term.
+- The formal short-cycle cutoff is the integer part of the ninth power of the logarithm and the packing threshold is the integer part of its twelfth power. Numerics and WeightsError check the resulting estimates.
+- The directed Hamiltonicity argument follows Lo and Patel, [Hamilton cycles in sparse robustly expanding digraphs](https://arxiv.org/abs/1507.04472), with quantitative parameters checked in HamiltonParameters and a proof of the absorber and long-factor steps in HamiltonAbs and HamiltonFactor. The Lean development handles contractions with loops.
+- The cut estimate uses [Prime Factor Oscillations](https://github.com/kimihiro64/prime-factor-oscillations/tree/5aa03e03423b7f9cee75f31798e9d68dde8c5dbf), in particular HamiltonianPrimeCuts. The port trims the imports and uses the Siegel–Walfisz estimates from Jonas Whidden's [Bombieri–Vinogradov in Lean](https://github.com/kimihiro64/bombieri-vinogradov) in the major-arc argument. See BV-CITATION.cff, BV-LICENSING.md and the bundled licences. The paper uses She's expansion estimates for the corresponding step.
+- In the formal proof the reserve has two times the integer part of N/(log N)^4 vertices. In the paper the logarithm and the numerator here use the integer part of N/2. Both choices lead to the same asymptotic formula.

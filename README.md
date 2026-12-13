@@ -5,6 +5,7 @@ Our Proof & Department of Mathematics, Imperial College London, United Kingdom
 
 - [Squares and nonsquares among powerful Smith numbers](Squares%20and%20nonsquares%20among%20powerful%20Smith%20numbers/paper.pdf) · [Lean](Squares%20and%20nonsquares%20among%20powerful%20Smith%20numbers/Lean)
 - [Embedding finite graphs in the real line at the critical distance](Embedding%20finite%20graphs%20in%20the%20real%20line%20at%20the%20critical%20distance/paper.pdf) · [Lean](Embedding%20finite%20graphs%20in%20the%20real%20line%20at%20the%20critical%20distance/Lean)
+- [Counting prime pyramids](Counting%20prime%20pyramids/paper.pdf) · [Lean](Counting%20prime%20pyramids/Lean)
 - [The largest iterated binomial coefficient](The%20largest%20iterated%20binomial%20coefficient/paper.pdf) · [Lean](The%20largest%20iterated%20binomial%20coefficient/Lean)
 - [A counterexample to Czipszer's translation conjecture](A%20counterexample%20to%20Czipszer%27s%20translation%20conjecture/paper.pdf) · [Lean](A%20counterexample%20to%20Czipszer%27s%20translation%20conjecture/Lean)
 - [Rearranging the digits of a fraction](Rearranging%20the%20digits%20of%20a%20fraction/paper.pdf) · [Lean](Rearranging%20the%20digits%20of%20a%20fraction/Lean)

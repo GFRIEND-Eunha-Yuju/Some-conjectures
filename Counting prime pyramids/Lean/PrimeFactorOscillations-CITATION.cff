@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalization, cite the repository and its mathematical sources."
+type: software
+title: "Prime Factor Oscillations"
+authors:
+  - family-names: "Whidden"
+    given-names: "Jonas"
+abstract: >-
+  Exact reversal spectra for reciprocal-smooth prime-factor laws and affine
+  prime-pair products, with a formal equivalence between late ascents and
+  recurring bounded prime gaps. Uniform coefficient comparisons yield RH
+  criteria for moving ranks, positive areas and localized signed counts.
+  Conditional fine last-ascent tracking retains its exact gap-coverage premise.
+  AI-assisted research; independent review pending.
+license: Apache-2.0
+repository-code: "https://github.com/kimihiro64/prime-factor-oscillations"
+url: "https://github.com/kimihiro64/prime-factor-oscillations"
+keywords:
+  - "Lean 4"
+  - "formalized mathematics"
+  - "analytic number theory"
+  - "prime factors"
+  - "prime gaps"

@@ -1,0 +1,102 @@
+-- Adapted imports from PerAlexandersson/RealRooted 14279cac76355092978d045675d14429baf093c5, Apache-2.0
+module
+
+public import PermLowerRealRootedMathlibAlgebraPolynomialRoots
+public import Mathlib.Algebra.Polynomial.Div
+public import Mathlib.Algebra.Polynomial.Degree.Lemmas
+public import Mathlib.Algebra.Polynomial.Splits
+public import PermLowerRealRootedMathlibAlgebraPolynomialSplits
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Data.List.Sort
+public import Mathlib.Basic.Real.Basic
+public import PermLowerRealRootedMathlibDataNatCastBasic
+import PermLowerRealRootedMathlibDataNatChooseCast
+public import PermLowerRealRootedMathlibDataListInterleave
+
+public section
+
+open Polynomial
+
+noncomputable section
+
+variable {R : Type*} [CommSemiring R] [Nontrivial R]
+
+/-- Coprime polynomials cannot vanish at the same point. -/
+theorem IsCoprime.not_isRoot_right {p q : R[X]}
+    (h : IsCoprime p q) {x : R} (hp : p.IsRoot x) :
+    ¬ q.IsRoot x := by
+  intro hq
+  have hzero := h.map (evalRingHom x)
+  change IsCoprime (p.eval x) (q.eval x) at hzero
+  rw [Polynomial.IsRoot.def.mp hp, Polynomial.IsRoot.def.mp hq] at hzero
+  simp [IsCoprime] at hzero
+
+namespace RealRooted
+
+lemma natDegree_X_add_one_pow_le (n : ℕ) :
+    ((X + 1 : ℝ[X]) ^ n).natDegree ≤ n := by
+  have hX1 : (X + 1 : ℝ[X]).natDegree ≤ 1 := by
+    rw [show (X + 1 : ℝ[X]) = X + C (1 : ℝ) by simp, Polynomial.natDegree_X_add_C]
+  simpa only [mul_one] using Polynomial.natDegree_pow_le_of_le n hX1
+
+lemma support_X_add_one_pow_eq_range (n : ℕ) :
+    ((X + 1 : ℝ[X]) ^ n).support = Finset.range (n + 1) := by
+  ext k
+  rw [mem_support_iff, coeff_X_add_one_pow, Finset.mem_range, Nat.lt_succ_iff]
+  by_cases hk : k ≤ n
+  · exact iff_of_true (Nat.cast_choose_ne_zero (R := ℝ) hk) hk
+  · have hchoose_nat : Nat.choose n k = 0 := Nat.choose_eq_zero_of_lt (Nat.lt_of_not_le hk)
+    have hchoose : (Nat.choose n k : ℝ) = 0 := by simp [hchoose_nat]
+    exact iff_of_false (fun hne => hne hchoose) hk
+
+
+/-- The product of two real-rooted polynomials is real-rooted. -/
+lemma isRealRooted_mul {p q : ℝ[X]} (hp_ne : p ≠ 0) (hp_splits : p.Splits)
+    (hq_ne : q ≠ 0) (hq_splits : q.Splits) : (p * q ≠ 0 ∧ (p * q).Splits) :=
+  ⟨mul_ne_zero hp_ne hq_ne, hp_splits.mul hq_splits⟩
+
+lemma coeff_X_sub_C_mul (r : ℝ) (q : ℝ[X]) (n : ℕ) :
+    ((X - C r) * q).coeff n =
+      (if n = 0 then 0 else q.coeff (n - 1)) - r * q.coeff n := by
+  simp only [sub_mul, coeff_sub, coeff_C_mul]
+  cases n <;> simp [coeff_X_mul]
+
+/-- A nonconstant real-rooted polynomial has a rightmost root. -/
+lemma exists_rightmost_root_of_isRealRooted
+    {p : ℝ[X]} (hp_ne : p ≠ 0) (hp_splits : p.Splits) (hdeg : 1 ≤ p.natDegree) :
+    ∃ r, p.IsRoot r ∧ ∀ s ∈ p.roots, s ≤ r := by
+  let rs := p.roots.sort (· ≤ ·)
+  have hrs_eq : (↑rs : Multiset ℝ) = p.roots := Multiset.sort_eq ..
+  have hrs_sorted : rs.Pairwise (· ≤ ·) := Multiset.pairwise_sort ..
+  have hrs_len : rs.length = p.natDegree := by
+    simp [rs, Polynomial.splits_iff_card_roots.mp hp_splits]
+  have hrs_ne : rs ≠ [] := by grind
+  refine ⟨rs.getLast hrs_ne, ?_, ?_⟩
+  · have hr_mem : rs.getLast hrs_ne ∈ rs := List.getLast_mem hrs_ne
+    have : rs.getLast hrs_ne ∈ p.roots := by simp [← hrs_eq]
+    simp_all
+  · intro s hs
+    have hs_mem : s ∈ rs := by
+      apply Multiset.mem_coe.mp
+      lia
+    exact hrs_sorted.rel_getLast hs_mem
+
+
+
+/-- Every polynomial has an upper bound for its roots. -/
+lemma exists_root_upper_bound (p : ℝ[X]) :
+    ∃ c, ∀ r ∈ p.roots, r ≤ c := by
+  let rs := p.roots.sort (· ≤ ·)
+  by_cases hrs_nil : rs = []
+  · refine ⟨0, ?_⟩
+    have hroots_nil : p.roots = 0 := by
+      simpa [rs, hrs_nil] using (Multiset.sort_eq (s := p.roots) (r := (· ≤ ·))).symm
+    simp [hroots_nil]
+  · refine ⟨rs.getLast hrs_nil, ?_⟩
+    have hrs_sorted : rs.Pairwise (· ≤ ·) := by simp [rs]
+    intro r hr
+    have hr_mem : r ∈ rs := by
+      apply Multiset.mem_coe.mp
+      simpa [rs] using hr
+    exact hrs_sorted.rel_getLast hr_mem
+end RealRooted
