@@ -1,0 +1,15 @@
+e7b466a954da1eac49062668b2d8926d1087d4b11b18f7d2f95659fd1ce41745  Base.lean
+PASS Base
+3a828e34325547175fc06adc782c2195d66c167f14419ca443c8111c15989537  Trim.lean
+PASS Trim
+78749d2afc3782dafc3ca8841befed6bfb57a7ffe1215f1f84e9ba3dd5457997  Blow.lean
+PASS Blow
+9bc4d52246316f43cf6bc380f6810a4c2c71134a8d7c664cb81c4a0def068932  Limit.lean
+PASS Limit
+acf9c38fd5ef2a2b9193b87338b05164d03b810fbd2526aae5541a52a51f2f0d  Cert.lean
+PASS Cert
+b00a4dd51cc4060739d2860a9ec21d0460f7acdf78d8304b403fdd59f68b84c0  Main.lean
+PASS Main
+'Cz.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cz.counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cz.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]

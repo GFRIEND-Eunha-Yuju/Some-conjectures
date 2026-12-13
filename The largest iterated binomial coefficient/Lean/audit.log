@@ -1,0 +1,17 @@
+83553c608f9a45e4c13179c37aaa7229560ec44166b05df3bfb1b144358b03fb Limit405.lean
+320ab01d9c5ec13e0b606bb9caf14b60b80f66a97b5f419b7c48efa08c4b5bdd Base405.lean
+66e9e9d526eef4d1ad8cea484085c189cfddc81c5975b4218578534b102ff524 Grid405.lean
+7e1985824eab6c51f584980662bdb4c5a54efec19515f97281354d08e8bff930 Unique405.lean
+698d6b42514c4b3fae6a9d66a471f6f578a0aa33045de6b43e76d2cc13e4ccad Entropy405.lean
+aff027a7da0cccafe19ecb0d2dd7b5fff8671331e9b034c7a5b7a1781adefbd1 Iterate405.lean
+75a841d7074dc0d4f5d2a1020efe5595cd9a61d155ea825168a37db50bd3269b Main.lean
+'Bruckman.bruckman' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILT 7
+PASS Limit405
+PASS Iterate405
+PASS Main
+PASS Grid405
+PASS Unique405
+PASS Base405
+PASS Entropy405
+REPLAYED 7

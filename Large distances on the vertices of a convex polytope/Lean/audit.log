@@ -1,0 +1,42 @@
+c2a86c6150647cc52bdb63c3caa9ce234607785853eca6fa2bbfffa9245547d9 QGraph.lean
+05fc7317c8ccffe5ae6a4ea4718e99d99a2015fa0523ceedbd124d4283c0e959 QBase.lean
+ee56a954450b91560159a93196e200aaf821ff8e7409b74731f54c237c58bb9b QBorsuk.lean
+f6563804f7ca3ab793ea46448d6a08af20600f8c2f6bff0c65d84ca83e3d7985 QCircleSpan.lean
+62d81ae81c893ceb90ef44830d4ae068c205951480f8001c5cff87c67fc5d68a QCapExtract.lean
+c55e043fb5e06d769154e6f291e6acdbc40494a420af1222e4272082e09dcd19 QThreeHull.lean
+b784e9c32506901d973bc98c256c6250fa2fa2584bd2a7ba5eb87f9b20eb10e9 QJoin.lean
+ee84036f56ceb59ffc5ad9fd5222b875fed5c5c89c10e3db6782ba50c9a91b97 QThreeCoords.lean
+ee303a693a8a7086f6a1e321d5fa3ad15ed8d8921b50d3beede16f51f2576463 QThreeParam.lean
+aa08023d78acfad4d2391aba01e59afd7965c5ff67bff9234f54e32d25efc589 QConvex.lean
+b2a38a84ed027d422036299e5a21eaecc4123c157b81275eab5268d5f2fcda98 QThreeGraph.lean
+8c3253fb6e62af0b6eb44432e0d160e1e999902d26bee8e9b4557a971f8c1961 QPolygon.lean
+0370b1d4246384c02f7353ec1411612f72966bc1591fcd9d0009c6b1437d7806 QCap.lean
+c7d7d7f65a87f82735a03f96da1ce5aaab5c1e37cdfb48499403f5c0e3de31a4 QThreeDist.lean
+d3ce47201f776139525a278bb512c3c238f662a901b663d99ef75b90754f4532 QThree.lean
+'ELV.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+0383b497dbd6813e6c992e420143316ccae7146f712b9a9615f638f9a2af520c QFour.lean
+fdb3dc728dfa1d6efbdd06b992447c3f79c70a87ab24b2e3b02c48951754a2fe Main.lean
+'ELV.large_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELV.two_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELV.no_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELV.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q410.borsuk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILT 17
+PASS QThree
+PASS QBase
+PASS QCircleSpan
+PASS Main
+PASS QConvex
+PASS QFour
+PASS QJoin
+PASS QBorsuk
+PASS QThreeCoords
+PASS QGraph
+PASS QThreeParam
+PASS QCapExtract
+PASS QPolygon
+PASS QThreeDist
+PASS QThreeGraph
+PASS QCap
+PASS QThreeHull
+REPLAYED 17

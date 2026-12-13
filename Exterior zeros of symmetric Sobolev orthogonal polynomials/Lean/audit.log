@@ -1,0 +1,26 @@
+91af83a6451a252d5206261688dcda6b2502dc2c78ce7f8c5d870173cdb39a8f ExDefs.lean
+67270bc2a196b2f860445ee8c5c6ac551e8ffce6e3c792657938393b2a292821 ExRoots.lean
+cba44aa9f880335486f43f67373cb7c95e77819518fd7678ee282d79fdabf105 ExUnique.lean
+06cd9b37b7fdebf3b6a8c95328472756d328e3de69a0ce0aeebefba65e0680a5 ExIntegral.lean
+700054254a74edd14432e95f35503cc7f70734e322621fb2bef0a765706f55ea ExExamples.lean
+e2e70d5be87546d43e055fd324bf193c33a7c4a15bce4ef1c6660570991ae213 Main.lean
+'Q411.gautschi_zhang' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.second_cubic_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.Orth.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.quartic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.quintic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.cubic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.second_cubic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.second_cubic_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.cubic_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.unnormalized_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.sob_X_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q411.sob_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILT 6
+PASS ExDefs
+PASS Main
+PASS ExUnique
+PASS ExIntegral
+PASS ExRoots
+PASS ExExamples
+REPLAYED 6

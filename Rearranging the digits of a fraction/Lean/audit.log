@@ -1,0 +1,26 @@
+8e309c0889252dad06afa1dbd6643c634ac23ff6d15be33e4d038e7242dc00ac Balance.lean
+383d99a0773eb6628a27e82f2281d9942d980444fff92aca35dfebcc71e74a08 Base.lean
+6fc52ffa6658860aa10f12c2c37e625ca310696d7088ef6a27f61d696f2fd730 Euler.lean
+faf48c7a73b1ecbf514f23818febcf8a0a62337a6bc5372955268fd3c7e45585 Bridge.lean
+7670e32cc125e6464730c68a68c9ee91551ce037fa59c954967fd0311027ce70 Diff.lean
+b398b10f3a1858cedf64181d44f94f725a4c841512d966b5d79edf3c225107a6 Arith.lean
+d838552eb2d73d6f216c1c48fe280142266ae8779a15824e270d114bfffabea4 Necessity.lean
+d063b935cfd4626ea3c05c3d112da34135cd46cc3b7d44783ddb4b12da1b679a Defects.lean
+971a0bbf4e342025bee551f3b605a0a1e82d921c713ae9f9f07764a71be088be Graph.lean
+4b8adc08173fda26c65cbb59bec3ba6cf0feaab1a27396b3cf01aad3f8e8d84e Suffix.lean
+d9e4d45a8a7052dd4b3d806104367dbb3eb516300262eb9f7efaa4d2d99f528a Main.lean
+'Israel.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Israel.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILT 11
+PASS Base
+PASS Suffix
+PASS Main
+PASS Euler
+PASS Bridge
+PASS Balance
+PASS Graph
+PASS Diff
+PASS Arith
+PASS Necessity
+PASS Defects
+REPLAYED 11
