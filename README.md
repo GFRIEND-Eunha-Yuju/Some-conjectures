@@ -3,6 +3,7 @@
 Ziyu Neroli  
 Our Proof & Department of Mathematics, Imperial College London, United Kingdom
 
+- [Squares and nonsquares among powerful Smith numbers](Squares%20and%20nonsquares%20among%20powerful%20Smith%20numbers/paper.pdf) · [Lean](Squares%20and%20nonsquares%20among%20powerful%20Smith%20numbers/Lean)
 - [Embedding finite graphs in the real line at the critical distance](Embedding%20finite%20graphs%20in%20the%20real%20line%20at%20the%20critical%20distance/paper.pdf) · [Lean](Embedding%20finite%20graphs%20in%20the%20real%20line%20at%20the%20critical%20distance/Lean)
 - [The largest iterated binomial coefficient](The%20largest%20iterated%20binomial%20coefficient/paper.pdf) · [Lean](The%20largest%20iterated%20binomial%20coefficient/Lean)
 - [A counterexample to Czipszer's translation conjecture](A%20counterexample%20to%20Czipszer%27s%20translation%20conjecture/paper.pdf) · [Lean](A%20counterexample%20to%20Czipszer%27s%20translation%20conjecture/Lean)
