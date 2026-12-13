@@ -11,3 +11,4 @@ Our Proof & Department of Mathematics, Imperial College London, United Kingdom
 - [Odd determinants of Fibonacci convolutions](Odd%20determinants%20of%20Fibonacci%20convolutions/paper.pdf) · [Lean](Odd%20determinants%20of%20Fibonacci%20convolutions/Lean)
 - [Large distances on the vertices of a convex polytope](Large%20distances%20on%20the%20vertices%20of%20a%20convex%20polytope/paper.pdf) · [Lean](Large%20distances%20on%20the%20vertices%20of%20a%20convex%20polytope/Lean)
 - [Exterior zeros of symmetric Sobolev orthogonal polynomials](Exterior%20zeros%20of%20symmetric%20Sobolev%20orthogonal%20polynomials/paper.pdf) · [Lean](Exterior%20zeros%20of%20symmetric%20Sobolev%20orthogonal%20polynomials/Lean)
+- [The parity of the diameter of unlabelled trees](The%20parity%20of%20the%20diameter%20of%20unlabelled%20trees/paper.pdf) · [Lean](The%20parity%20of%20the%20diameter%20of%20unlabelled%20trees/Lean)
