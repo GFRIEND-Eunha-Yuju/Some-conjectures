@@ -1,0 +1,4 @@
+["8532b42ecd0b3561cd8092959c7ad45795eea68a78eb69d1a9f8325c7f16f6e2", "4b66dcfd25c9ee0ffa19be361ba9d480144e5c9b95c8b26c80e8d35f570a1c77"]
+replaying DiophantineApproximation.NormForm
+
+RESULT=0

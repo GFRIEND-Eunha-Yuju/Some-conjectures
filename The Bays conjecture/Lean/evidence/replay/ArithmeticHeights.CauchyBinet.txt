@@ -1,0 +1,4 @@
+["2169397f8921a1663e1e686af6778b30c1a96f8174357797ed17c21ce812a531", "7349f5e8702f3013e0b2b7c68c0e2dea80cf71de2a247fa36569b5edba59c2d6"]
+replaying ArithmeticHeights.CauchyBinet
+
+RESULT=0

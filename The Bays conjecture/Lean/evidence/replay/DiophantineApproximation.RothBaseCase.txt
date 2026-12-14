@@ -1,0 +1,4 @@
+["05010a65f030a9ffad2cabdbda4f79cb6736c43e277e0dde3fa62a35752dcfc1", "37699f2b0af4f9207094da2b96eb23dd0da1f54d3f569642fd2325575f5f9913"]
+replaying DiophantineApproximation.RothBaseCase
+
+RESULT=0

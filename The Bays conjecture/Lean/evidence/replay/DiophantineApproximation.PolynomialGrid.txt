@@ -1,0 +1,4 @@
+["bc4efbde15567276f8fa1c2a8f84d79402fac7340dc541a98f8174ae5535510b", "835dd0f2e8284c6bd7aacda370b23670c5af9ba79100b9882b144c0b05180b76"]
+replaying DiophantineApproximation.PolynomialGrid
+
+RESULT=0

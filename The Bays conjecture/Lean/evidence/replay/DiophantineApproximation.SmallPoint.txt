@@ -1,0 +1,4 @@
+["28b0cce60864c888fa7d8371ccb368bab0dce57f5fea433fbb36351ae6ab570a", "2be329535f60e558798977b70ddef4e0ebd2eb1c8e34c5f0262e40c1519f8bd3"]
+replaying DiophantineApproximation.SmallPoint
+
+RESULT=0

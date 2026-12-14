@@ -1,0 +1,4 @@
+["9e7c51767eadd5603dc2cf7a9e88255c00e6991b22e3a9cbcfa0bb4f85ea0d39", "a6a33ca3bc50066a2839e33f9b8377ed573e26ec5464568181425e93982fb9d4"]
+replaying ArithmeticHeights.RowSpace
+
+RESULT=0

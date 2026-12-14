@@ -1,0 +1,4 @@
+["1d392ababb0bc2a92189fc34db6042d05e23793ea3a361a8e17ba74e6858f209", "0a751e76ffde7c4eaaae0368ddcb730d3b4179689b10b1bae563052d75a489a9"]
+replaying DiophantineApproximation.SIntegerSquares
+
+RESULT=0

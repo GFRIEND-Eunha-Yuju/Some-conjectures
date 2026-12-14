@@ -1,0 +1,4 @@
+["8618fe375d60f3e823706da17058116c4c7064379adc5d58bbc5c52fbc420dc6", "b5c30cccac9df2c649481bf755c91412809c73404f5b5fdcfba9f2e7a453f2e4"]
+replaying ArithmeticHeights.Affine
+
+RESULT=0

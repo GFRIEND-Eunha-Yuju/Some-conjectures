@@ -1,0 +1,4 @@
+["479ef3c5958cef0b1fd8a3721c37baca2739501713fdefddeecdce4c95deb27a", "f7660433ab3d84082afd4afd15ac01baf11beacc2496f521eb818dc3758fdd7a"]
+replaying DiophantineApproximation.ModuleCovolume
+
+RESULT=0

@@ -1,0 +1,4 @@
+["352478e30d00e9ffae7de2337c73069b41f070de58939ff410b7673497d8a096", "1dc84d7b6aaad631697532c49d8b4a9eacb5861555837bbeb278b460d2d0386d"]
+replaying DiophantineApproximation.ExtensionApproxProd
+
+RESULT=0

@@ -1,0 +1,4 @@
+["12990cebe66c2a705b412ccc787ca2d894284e97d2a77743967f1fe08e5e5327", "7d2196fc62923b95cb3b0bf4c9c4d81de3a38383a7ac78457f924d90e11fc619"]
+replaying DiophantineApproximation.EvertseLemma
+
+RESULT=0

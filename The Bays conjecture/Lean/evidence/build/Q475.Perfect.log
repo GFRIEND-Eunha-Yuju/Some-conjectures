@@ -1,0 +1,5 @@
+SHA256 6465844acc5ef60611002c74158fe3e67dbd6441d59517adc2f5f309e623f411
+'Q475.perfect_dagger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q475.perfect_finite_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RESULT=0

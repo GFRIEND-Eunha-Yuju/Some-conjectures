@@ -1,0 +1,4 @@
+["bc1e33f660c0ad8e22f6bca1149881a3267e423ba04b3c2ba8b3a876c458d55d", "d87a27f3bc38a76eeb455b5b693d8c07d4f20cf45017b5b20802f7b73b34cac4"]
+replaying Q475.EACIndependent
+
+RESULT=0

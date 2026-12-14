@@ -1,0 +1,4 @@
+["a2196ddde8dcd4c2ba4dd863d9bba399f8ca2696788845165dca047caa56e4c6", "5d7c696a26ee921a5132d4990045ff0044275e119e34e78e0d91fc47002a1ac8"]
+replaying Evertse1984.AdmissiblePoints
+
+RESULT=0

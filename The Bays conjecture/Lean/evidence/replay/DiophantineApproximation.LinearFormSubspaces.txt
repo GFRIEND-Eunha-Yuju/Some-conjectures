@@ -1,0 +1,4 @@
+["e0a9a2e3d42af6012801dfb98c5b02e645bf418bc2a6f3925cb29ecd9a6f4d81", "866ab9f22350dfeebd2661536285bb5131d0d320f0c5a01aab22e3e9cca4470f"]
+replaying DiophantineApproximation.LinearFormSubspaces
+
+RESULT=0

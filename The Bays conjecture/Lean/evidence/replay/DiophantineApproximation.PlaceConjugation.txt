@@ -1,0 +1,4 @@
+["e2aa8b5230c63453d9a25bcf8d7c0bdc0b907d8eb0643a13648e95105cbd742b", "79b18a41147f0f2d2fbe887b8836979d8e6a99df792bc82f1d3e1de8594e4332"]
+replaying DiophantineApproximation.PlaceConjugation
+
+RESULT=0

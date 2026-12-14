@@ -1,0 +1,4 @@
+["077c2a48779e7958a01f18a1449b0e2405cd813df7a037987697b4076026f0a0", "37c2672855f426b308aebc21dede5b54587ded884d550b642332dec66f53886b"]
+replaying DiophantineApproximation.PolynomialDeterminantHeight
+
+RESULT=0

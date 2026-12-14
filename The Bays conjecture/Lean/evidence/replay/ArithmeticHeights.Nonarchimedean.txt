@@ -1,0 +1,4 @@
+["fee29a48759620c17e4539d303b39d118d81caf198e03d36a575952b71eb92c3", "71146517eb1096953d49958a5a4fd9b3b8f7f5b8b66ce1c9f1303b58babf55eb"]
+replaying ArithmeticHeights.Nonarchimedean
+
+RESULT=0

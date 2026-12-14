@@ -1,0 +1,4 @@
+["2be69928f6d91a4070e217c3c10006338f1b33458b378458add7b191062123b8", "f8c24fc639202df0f70dbfa6e93d8f079a1e0daa6b20a0fb7a759b385cc44a0c"]
+replaying Evertse1984.PolynomialValues
+
+RESULT=0

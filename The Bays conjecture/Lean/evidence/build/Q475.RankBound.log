@@ -1,0 +1,4 @@
+SHA256 38f22112d9d29763e255b09fea690cece20353df5072ed4af9d4c58116157621
+'Q475.finite_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RESULT=0

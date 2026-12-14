@@ -1,0 +1,4 @@
+["9784cc72d963ba9e0ebf65c39f6085cd218bebb1312c05438d4a0b4de45ac4c5", "202407f46bc1bcd16822284e790d80370e14354313bfa955096866640fc94901"]
+replaying DiophantineApproximation.ExceptionalSubspace
+
+RESULT=0

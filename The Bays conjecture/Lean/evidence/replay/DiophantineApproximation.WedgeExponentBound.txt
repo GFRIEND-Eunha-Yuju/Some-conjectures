@@ -1,0 +1,4 @@
+["d54f8902166caa2cde9cdfa03e38f30963af5172375365042a926f06c67ff799", "13ebd569fc5de386b708c7fd878b82ae64556ea1ed928e5b0dd6fccdfa7ed2b9"]
+replaying DiophantineApproximation.WedgeExponentBound
+
+RESULT=0

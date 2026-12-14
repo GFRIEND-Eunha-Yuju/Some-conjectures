@@ -1,0 +1,4 @@
+["b0bdb43701e1832cd5a859429ffd6007d860fa7d904c4b87a0e95f3b87682bde", "14c98b5c6fd963f92be63066ce7042bd20fc6acd8060a408b14a0b916d7ff259"]
+replaying DiophantineApproximation.PenultimateMinimum
+
+RESULT=0

@@ -1,0 +1,4 @@
+SOURCE SHA256 b0f25928c1485414ae8b7bd2d6b05e0bf5c093f141f43ea6ac0a816de083c5c9
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/Lemma2.olean Matveev/Baker/Lemma2.lean
+
+RESULT=0

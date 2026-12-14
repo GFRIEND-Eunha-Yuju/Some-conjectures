@@ -1,0 +1,4 @@
+["93562645f2008d5bcc79725962f2df70463a421e654f2cfe4e338de39b2a1ad3", "939fff6af7c4c835df6453cd21e2cc27a2003549d3a72f716a131ccaf269f4a0"]
+replaying DiophantineApproximation.RothDeterminant
+
+RESULT=0

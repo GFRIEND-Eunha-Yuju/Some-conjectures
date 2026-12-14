@@ -1,0 +1,4 @@
+["f470ecbbcc2e946aabe66adc9910053401a6b6c0d06e57c68fcf41894ca5a1d5", "00ca03eb55963b1ff53d9b1fc9bfe0999ee5ad27f1ae2117b223339f2f093011"]
+replaying Q475.DenominatorFG
+
+RESULT=0

@@ -1,0 +1,4 @@
+["6c1ee9934984863100346e260cce9dbc59b6a3602cad8c99df6d11d9e2240d53", "1ceee11271b323422f27b3cfed333de2ad9935ec1bac7b4d1fa58b017d5cc7af"]
+replaying DiophantineApproximation.MvPolynomialEvalBound
+
+RESULT=0

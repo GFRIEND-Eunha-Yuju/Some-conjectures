@@ -1,0 +1,4 @@
+["84cd244c5e2d02109b1cc82db9df8b2643f1b4490b5ed6e5ba5df48e51fa57ef", "49d4abeb05bcaebd618df3011be1510959bb707ed585e5c5fc55a18f9ec5dec3"]
+replaying Q475.GeneratorIndependent
+
+RESULT=0

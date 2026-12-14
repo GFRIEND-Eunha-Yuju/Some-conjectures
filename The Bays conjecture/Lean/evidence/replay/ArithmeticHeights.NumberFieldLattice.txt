@@ -1,0 +1,4 @@
+["81e4f3f7f4bc526cf239368b9ff4b4d9e4795a46b84f450772d9fd3ec1d279a8", "65895386ebbe56b9427f05a0526a703bce73bed98bb4626262909a557c9b315a"]
+replaying ArithmeticHeights.NumberFieldLattice
+
+RESULT=0

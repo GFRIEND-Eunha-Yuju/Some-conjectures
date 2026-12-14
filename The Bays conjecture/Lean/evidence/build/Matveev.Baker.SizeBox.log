@@ -1,0 +1,4 @@
+SOURCE SHA256 5839107d9eb985c38abea09c790e2c9182d4e74a19afb39acd406c90d06b2535
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/SizeBox.olean Matveev/Baker/SizeBox.lean
+
+RESULT=0

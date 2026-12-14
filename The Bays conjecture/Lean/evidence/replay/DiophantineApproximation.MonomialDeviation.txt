@@ -1,0 +1,4 @@
+["cddb37d72299579c084b8a42890dcebf4b23b40fa0c589d8e514b9cffca3e38e", "98a1e45db6bdcaa67a4dba2059e74fda2c3d45c9a11f1b933f8c0f71d4664d18"]
+replaying DiophantineApproximation.MonomialDeviation
+
+RESULT=0

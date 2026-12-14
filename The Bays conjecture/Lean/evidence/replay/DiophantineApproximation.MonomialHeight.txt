@@ -1,0 +1,4 @@
+["e9ee0ad356ab405b874336daae31a3e39a5d8d6f0e0a78355b92171d60660efb", "a6d601e9daac4eee356e0811682403b0fb70aa823a1f58f317dd51298a8c9cdd"]
+replaying DiophantineApproximation.MonomialHeight
+
+RESULT=0

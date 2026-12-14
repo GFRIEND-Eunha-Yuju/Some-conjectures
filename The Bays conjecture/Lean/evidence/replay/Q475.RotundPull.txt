@@ -1,0 +1,4 @@
+["f683d8cfcd0b1832f4ca4722e644ccd0ae92407f41e11188209dc8255b91e9cb", "0e5e99ce4cf90b79e51cdb820bda5638f065209dca14578a62fae372fd6ad090"]
+replaying Q475.RotundPull
+
+RESULT=0

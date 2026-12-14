@@ -1,0 +1,4 @@
+["2f3f8df831b6586ed0ec2a7649748b504384d2640be59c35a3115d6fc7521a21", "7f6a355f845e2e5c5c9739c81c2b7600cc09ef5045425954f5494a2b245c8c3e"]
+replaying DiophantineApproximation.FundamentalInequality
+
+RESULT=0

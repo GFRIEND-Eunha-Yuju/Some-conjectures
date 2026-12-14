@@ -1,0 +1,4 @@
+["304e35b34862e94ba559ff4d84360ae810bca4e8c52a314dc97469a7b70928f1", "438577208a401de8c6f867f2a9e6ba789232f400b223499550661f634065623a"]
+replaying DiophantineApproximation.RepetitionSubspaces
+
+RESULT=0

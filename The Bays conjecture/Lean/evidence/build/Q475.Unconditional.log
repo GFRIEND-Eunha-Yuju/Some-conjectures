@@ -1,0 +1,5 @@
+SHA256 55f289a575094fd03fa496aa719ae5578eb1563625fb115e6f54b7b7783cb82a
+'Q475.dagger_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q475.perfect_dagger_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RESULT=0

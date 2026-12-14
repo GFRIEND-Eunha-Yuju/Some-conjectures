@@ -1,0 +1,4 @@
+["068f3295a86890c02e79c04efa750fa432abbf58177e9a84d799e9ccf9511564", "a01be304f7014df65a1b7ec45dc51a9724f6335fe85b48edc8ac42b468c99c6b"]
+replaying DiophantineApproximation.ApproximationVolume
+
+RESULT=0

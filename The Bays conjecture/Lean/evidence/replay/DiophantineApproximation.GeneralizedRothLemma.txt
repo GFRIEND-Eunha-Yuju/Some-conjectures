@@ -1,0 +1,4 @@
+["b9bdb3e3759834acc28aae766190aca3dc485ab4f1f064c2425d47fcc7f1d888", "932b71d4e12a1ada95c734359ef298ae87b7e37fea97d6ff1d11f4b4a4f323da"]
+replaying DiophantineApproximation.GeneralizedRothLemma
+
+RESULT=0

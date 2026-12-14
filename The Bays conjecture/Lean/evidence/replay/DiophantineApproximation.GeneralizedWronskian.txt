@@ -1,0 +1,4 @@
+["8c5504a737e6d5e99e9f858579b4e15ddd1a7c56e8e79d6b12fd2dc744321d41", "ed562bada222c742c219c9a90a0d5c5c992ef60831e3740d93d15b5ee2b4d666"]
+replaying DiophantineApproximation.GeneralizedWronskian
+
+RESULT=0

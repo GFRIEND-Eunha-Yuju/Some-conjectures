@@ -1,0 +1,4 @@
+["ca370367563a8059340c8a3097d92955c50e239cb33aa11a7d69752b1297ea14", "fc89b0f45c258a331adc781616bbed64a9edd8a3335ec8b86581d44276bdb27f"]
+replaying ArithmeticHeights.ProductOfBalls
+
+RESULT=0

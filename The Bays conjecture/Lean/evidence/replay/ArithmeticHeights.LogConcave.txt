@@ -1,0 +1,4 @@
+["d46d294aa5e8790ce2a2594f732ae049eabca10104f952713e2370133330521b", "6f76143f92d4570c3cf364a330ac42ed52a1012e0a4eec593d3d894ca61ad8f5"]
+replaying ArithmeticHeights.LogConcave
+
+RESULT=0

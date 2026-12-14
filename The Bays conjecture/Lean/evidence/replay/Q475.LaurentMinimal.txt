@@ -1,0 +1,4 @@
+["25ee7fa0238beae770775d45f97ab4326ab79c545fef531dafff00e9ab0f30ed", "7185e16aea0872c8f66556d7b682547ef394a2c84d064956a1c676d9e0c7cfc4"]
+replaying Q475.LaurentMinimal
+
+RESULT=0

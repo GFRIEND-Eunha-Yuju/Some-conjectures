@@ -1,0 +1,4 @@
+["d42580bae6571434651e249c5b6128e1aa5efeca16138078c0d69a73e6e62d1c", "20b9f0dd0e8c0bae7e80eced5c995f96970bb5371d8e7357dcc46c3e7b15338b"]
+replaying ArithmeticHeights.LinearForm
+
+RESULT=0

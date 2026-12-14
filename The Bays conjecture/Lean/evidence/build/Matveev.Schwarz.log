@@ -1,0 +1,4 @@
+SOURCE SHA256 6de2965ad4ac4e549c71197348c1c27fbdfe42bc434fee4422ae67b0567adbc6
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Schwarz.olean Matveev/Schwarz.lean
+
+RESULT=0

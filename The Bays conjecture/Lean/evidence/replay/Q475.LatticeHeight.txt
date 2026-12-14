@@ -1,0 +1,4 @@
+["5214550a5e20ecfa8efa73017ac1d81f2bf123f57edc07f5ad8232f096d3b0e9", "94cbb488447e39f21551774ff9c011223fafe52fc1be602ab0bbbbd02d837863"]
+replaying Q475.LatticeHeight
+
+RESULT=0

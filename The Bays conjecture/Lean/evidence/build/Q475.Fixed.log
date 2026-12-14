@@ -1,0 +1,11 @@
+SHA256 68470ae8466d6b30df925c62201850a37f3e8529da250326bcfd6b1e67f8100b
+Q475/Fixed.lean:21:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+
+RESULT=0

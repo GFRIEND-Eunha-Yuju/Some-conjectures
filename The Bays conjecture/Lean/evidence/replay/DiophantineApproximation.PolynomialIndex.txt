@@ -1,0 +1,4 @@
+["2bbd4b0178b9ac6f41e725c34af109b337c3b21fa9590c56fbbff1293db70087", "c3fc03c0de79d1fff62b8172f0b34655e3164db169d8a3453898f26b45307efb"]
+replaying DiophantineApproximation.PolynomialIndex
+
+RESULT=0

@@ -1,0 +1,4 @@
+["f2d4cc13f09da10e086f308be4fa9725ea449898ddced3ea491b6d66ca011d0a", "503b1b0f5f5dc6dd6423722d1cdc41198ddbfa0be1e657b4da84b1e83d708cc9"]
+replaying DiophantineApproximation.SubspaceAffine
+
+RESULT=0

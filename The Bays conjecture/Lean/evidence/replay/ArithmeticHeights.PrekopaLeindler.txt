@@ -1,0 +1,4 @@
+["da3dd5e881dc6a7b73b8b90eafa2ea7561541ecf28a2640c05c437c52ec82bef", "74a1d7d2ec185b64cef4a8eadaef8f64d5b6b1b6f0f28ee965b17fd6f47f4526"]
+replaying ArithmeticHeights.PrekopaLeindler
+
+RESULT=0

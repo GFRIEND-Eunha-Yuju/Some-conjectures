@@ -1,0 +1,4 @@
+["ba6cbbce6013f548b5a4382d8a4725b0eabc0f72ec0101b5b8ce8f1a72e9d826", "211edab83a64da3bdc7b622728adb67fcb5654fa7475a1d0e6649044606f720a"]
+replaying DiophantineApproximation.SubspaceValueBound
+
+RESULT=0

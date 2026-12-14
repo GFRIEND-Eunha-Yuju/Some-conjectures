@@ -1,0 +1,4 @@
+["dcccfe49f34632b5beea8ef1df6d76f0761d77023e7aade3a18de9658c27bbe6", "d2b05434419bf705bd07f5e97fdc3e96d49b7edba1767368d4841e85a8d655fb"]
+replaying ArithmeticHeights.Northcott
+
+RESULT=0

@@ -1,0 +1,4 @@
+SOURCE SHA256 944f3843c3d6e8aee1f14caeff9bf243e7d52239e319c8731b01e8127c11995c
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Siegel.olean Matveev/Siegel.lean
+
+RESULT=0

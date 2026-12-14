@@ -1,0 +1,4 @@
+["b7fad05cf70dc9b9ff7d4bc3fe5742952282bf7f77ec8f0d7b64894872179483", "6dc524cb87f408d0f0b756aeb69cf3be751f88bbf670a14a1e096ff061837b53"]
+replaying DiophantineApproximation.LinearFormValue
+
+RESULT=0

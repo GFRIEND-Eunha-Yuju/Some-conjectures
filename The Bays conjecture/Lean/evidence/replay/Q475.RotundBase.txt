@@ -1,0 +1,4 @@
+["bc5b0bc731abf56c29c3a0fe70d489aafc4e9ffa8dbdc3a99fa12c9957a3ef6e", "cca0bc0f69e364dc3d517e3dd8c97544da9202614f5204542894d9eebbb5c63c"]
+replaying Q475.RotundBase
+
+RESULT=0

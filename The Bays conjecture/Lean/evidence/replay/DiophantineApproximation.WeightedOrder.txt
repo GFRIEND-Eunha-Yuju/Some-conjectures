@@ -1,0 +1,4 @@
+["b00ea48effaeb1f354b47a0446fbccf2a45b2722c96b2eaec687938eddd1fab8", "f8ea4be9a4375c6a6aa8b1265b664fc32e3d405d9e617f2c51cb38c4b83cc45d"]
+replaying DiophantineApproximation.WeightedOrder
+
+RESULT=0

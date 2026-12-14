@@ -1,0 +1,4 @@
+["c56bd26843d32244dc80379f2b5edbe0da94bb4dfcc2af7cae80701bf2d462f8", "85c37f0696cfce92d26d05c9fe62859d54ac495870302bd38efcf24a1d3969cd"]
+replaying DiophantineApproximation.SubspaceTheorem
+
+RESULT=0

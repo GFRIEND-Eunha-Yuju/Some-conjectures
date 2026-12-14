@@ -1,0 +1,4 @@
+["570ae201773ca88c79c92672704e3121652f6f1480b1d413f2728e540459fdd6", "7d4f351dfd5fa6b975ee952da990ba9814992f19b19f2271032d9ef304c47e14"]
+replaying ArithmeticHeights.FinitePlaceIdeal
+
+RESULT=0

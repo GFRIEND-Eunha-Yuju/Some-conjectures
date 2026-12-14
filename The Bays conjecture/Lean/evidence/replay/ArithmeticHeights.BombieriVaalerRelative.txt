@@ -1,0 +1,4 @@
+["985a3591164cec48ee77d6aea0fefd2906f9f287c366c0903e660c0fb01cbf9e", "3cc102fc7d71fc8705e19bc4268a82c6efd3acf7f17226549639d9f7d304991f"]
+replaying ArithmeticHeights.BombieriVaalerRelative
+
+RESULT=0

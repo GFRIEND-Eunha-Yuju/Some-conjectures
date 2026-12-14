@@ -1,0 +1,4 @@
+["29766bcb03a55a4a5f1375281c4b668a9cbc8d6434666db1822579e28b08e0ab", "deb6e767f4317abeb057e18a982fecf2cc2a333d68e06cc0417f4eb0562e797d"]
+replaying DiophantineApproximation.UnitNormalization
+
+RESULT=0

@@ -1,0 +1,4 @@
+["ed430d5a7725a624f5f7763d58ed77d153b7740a44bf1501676aee81e7afd668", "e81796fd1eaa823988957e4cc1aa885796bd989debeb1768c44b8e44b29571a3"]
+replaying DiophantineApproximation.GeneralPosition
+
+RESULT=0

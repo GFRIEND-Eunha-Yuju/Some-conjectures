@@ -1,0 +1,2088 @@
+{
+  "ArithmeticHeights.Absolute": {
+    "imports": [
+      "ArithmeticHeights.Extension"
+    ],
+    "olean": "fa496a23c11e0a6bbaad72a88634b11bc4558897f1938d88f949e1513a4ab9c7",
+    "source": "6057d8e76a742a287195e6623a7e88f5cd5936f514064b4b74102761b832da86"
+  },
+  "ArithmeticHeights.AdaptedBasis": {
+    "imports": [],
+    "olean": "091e0ace6e3bcf800ea230b9a6d960cedb30d6820d1014132748d34c7a7c11cc",
+    "source": "7ea7003700d0cbbf4f3e3949e6b888ca053e16e7321c26a42981eb3affa4e654"
+  },
+  "ArithmeticHeights.Affine": {
+    "imports": [],
+    "olean": "b5c30cccac9df2c649481bf755c91412809c73404f5b5fdcfba9f2e7a453f2e4",
+    "source": "8618fe375d60f3e823706da17058116c4c7064379adc5d58bbc5c52fbc420dc6"
+  },
+  "ArithmeticHeights.Arakelov": {
+    "imports": [],
+    "olean": "ba8d603a14869f1b3447a37ce0d7a785262729b40b859603b4557cac4589551e",
+    "source": "040e847f3c675f58a57af5b3175a493700959b5fcb1f895df882ac6c744f6a07"
+  },
+  "ArithmeticHeights.BombieriVaalerEntries": {
+    "imports": [
+      "ArithmeticHeights.BombieriVaalerMaxNorm",
+      "ArithmeticHeights.RowEntryHeight"
+    ],
+    "olean": "55f8ab3e54903ff4a4cc061ac3d4b87882a8023bbd0b1fce6f5d58ca54b78369",
+    "source": "f550662791c1d3f390424ed1bcfc325a778952a85e85385dad4a0fec181e1837"
+  },
+  "ArithmeticHeights.BombieriVaalerMaxNorm": {
+    "imports": [
+      "ArithmeticHeights.Duality",
+      "ArithmeticHeights.Extraction",
+      "ArithmeticHeights.MinkowskiSecond",
+      "ArithmeticHeights.MixedCube"
+    ],
+    "olean": "124a6b54b1e8a1357e00cfa969a3c7d6716b40f1e9643eb2cfc9a9087e6bda8a",
+    "source": "2ff99c93422e0543a0f42a4d7681ec2207028585ae52b2b185cdfc0e36358276"
+  },
+  "ArithmeticHeights.BombieriVaalerRelative": {
+    "imports": [
+      "ArithmeticHeights.BombieriVaalerEntries",
+      "ArithmeticHeights.RestrictScalars"
+    ],
+    "olean": "3cc102fc7d71fc8705e19bc4268a82c6efd3acf7f17226549639d9f7d304991f",
+    "source": "985a3591164cec48ee77d6aea0fefd2906f9f287c366c0903e660c0fb01cbf9e"
+  },
+  "ArithmeticHeights.CauchyBinet": {
+    "imports": [
+      "ArithmeticHeights.RowSpace"
+    ],
+    "olean": "7349f5e8702f3013e0b2b7c68c0e2dea80cf71de2a247fa36569b5edba59c2d6",
+    "source": "2169397f8921a1663e1e686af6778b30c1a96f8174357797ed17c21ce812a531"
+  },
+  "ArithmeticHeights.CubeSlicing": {
+    "imports": [
+      "ArithmeticHeights.ProductOfBalls"
+    ],
+    "olean": "b9de3c0ad630dbe17d37900c444c15bedf20b0bbc0c0e672cb861f8acb6ebd8a",
+    "source": "1cfb84c0492f3c326fb3aee30f58f072247fc634530cbaac40fe1df0fc003495"
+  },
+  "ArithmeticHeights.Duality": {
+    "imports": [
+      "ArithmeticHeights.RowSpace"
+    ],
+    "olean": "10a7704c65ab6d57bdd50022f5860824e9a78c760fecfbf7a3af2270c60cf3df",
+    "source": "fba3eac7e4bfa651128165472884c2e55ba5c34f6c8a6aa6fd0df42d8be9c888"
+  },
+  "ArithmeticHeights.Extension": {
+    "imports": [
+      "ArithmeticHeights.Arakelov"
+    ],
+    "olean": "fb0520a96f149d2501e3b2912c3a9e13d0a0b7739ad6dd459ac785c33f9b1c35",
+    "source": "e39435858a567eacfc243641ab0aacc7acdf3c55163388d01fb2915f658bcad1"
+  },
+  "ArithmeticHeights.Extraction": {
+    "imports": [],
+    "olean": "2618d6629d63ca818e6d3241f08989c76e1c8b0a08f330bc2c52984b8c253d3c",
+    "source": "d81d759225034a4304fe428104fd13204b9f9367cb8ce0a0a8867a45966ca95e"
+  },
+  "ArithmeticHeights.FinitePlaceIdeal": {
+    "imports": [],
+    "olean": "7d4f351dfd5fa6b975ee952da990ba9814992f19b19f2271032d9ef304c47e14",
+    "source": "570ae201773ca88c79c92672704e3121652f6f1480b1d413f2728e540459fdd6"
+  },
+  "ArithmeticHeights.GaussLemma": {
+    "imports": [
+      "ArithmeticHeights.Polynomial"
+    ],
+    "olean": "4dfe01a022f80e94a2c7a6e12e52b170d6d062c7d4429105976cf993633fbcfe",
+    "source": "9e94f32f81794a402db8d5df21a779ddc690fda4739ac1444ef2a4b5d67638eb"
+  },
+  "ArithmeticHeights.GaussMeasure": {
+    "imports": [],
+    "olean": "2643391a08cad636fcd1d6206c9ccfc8f39df5fee9b5c720af68377a81a99f9a",
+    "source": "5684f7759c5f968b33af5edaced03d2480d4e9ca81c9254c2470dbd44d063970"
+  },
+  "ArithmeticHeights.Gelfond": {
+    "imports": [
+      "ArithmeticHeights.GaussLemma"
+    ],
+    "olean": "488c12d5d49c2b6ff40cf105c5a1930386201e3fc0f594c80189eb338e9c27b0",
+    "source": "ceff9cf331bf91ca9b1abecda8cdc68aca7dbaa731bb61354d5a230bd6f28da9"
+  },
+  "ArithmeticHeights.GramCovolume": {
+    "imports": [],
+    "olean": "17046e45015c7024d0a59954602de60cde0fa56dee106ae2555ab7ba5da60b7b",
+    "source": "614daae79f5e88feaea2dfa4f052961303a5c67621be234a12c63d418ab6363c"
+  },
+  "ArithmeticHeights.Hadamard": {
+    "imports": [
+      "ArithmeticHeights.CauchyBinet"
+    ],
+    "olean": "0bab041ac82761c19f42cf0f15194eceb4f08abaf71a48614138d15a0b355018",
+    "source": "165c2a8957bbbb0cf21320a4fdcfecd0c2a3c49c6a76a950965053b2f83e7e66"
+  },
+  "ArithmeticHeights.LinearForm": {
+    "imports": [
+      "ArithmeticHeights.Affine",
+      "ArithmeticHeights.Arakelov"
+    ],
+    "olean": "20b9f0dd0e8c0bae7e80eced5c995f96970bb5371d8e7357dcc46c3e7b15338b",
+    "source": "d42580bae6571434651e249c5b6128e1aa5efeca16138078c0d69a73e6e62d1c"
+  },
+  "ArithmeticHeights.LogConcave": {
+    "imports": [
+      "ArithmeticHeights.PrekopaLeindler"
+    ],
+    "olean": "6f76143f92d4570c3cf364a330ac42ed52a1012e0a4eec593d3d894ca61ad8f5",
+    "source": "d46d294aa5e8790ce2a2594f732ae049eabca10104f952713e2370133330521b"
+  },
+  "ArithmeticHeights.Matrix": {
+    "imports": [
+      "ArithmeticHeights.Extension",
+      "ArithmeticHeights.LinearForm"
+    ],
+    "olean": "b35c3c8dab41148d5436c63b5dba1a1f061577aacd1e94292eeee91900c3da05",
+    "source": "cee5c5d670078bc87bfef77d752d601d1277015298fdd88255b12bc3bb22e64b"
+  },
+  "ArithmeticHeights.MinimaBasis": {
+    "imports": [
+      "ArithmeticHeights.AdaptedBasis",
+      "ArithmeticHeights.SuccessiveMinima"
+    ],
+    "olean": "5e8ec619782ae82550ac48411ebefc4492dee684fd9fc968cbc0ae30a3bf03bb",
+    "source": "9f3821a11fa2d1962b5e486e80c6199c0ea3c7f291642e16622125f512dab38e"
+  },
+  "ArithmeticHeights.MinkowskiSecond": {
+    "imports": [
+      "ArithmeticHeights.AdaptedBasis",
+      "ArithmeticHeights.QuotientFubini",
+      "ArithmeticHeights.SuccessiveMinima"
+    ],
+    "olean": "184455c66425c814e3e4b49e040a013c8c3373762f4ca069d2c5ed1364a478b7",
+    "source": "30ce522c12f8905072ddf542fd6477ed5a296213d49b7e0263b8cdcb56f1bf64"
+  },
+  "ArithmeticHeights.MixedBall": {
+    "imports": [
+      "ArithmeticHeights.CubeSlicing",
+      "ArithmeticHeights.NumberFieldLattice"
+    ],
+    "olean": "e2f6751982315442bcafba400876267310213133185ab3d278449b027b86cea5",
+    "source": "06bcff0ee30e1829f9f76d0c84d1ce819562f3ff8565c843810ab5f8fd61f72c"
+  },
+  "ArithmeticHeights.MixedCube": {
+    "imports": [
+      "ArithmeticHeights.CubeSlicing",
+      "ArithmeticHeights.MixedBall"
+    ],
+    "olean": "a7c99200f5b4bb20cfdcb1f080f526046779a69a0f62cd23bf7c8f149847e7f3",
+    "source": "daf6f3a09311c63b78e3c461e2a4d3c214913eadf5bd35efc6eda9ab64fefaad"
+  },
+  "ArithmeticHeights.MixedLattice": {
+    "imports": [
+      "ArithmeticHeights.CauchyBinet",
+      "ArithmeticHeights.NormProd"
+    ],
+    "olean": "35ffbed273469240968e64b1c25956239456d6a57e6fe8a0a9a2d7882b63d836",
+    "source": "6da9684e18fff4e5b2c52a7f02010a46c6de245b2acf1bbbf6e3c649cdf9b503"
+  },
+  "ArithmeticHeights.Nonarchimedean": {
+    "imports": [
+      "ArithmeticHeights.Plucker"
+    ],
+    "olean": "71146517eb1096953d49958a5a4fd9b3b8f7f5b8b66ce1c9f1303b58babf55eb",
+    "source": "fee29a48759620c17e4539d303b39d118d81caf198e03d36a575952b71eb92c3"
+  },
+  "ArithmeticHeights.NormProd": {
+    "imports": [],
+    "olean": "a2420131b597c896aa2b43e90cb6c0c4a62ff4f0706dc89e3afa749cdb9712e3",
+    "source": "c228912a10420303dab91a68b1bee8b570b243e84f6ebf08bc270535d16e426d"
+  },
+  "ArithmeticHeights.Northcott": {
+    "imports": [],
+    "olean": "d2b05434419bf705bd07f5e97fdc3e96d49b7edba1767368d4841e85a8d655fb",
+    "source": "dcccfe49f34632b5beea8ef1df6d76f0761d77023e7aade3a18de9658c27bbe6"
+  },
+  "ArithmeticHeights.NorthcottSubspace": {
+    "imports": [
+      "ArithmeticHeights.Northcott",
+      "ArithmeticHeights.Subspace"
+    ],
+    "olean": "1f830f2e4983e580b464e15d978e5593d53074a2aab37b735c3ee7546acc6eff",
+    "source": "909ab75651f5260995f6db930d550c874e374bb80374f653f13c80686728f54d"
+  },
+  "ArithmeticHeights.NumberFieldLattice": {
+    "imports": [
+      "ArithmeticHeights.MixedLattice",
+      "ArithmeticHeights.PseudoBasis",
+      "ArithmeticHeights.FinitePlaceIdeal",
+      "ArithmeticHeights.GramCovolume",
+      "ArithmeticHeights.Subspace"
+    ],
+    "olean": "65895386ebbe56b9427f05a0526a703bce73bed98bb4626262909a557c9b315a",
+    "source": "81e4f3f7f4bc526cf239368b9ff4b4d9e4795a46b84f450772d9fd3ec1d279a8"
+  },
+  "ArithmeticHeights.Plucker": {
+    "imports": [],
+    "olean": "377af021d59131f15d500adcfc41b870aa884e2d624f567860c07eb55466a968",
+    "source": "bf013782f7cc76daff628ef0d9d975b79298090b8ab5f2d1050ba73909c2925c"
+  },
+  "ArithmeticHeights.Polynomial": {
+    "imports": [
+      "ArithmeticHeights.Extension"
+    ],
+    "olean": "534475cbe6f69d909600ffa713268f8d30581a3338a7923193441e0c50b3dac8",
+    "source": "1bdb5aada4e6abd177968dd594612d3340bbef76fa228885953a8846c079c21d"
+  },
+  "ArithmeticHeights.PrekopaLeindler": {
+    "imports": [],
+    "olean": "74a1d7d2ec185b64cef4a8eadaef8f64d5b6b1b6f0f28ee965b17fd6f47f4526",
+    "source": "da3dd5e881dc6a7b73b8b90eafa2ea7561541ecf28a2640c05c437c52ec82bef"
+  },
+  "ArithmeticHeights.ProductOfBalls": {
+    "imports": [
+      "ArithmeticHeights.SliceBound"
+    ],
+    "olean": "fc89b0f45c258a331adc781616bbed64a9edd8a3335ec8b86581d44276bdb27f",
+    "source": "ca370367563a8059340c8a3097d92955c50e239cb33aa11a7d69752b1297ea14"
+  },
+  "ArithmeticHeights.PseudoBasis": {
+    "imports": [],
+    "olean": "a983c8f82563f43b94a98181c55278a1c9a4d59730d6091d35d242ffe823c17e",
+    "source": "6bad87cfcb024ca932de909ee8be339069b4d92266370c72f03d1778cb8e76eb"
+  },
+  "ArithmeticHeights.QuotientFubini": {
+    "imports": [],
+    "olean": "1acdfe6e6648d88dc276479bcd521de425a127cbafb012d97e681935eb058e67",
+    "source": "2409d3ae58854768df964f3db1086569ad91c2b5c8fecf8fa7de5ac5f953d490"
+  },
+  "ArithmeticHeights.RestrictScalars": {
+    "imports": [
+      "ArithmeticHeights.RowEntryHeight"
+    ],
+    "olean": "a14cbb91467ff2cc0600970abecf9ad43ce0a03213114d5300430c3e84fd7577",
+    "source": "e84d03e39ec896a43697b0101ce9e96a453d43ab8b6661c9d51a0c6f1753d63b"
+  },
+  "ArithmeticHeights.RowEntryHeight": {
+    "imports": [
+      "ArithmeticHeights.Hadamard",
+      "ArithmeticHeights.Matrix",
+      "ArithmeticHeights.Nonarchimedean",
+      "ArithmeticHeights.RowSpace"
+    ],
+    "olean": "c150e753b61e283d30a2c19bb4b9f87de5fdea57ab8196a12af6fda09e567ec1",
+    "source": "21e95f580f59b61bddf2add9028c44e13f3a500a79c59b904283d60e5c6a427a"
+  },
+  "ArithmeticHeights.RowSpace": {
+    "imports": [
+      "ArithmeticHeights.Subspace",
+      "ArithmeticHeights.Matrix"
+    ],
+    "olean": "a6a33ca3bc50066a2839e33f9b8377ed573e26ec5464568181425e93982fb9d4",
+    "source": "9e7c51767eadd5603dc2cf7a9e88255c00e6991b22e3a9cbcfa0bb4f85ea0d39"
+  },
+  "ArithmeticHeights.SRegulator": {
+    "imports": [
+      "ArithmeticHeights.SUnitTheorem"
+    ],
+    "olean": "e4e8d7770da7371e57460d9d655e047cfd51ce5633d4b021b02c0de1ba7f15e5",
+    "source": "9a5413044b6e7590ed2166d31376b3878808b3ac4cea05551674788225c1fe13"
+  },
+  "ArithmeticHeights.SUnit": {
+    "imports": [
+      "ArithmeticHeights.UnitHeight"
+    ],
+    "olean": "9eea9e1b496b8bfbe5a8790c54ea3a3bad2b540676f66dc90b4e791f3a5ef440",
+    "source": "a6db8db1c74e17dd4dfaff89cb1c6444637883e29b3682c8bfb589931c2ac300"
+  },
+  "ArithmeticHeights.SUnitTheorem": {
+    "imports": [
+      "ArithmeticHeights.SUnit"
+    ],
+    "olean": "2431218b12ee77e2dec25ab287f05e37d1b3588b44575b1894cd6c19f8b58339",
+    "source": "d6fd06bbed9b3f9c1f3fda1ea004adc7b885d5a5967e00b7768f7b17102622b5"
+  },
+  "ArithmeticHeights.SliceBound": {
+    "imports": [
+      "ArithmeticHeights.GaussMeasure",
+      "ArithmeticHeights.LogConcave"
+    ],
+    "olean": "47ed8d29b031b307b3fa8a5a46009869897d89d03e3e992cc13a0905665b3603",
+    "source": "d7a54b0c37a7d2eddfb1c7e37b3fa09cea957704de0423e2bcdfd8bdf7fcab1c"
+  },
+  "ArithmeticHeights.Subspace": {
+    "imports": [
+      "ArithmeticHeights.Absolute",
+      "ArithmeticHeights.Arakelov",
+      "ArithmeticHeights.Plucker"
+    ],
+    "olean": "7d9ca885e8e8968eb908cc7a44111dfed943f08dafc303728a9bd423eb570c2c",
+    "source": "e7d47cd9a065202debcc4964e121b6fab6c8670f264a233aa17ac52828ddd4cf"
+  },
+  "ArithmeticHeights.SuccessiveMinima": {
+    "imports": [],
+    "olean": "cca7c302f66b1f53cb3fa61d136d0d9a2d66692c7b7de90694a15ff3c8959c51",
+    "source": "03937568c8f0da73cf3e9cfa06ea43ede1500f5959c0e74cf71b9bb147856541"
+  },
+  "ArithmeticHeights.UnitHeight": {
+    "imports": [
+      "ArithmeticHeights.Extension",
+      "ArithmeticHeights.FinitePlaceIdeal"
+    ],
+    "olean": "1358c46f5c20c8445c1c961225e97ecb0ae6e75230bf1f89f46afa19789d1822",
+    "source": "ac0c5ea91c348bcae167c52a55f45278bb4be5e543fd93db3d570e6193411998"
+  },
+  "Audit": {
+    "imports": [
+      "Q475Baker"
+    ],
+    "olean": "a88de0f98d901f667ee0ba8a47dae6ad84b835be79731012b707354b92d588fe",
+    "source": "7847f4b6f28d316e024670f8c78b08beb0f8e8d655224c1dac916fc998430dc0"
+  },
+  "DiophantineApproximation.AffineProd": {
+    "imports": [
+      "DiophantineApproximation.ApproxProd",
+      "DiophantineApproximation.SAdicHeight"
+    ],
+    "olean": "7a24f718181c01d0e2a1102d54f90d1d5b43c7529349c42ee1c020d829fbe767",
+    "source": "2d3673fa758907f1968e608f636a69a4953968b64a4b7531125881cbced450f1"
+  },
+  "DiophantineApproximation.ApproxProd": {
+    "imports": [
+      "DiophantineApproximation.ProjectiveTarget"
+    ],
+    "olean": "5fc9cacf593013338f0bc19f5b212936db530b5d47474fdd18d3ace5543720d0",
+    "source": "606e56ded5e204277d38f07fb185da7b3bf27f7d65361844283da9a057ec0b07"
+  },
+  "DiophantineApproximation.ApproximationClass": {
+    "imports": [],
+    "olean": "71704d229d27f5699aa6aef6ef31274d4ae5d4ead688d5409575a88178a046eb",
+    "source": "a48aa71888befb9899a4e9ea41e813d67e70bfa2b5ac3c60caff149ddcf40cb6"
+  },
+  "DiophantineApproximation.ApproximationDomain": {
+    "imports": [
+      "DiophantineApproximation.ModuleCovolume",
+      "ArithmeticHeights.FinitePlaceIdeal"
+    ],
+    "olean": "ad70614b890e045ba3024cfebb9c5121efc8c9628a42c4560aa20c14368cedc2",
+    "source": "60faa19bd666ceb4ef9c9e0f55543d688179677b5766ecf3de7b06e3cb13cd2a"
+  },
+  "DiophantineApproximation.ApproximationRank": {
+    "imports": [
+      "DiophantineApproximation.FieldMinkowski",
+      "DiophantineApproximation.FinitePlaceValues"
+    ],
+    "olean": "7239f67c7d9244e0110e1b2ad186a8f5155da4fa1d8a121c03a94cdcc902f2b2",
+    "source": "dc649ae91de33527e8fe0d1dc07c49ae6a916b75b5b28fbf75088efff3c6d837"
+  },
+  "DiophantineApproximation.ApproximationVolume": {
+    "imports": [
+      "DiophantineApproximation.ApproximationDomain",
+      "ArithmeticHeights.MixedLattice",
+      "DiophantineApproximation.RationalPlaces"
+    ],
+    "olean": "a01be304f7014df65a1b7ec45dc51a9724f6335fe85b48edc8ac42b468c99c6b",
+    "source": "068f3295a86890c02e79c04efa750fa432abbf58177e9a84d799e9ccf9511564"
+  },
+  "DiophantineApproximation.AuxiliaryPolynomial": {
+    "imports": [
+      "ArithmeticHeights.BombieriVaalerRelative",
+      "DiophantineApproximation.IndexConditions",
+      "DiophantineApproximation.MonomialHeight"
+    ],
+    "olean": "a6b6de9814184b7aa088a3ae944b67f8790740b92f4947827835a38320394d6c",
+    "source": "03132f2d3fa3386dbfbf3105699239a9ae02cb7e9bc3a6b17d39930fc2b71c1c"
+  },
+  "DiophantineApproximation.BoxMonomial": {
+    "imports": [
+      "ArithmeticHeights.Absolute",
+      "ArithmeticHeights.Polynomial",
+      "DiophantineApproximation.MvHasseDeriv"
+    ],
+    "olean": "a6ac8e3a8b23f9bc9badf39ff21617e5eb03e3b0a1b266c6a1c74110fe04a5d0",
+    "source": "d3aae5d444ace0c3752349e985b257c7e193b0e6ba80abb2682ba0a2b01e885f"
+  },
+  "DiophantineApproximation.ConjugatePlaces": {
+    "imports": [
+      "DiophantineApproximation.PlacesOver"
+    ],
+    "olean": "450cda0287567c801748ada183967e66ea5f7e7da60ddd9a7661889db7b6f451",
+    "source": "52211be400097dccbae886f3813b9d6c50f0e89db610d6c5746f7d52bfd88d7c"
+  },
+  "DiophantineApproximation.CountingVolume": {
+    "imports": [],
+    "olean": "9395e039efab738c81db539895d6eef5b884830e695e18d4ea3e0e86d22931a4",
+    "source": "40313063b4521010d1c081254c3ab41bb463037535379a3a2533eab31dc0bf2d"
+  },
+  "DiophantineApproximation.DecomposableForm": {
+    "imports": [
+      "DiophantineApproximation.UnitEquation",
+      "ArithmeticHeights.SUnit",
+      "DiophantineApproximation.RationalPlaces"
+    ],
+    "olean": "f10cd33c66352049e4364acd33065982ddc33979c7e77ce63b317ad71d0844c9",
+    "source": "2db186f3a72770d1a474f8738abfb5d31688e778177072f4cd51556074d197ff"
+  },
+  "DiophantineApproximation.DisjointVariables": {
+    "imports": [
+      "ArithmeticHeights.Polynomial"
+    ],
+    "olean": "8c68c76ab54bf4d46fdccbad4e46939a27a9d55a3dad28706c42bd9220ff216d",
+    "source": "6c77401adcabe6a754ffd20410c448f37d51c2ffdab372eaa8663de241a5cba9"
+  },
+  "DiophantineApproximation.EvertseLemma": {
+    "imports": [
+      "DiophantineApproximation.ReducedIntegralBasis",
+      "DiophantineApproximation.RationalPlaces",
+      "DiophantineApproximation.SIntegerApproximation"
+    ],
+    "olean": "7d2196fc62923b95cb3b0bf4c9c4d81de3a38383a7ac78457f924d90e11fc619",
+    "source": "12990cebe66c2a705b412ccc787ca2d894284e97d2a77743967f1fe08e5e5327"
+  },
+  "DiophantineApproximation.ExceptionalSubspace": {
+    "imports": [
+      "DiophantineApproximation.SubspaceHeightBounds",
+      "ArithmeticHeights.FinitePlaceIdeal"
+    ],
+    "olean": "202407f46bc1bcd16822284e790d80370e14354313bfa955096866640fc94901",
+    "source": "9784cc72d963ba9e0ebf65c39f6085cd218bebb1312c05438d4a0b4de45ac4c5"
+  },
+  "DiophantineApproximation.ExponentGrid": {
+    "imports": [
+      "DiophantineApproximation.ApproximationDomain"
+    ],
+    "olean": "fb790131f37e7a661f793ce47314143eb63b9598486dcb893619f2f704a95fd6",
+    "source": "d4de6f6680f40bea51195bd4d71e607471b8ef7d08338f30538d6361378ef6f7"
+  },
+  "DiophantineApproximation.ExtensionApproxProd": {
+    "imports": [
+      "DiophantineApproximation.ApproxProd",
+      "DiophantineApproximation.FormBaseChange",
+      "DiophantineApproximation.PlaceConjugation",
+      "DiophantineApproximation.PlacesOver"
+    ],
+    "olean": "1dc84d7b6aaad631697532c49d8b4a9eacb5861555837bbeb278b460d2d0386d",
+    "source": "352478e30d00e9ffae7de2337c73069b41f070de58939ff410b7673497d8a096"
+  },
+  "DiophantineApproximation.FieldMinima": {
+    "imports": [
+      "ArithmeticHeights.SuccessiveMinima",
+      "DiophantineApproximation.ModuleCovolume",
+      "DiophantineApproximation.ReducedIntegralBasis",
+      "ArithmeticHeights.Extraction"
+    ],
+    "olean": "8f620f1421826911ee45846a9f88d25d768aca84f6bd3e19757133954219631f",
+    "source": "58003f817f4e02026a67683140d25477118aa745323cb9935cdf0ca28ecd2708"
+  },
+  "DiophantineApproximation.FieldMinkowski": {
+    "imports": [
+      "DiophantineApproximation.ApproximationVolume",
+      "DiophantineApproximation.FieldMinima",
+      "ArithmeticHeights.MinkowskiSecond"
+    ],
+    "olean": "1dbf6cc45cbf1c585c0644e1da886daaee1797459d21501442948e5c91c1a0dc",
+    "source": "5026e3643f86fac7afe3e4eb0bdde851d4347f7f45c3b0ddf5baccadc3c1fa98"
+  },
+  "DiophantineApproximation.FinitePlaceValues": {
+    "imports": [
+      "ArithmeticHeights.FinitePlaceIdeal",
+      "DiophantineApproximation.PlacesOverFinite"
+    ],
+    "olean": "5e6b09c143249f1ab3ea82a07323969cc25dc67e160734a78f811047b1acd14b",
+    "source": "fbc20183645eb51d6457c1df9c26431f8ada3da48423989b2a2808b351936f38"
+  },
+  "DiophantineApproximation.FormBaseChange": {
+    "imports": [],
+    "olean": "3fb3150ea8ae73ca459768b715d774caa5648469096df00f8366bb6bed69b9f1",
+    "source": "a4565ef22c621f547f4f75dc86b0972d9ed0ea8799ea444d0a0fde4d989c99aa"
+  },
+  "DiophantineApproximation.FormIndex": {
+    "imports": [
+      "DiophantineApproximation.MultiHomogeneous",
+      "DiophantineApproximation.PolynomialIndex"
+    ],
+    "olean": "5e599a9921ce4b19e8e29ffd1c85dcfbbb6fcf82b125b0e576e19c6a3506663b",
+    "source": "3fafc5d43432d6edc3a08454f9eb906ad6def62579e552234416cd396f81fc43"
+  },
+  "DiophantineApproximation.FormIndexSubspace": {
+    "imports": [
+      "DiophantineApproximation.FormIndex",
+      "DiophantineApproximation.SmallPoint"
+    ],
+    "olean": "bfbacebdc99375ead5151dfafeeda71fceeeb7d7334f4f6f5586b18f9806a4d3",
+    "source": "a68a740d989a9c0b39eda96d9eb3bb583201ec4da8d66fe1e29cb255d085acc3"
+  },
+  "DiophantineApproximation.FormSpecialization": {
+    "imports": [
+      "DiophantineApproximation.FormIndex"
+    ],
+    "olean": "0dfb67cf7a6fd2a5e336bb7b2b0949501aba10861e84b78bf111f36cdb67b1ce",
+    "source": "1a95af51a0f7e0b8098aad291bcb536a96ce878ac8256746205dc51f0ed65e5f"
+  },
+  "DiophantineApproximation.FundamentalInequality": {
+    "imports": [
+      "DiophantineApproximation.PlacesOverFinite",
+      "DiophantineApproximation.PlacesOverInfinite"
+    ],
+    "olean": "7f6a355f845e2e5c5c9739c81c2b7600cc09ef5045425954f5494a2b245c8c3e",
+    "source": "2f3f8df831b6586ed0ec2a7649748b504384d2640be59c35a3115d6fc7521a21"
+  },
+  "DiophantineApproximation.GeneralPosition": {
+    "imports": [
+      "DiophantineApproximation.SubspaceHeightBounds"
+    ],
+    "olean": "e81796fd1eaa823988957e4cc1aa885796bd989debeb1768c44b8e44b29571a3",
+    "source": "ed430d5a7725a624f5f7763d58ed77d153b7740a44bf1501676aee81e7afd668"
+  },
+  "DiophantineApproximation.GeneralizedRothLemma": {
+    "imports": [
+      "DiophantineApproximation.FormSpecialization",
+      "DiophantineApproximation.RothLemma"
+    ],
+    "olean": "932b71d4e12a1ada95c734359ef298ae87b7e37fea97d6ff1d11f4b4a4f323da",
+    "source": "b9bdb3e3759834acc28aae766190aca3dc485ab4f1f064c2425d47fcc7f1d888"
+  },
+  "DiophantineApproximation.GeneralizedWronskian": {
+    "imports": [
+      "DiophantineApproximation.MvHasseDerivTaylor",
+      "DiophantineApproximation.PolynomialIndex",
+      "DiophantineApproximation.Wronskian"
+    ],
+    "olean": "ed562bada222c742c219c9a90a0d5c5c992ef60831e3740d93d15b5ee2b4d666",
+    "source": "8c5504a737e6d5e99e9f858579b4e15ddd1a7c56e8e79d6b12fd2dc744321d41"
+  },
+  "DiophantineApproximation.GlobalBound": {
+    "imports": [
+      "DiophantineApproximation.FundamentalInequality",
+      "DiophantineApproximation.SAdicHeight"
+    ],
+    "olean": "e25adc077b82f3eac462599a857c6c94dabf676ad474108bb05cbe01bf5a6efe",
+    "source": "82037ea9e7485f28b16e12ed8ff9378ad3fa4d42fbe01b4a0c260934aa99f697"
+  },
+  "DiophantineApproximation.HeightTransport": {
+    "imports": [
+      "ArithmeticHeights.Polynomial"
+    ],
+    "olean": "ad09f57276820bdf7f6bb6fd0f78a168e60b395b91e8a3f8c79205cc88cdab61",
+    "source": "692478ed8fa69215b06666bc68ec97208f2dc519b4fbbae3435f68ffe1d19408"
+  },
+  "DiophantineApproximation.IndependentHeights": {
+    "imports": [
+      "DiophantineApproximation.ApproximationClass"
+    ],
+    "olean": "d10ecad081e6f1753b546ba203d873b4a4def92210263ca7d57eda6bacced664",
+    "source": "4aad55daad1798483c64c5d580821b75bd1388bfbabe03f9443e4d0a1a92734e"
+  },
+  "DiophantineApproximation.IndexConditions": {
+    "imports": [
+      "DiophantineApproximation.BoxMonomial",
+      "DiophantineApproximation.CountingVolume",
+      "DiophantineApproximation.PolynomialIndex"
+    ],
+    "olean": "c468e0b86b057af1e95a7b15dd59642457e11b51542d4e99676195194a9e9150",
+    "source": "8b0158ee1129f3c4d9a60298c33aefebe212ef9965f97292e69604c6a832b794"
+  },
+  "DiophantineApproximation.IndexRename": {
+    "imports": [
+      "DiophantineApproximation.BoxMonomial",
+      "DiophantineApproximation.PolynomialIndex"
+    ],
+    "olean": "5575cbb27fdb0415e77f681cdd3e460ff0f1468d3b6f6973fab88886a82dbd42",
+    "source": "a6b613f2e5ce04c6bafe59e4de2198091042c8f7c18c720f57d37ef089be9393"
+  },
+  "DiophantineApproximation.LinearFormSubspaces": {
+    "imports": [
+      "DiophantineApproximation.SubspaceAlgebraic",
+      "DiophantineApproximation.RationalPlaces"
+    ],
+    "olean": "866ab9f22350dfeebd2661536285bb5131d0d320f0c5a01aab22e3e9cca4470f",
+    "source": "e0a9a2e3d42af6012801dfb98c5b02e645bf418bc2a6f3925cb29ecd9a6f4d81"
+  },
+  "DiophantineApproximation.LinearFormValue": {
+    "imports": [],
+    "olean": "6dc524cb87f408d0f0b756aeb69cf3be751f88bbf670a14a1e096ff061837b53",
+    "source": "b7fad05cf70dc9b9ff7d4bc3fe5742952282bf7f77ec8f0d7b64894872179483"
+  },
+  "DiophantineApproximation.LocalExtension": {
+    "imports": [
+      "DiophantineApproximation.PlacesOver"
+    ],
+    "olean": "277f7f087c7a93aff61ee9ecad6d6abafc7075fe6d407b8fc1353a1499292149",
+    "source": "e8501df541ff2069cae1e0afa654132758803cd8361fba28040fa357e15f5d8d"
+  },
+  "DiophantineApproximation.LogComparison": {
+    "imports": [],
+    "olean": "4b21457dcc6ea970de94c5cb5f40882db643a22f18f08882af0a5fa12e3e08bc",
+    "source": "fbd2312711bacb7770b5c2dab9a31367eba1da5b4366b40df9aac16bb977f88f"
+  },
+  "DiophantineApproximation.MinimaBounds": {
+    "imports": [
+      "DiophantineApproximation.ApproximationRank",
+      "DiophantineApproximation.SubspaceHeightBounds"
+    ],
+    "olean": "5a7370622cac88ca552a2910149ddee22761799eaf9bfcbd231bde532e7a30d8",
+    "source": "538d0c3facbcacf7678c7bc225f9bb2569ae16f4ea21121c5a23d231a71d82f4"
+  },
+  "DiophantineApproximation.MinimaGrid": {
+    "imports": [
+      "DiophantineApproximation.WedgeDomainAt",
+      "DiophantineApproximation.ExponentGrid"
+    ],
+    "olean": "2e24467d42f2e0b5a7a0d34c0b584edccd3fa533a1ba41345a05455a21d61797",
+    "source": "108a1361cf745bdc6d9240a4daffb2dfbf280c785141980eeca115f678bb3067"
+  },
+  "DiophantineApproximation.ModuleCovolume": {
+    "imports": [
+      "DiophantineApproximation.FinitePlaceValues",
+      "ArithmeticHeights.FinitePlaceIdeal",
+      "ArithmeticHeights.MixedLattice",
+      "ArithmeticHeights.PseudoBasis",
+      "DiophantineApproximation.SAdicHeight"
+    ],
+    "olean": "f7660433ab3d84082afd4afd15ac01baf11beacc2496f521eb818dc3758fdd7a",
+    "source": "479ef3c5958cef0b1fd8a3721c37baca2739501713fdefddeecdce4c95deb27a"
+  },
+  "DiophantineApproximation.MonomialDeviation": {
+    "imports": [],
+    "olean": "98a1e45db6bdcaa67a4dba2059e74fda2c3d45c9a11f1b933f8c0f71d4664d18",
+    "source": "cddb37d72299579c084b8a42890dcebf4b23b40fa0c589d8e514b9cffca3e38e"
+  },
+  "DiophantineApproximation.MonomialHeight": {
+    "imports": [
+      "DiophantineApproximation.BoxMonomial",
+      "DiophantineApproximation.MvHasseDerivHeight"
+    ],
+    "olean": "a6d601e9daac4eee356e0811682403b0fb70aa823a1f58f317dd51298a8c9cdd",
+    "source": "e9ee0ad356ab405b874336daae31a3e39a5d8d6f0e0a78355b92171d60660efb"
+  },
+  "DiophantineApproximation.MultiHomogeneous": {
+    "imports": [
+      "DiophantineApproximation.MvHasseDeriv"
+    ],
+    "olean": "401be1ab7133a7f06bf6f408864238b9e2ad18749461bc744cece8c996397ad7",
+    "source": "47f0d4ed4f33b9fca81541517c5af2d3d1cc347399756f9d181a92a302dbbe91"
+  },
+  "DiophantineApproximation.MvHasseDeriv": {
+    "imports": [],
+    "olean": "e04c70dd219578c64695ceaa7a29e43b31b88523fceea403b5d93b9032d20219",
+    "source": "a70bfffa0e539898ef83904f34f5cf52a73d4c5a5ebe11a09bcce60b084576a8"
+  },
+  "DiophantineApproximation.MvHasseDerivHeight": {
+    "imports": [
+      "ArithmeticHeights.Polynomial",
+      "DiophantineApproximation.MvHasseDeriv"
+    ],
+    "olean": "2a590cacd6340d0fce9461719103b5adcb03f2e051ea12689516362877d38f37",
+    "source": "7a9c3e3f7fb34294a93ccccc59ba4a9e2906e96184ab13483918084d7006195f"
+  },
+  "DiophantineApproximation.MvHasseDerivTaylor": {
+    "imports": [
+      "DiophantineApproximation.MvHasseDeriv"
+    ],
+    "olean": "34a170a21c941fe7d2557ffc562ca309a881a955f7a01f6b173047f06aa0a634",
+    "source": "a61bb36feb70c10df85fc990d8e5f7fc03dad9927a83dc5f69795fb8cd09a96f"
+  },
+  "DiophantineApproximation.MvPolynomialEvalBound": {
+    "imports": [
+      "DiophantineApproximation.BoxMonomial",
+      "DiophantineApproximation.MvHasseDerivHeight",
+      "DiophantineApproximation.MvHasseDerivTaylor"
+    ],
+    "olean": "1ceee11271b323422f27b3cfed333de2ad9935ec1bac7b4d1fa58b017d5cc7af",
+    "source": "6c1ee9934984863100346e260cce9dbc59b6a3602cad8c99df6d11d9e2240d53"
+  },
+  "DiophantineApproximation.Nonarchimedean": {
+    "imports": [],
+    "olean": "7c32d9207da2f666fe5b1d7b8b5bb2ba66893af9b612a3aebac07620f8e7aa93",
+    "source": "739bed42b00100b41b0d88e4e2491046d5ef74270e4cee29301bfcbfc6effbbc"
+  },
+  "DiophantineApproximation.NormForm": {
+    "imports": [
+      "DiophantineApproximation.SIntegerSquares",
+      "DiophantineApproximation.UnitEquationSeveral"
+    ],
+    "olean": "4b66dcfd25c9ee0ffa19be361ba9d480144e5c9b95c8b26c80e8d35f570a1c77",
+    "source": "8532b42ecd0b3561cd8092959c7ad45795eea68a78eb69d1a9f8325c7f16f6e2"
+  },
+  "DiophantineApproximation.ParametricSubspace": {
+    "imports": [
+      "DiophantineApproximation.WedgeExponentBound",
+      "DiophantineApproximation.WedgeRecovery",
+      "DiophantineApproximation.MinimaGrid",
+      "DiophantineApproximation.PenultimateMinimum"
+    ],
+    "olean": "e4faac9c9eb82fa4626d7b38f26c93589af5d92a79ed718b321a1eccd6495078",
+    "source": "1aa4a2933760173270580e8fdd5512b3bf6e866576a8f4b2b72841fa549479a9"
+  },
+  "DiophantineApproximation.PenultimateMinimum": {
+    "imports": [
+      "ArithmeticHeights.NorthcottSubspace",
+      "DiophantineApproximation.ExceptionalSubspace",
+      "DiophantineApproximation.FormIndexSubspace",
+      "DiophantineApproximation.GeneralizedRothLemma",
+      "DiophantineApproximation.LogComparison",
+      "DiophantineApproximation.SubspaceKeyInequality",
+      "DiophantineApproximation.SubspaceNormal"
+    ],
+    "olean": "14c98b5c6fd963f92be63066ce7042bd20fc6acd8060a408b14a0b916d7ff259",
+    "source": "b0bdb43701e1832cd5a859429ffd6007d860fa7d904c4b87a0e95f3b87682bde"
+  },
+  "DiophantineApproximation.PlaceConjugation": {
+    "imports": [
+      "DiophantineApproximation.ConjugatePlaces",
+      "DiophantineApproximation.LocalExtension",
+      "DiophantineApproximation.PlacesOver"
+    ],
+    "olean": "79b18a41147f0f2d2fbe887b8836979d8e6a99df792bc82f1d3e1de8594e4332",
+    "source": "e2aa8b5230c63453d9a25bcf8d7c0bdc0b907d8eb0643a13648e95105cbd742b"
+  },
+  "DiophantineApproximation.PlaceProd": {
+    "imports": [
+      "DiophantineApproximation.SAdicHeight",
+      "DiophantineApproximation.NormForm"
+    ],
+    "olean": "086bb30a0e62643ed82f3c69aa37c0933a15cc7e57b5ccda0e38f986803f2bd4",
+    "source": "2495626ea199a37f9910a6915938415448b80509240800b20249a729afb2f19e"
+  },
+  "DiophantineApproximation.PlacesOver": {
+    "imports": [
+      "DiophantineApproximation.PlacesOverFinite",
+      "DiophantineApproximation.PlacesOverInfinite"
+    ],
+    "olean": "17dd721725ea3436882f877bb690dafc0bb3df3c03fef9f327ed6776ca5876cd",
+    "source": "f7fd7551b77e4c48f9fbbfd94abadd5135e8760aee616f7ae96e0e1dad143f5b"
+  },
+  "DiophantineApproximation.PlacesOverFinite": {
+    "imports": [
+      "DiophantineApproximation.Nonarchimedean"
+    ],
+    "olean": "6ffbe368c82c14bb12345df3f5270a002db4511421befbd39f2191caf23e9947",
+    "source": "0a8011679fa8dc4a6cd8ffcecc315f2709d018a54aff3fd987f1e34107b0c7f0"
+  },
+  "DiophantineApproximation.PlacesOverInfinite": {
+    "imports": [],
+    "olean": "a901c9fbf6bbdd9d4c53fb990f1793aa7e51f3727e412cae9866f771c22a853a",
+    "source": "42b1ceb3551605374103df5d30ed375ee70baa7116c2493c5e8b38357ea7c2fd"
+  },
+  "DiophantineApproximation.PolynomialDeterminantHeight": {
+    "imports": [
+      "ArithmeticHeights.Gelfond",
+      "DiophantineApproximation.BoxMonomial",
+      "DiophantineApproximation.HeightTransport"
+    ],
+    "olean": "37c2672855f426b308aebc21dede5b54587ded884d550b642332dec66f53886b",
+    "source": "077c2a48779e7958a01f18a1449b0e2405cd813df7a037987697b4076026f0a0"
+  },
+  "DiophantineApproximation.PolynomialGrid": {
+    "imports": [
+      "DiophantineApproximation.MvHasseDeriv"
+    ],
+    "olean": "835dd0f2e8284c6bd7aacda370b23670c5af9ba79100b9882b144c0b05180b76",
+    "source": "bc4efbde15567276f8fa1c2a8f84d79402fac7340dc541a98f8174ae5535510b"
+  },
+  "DiophantineApproximation.PolynomialIndex": {
+    "imports": [
+      "DiophantineApproximation.MvHasseDerivTaylor",
+      "DiophantineApproximation.WeightedOrder"
+    ],
+    "olean": "c3fc03c0de79d1fff62b8172f0b34655e3164db169d8a3453898f26b45307efb",
+    "source": "2bbd4b0178b9ac6f41e725c34af109b337c3b21fa9590c56fbbff1293db70087"
+  },
+  "DiophantineApproximation.ProjectiveTarget": {
+    "imports": [
+      "DiophantineApproximation.RothInfinity"
+    ],
+    "olean": "08e5a30fcee964d481312a508f0d8c833cc92519d06eb59b360168e04abf6f44",
+    "source": "354119e337062cd2fb448c7db951d65789a50f521911d0700ed1750b867c0b52"
+  },
+  "DiophantineApproximation.RationalPlaces": {
+    "imports": [
+      "DiophantineApproximation.PlacesOverFinite"
+    ],
+    "olean": "e166c13dcc75a2382d11fe1b2ba2680c7d8edb8c40c84ce665bdb26296004e45",
+    "source": "13e51706870abf33d5a6fd1633746d2091aaafae68b188084d416fae8111b761"
+  },
+  "DiophantineApproximation.ReducedIntegralBasis": {
+    "imports": [
+      "ArithmeticHeights.MinimaBasis",
+      "ArithmeticHeights.MinkowskiSecond"
+    ],
+    "olean": "4ce8b43c8093c5032867e06588b2d9d7fca9b202b56c0fe7a7cb546c65e595f3",
+    "source": "b0ac25e73231d8140a28f20352d0df56499e3387e63d558dc4d6d4c2848bb7b5"
+  },
+  "DiophantineApproximation.RepetitionSubspaces": {
+    "imports": [
+      "DiophantineApproximation.SimultaneousSubspaces",
+      "DiophantineApproximation.PlacesOverFinite",
+      "DiophantineApproximation.RationalPlaces",
+      "DiophantineApproximation.SAdicHeight"
+    ],
+    "olean": "438577208a401de8c6f867f2a9e6ba789232f400b223499550661f634065623a",
+    "source": "304e35b34862e94ba559ff4d84360ae810bca4e8c52a314dc97469a7b70928f1"
+  },
+  "DiophantineApproximation.RothAuxiliary": {
+    "imports": [
+      "DiophantineApproximation.AuxiliaryPolynomial",
+      "DiophantineApproximation.HeightTransport",
+      "DiophantineApproximation.MvPolynomialEvalBound",
+      "DiophantineApproximation.RothLemma"
+    ],
+    "olean": "a9d614b3d3c246dfc43f6f4b3bda08fa37ac0ffbbc8f1f270cb380fe0cff4423",
+    "source": "0011cdc84f593a055fbdf3b35401fd67b0691b2868e5064088dbc55387f29a6b"
+  },
+  "DiophantineApproximation.RothBaseCase": {
+    "imports": [
+      "ArithmeticHeights.Gelfond",
+      "DiophantineApproximation.IndexRename"
+    ],
+    "olean": "37699f2b0af4f9207094da2b96eb23dd0da1f54d3f569642fd2325575f5f9913",
+    "source": "05010a65f030a9ffad2cabdbda4f79cb6736c43e277e0dde3fa62a35752dcfc1"
+  },
+  "DiophantineApproximation.RothClass": {
+    "imports": [
+      "DiophantineApproximation.IndependentHeights"
+    ],
+    "olean": "48456606b3e9ac21a5dcca63715a81257d59ed13238a88b59f4440c6fb88c5be",
+    "source": "17512f0d4b9a2245aca593cabde9d2b5da53373502f823710a5f391402f82fdb"
+  },
+  "DiophantineApproximation.RothDecomposition": {
+    "imports": [
+      "DiophantineApproximation.GeneralizedWronskian",
+      "DiophantineApproximation.IndexRename"
+    ],
+    "olean": "eb82809333e3d72b811a60bdeeff5a2ef137b92e67e33ac6dea2df3b0380d90c",
+    "source": "d5320223ae5f16155f9207d5664bd6a3e7dbc9c24fc3b1bbff368d40cdf373e1"
+  },
+  "DiophantineApproximation.RothDeterminant": {
+    "imports": [
+      "DiophantineApproximation.IndexRename",
+      "DiophantineApproximation.MvHasseDerivHeight",
+      "DiophantineApproximation.PolynomialDeterminantHeight"
+    ],
+    "olean": "939fff6af7c4c835df6453cd21e2cc27a2003549d3a72f716a131ccaf269f4a0",
+    "source": "93562645f2008d5bcc79725962f2df70463a421e654f2cfe4e338de39b2a1ad3"
+  },
+  "DiophantineApproximation.RothEstimates": {
+    "imports": [],
+    "olean": "5805f9cba9d7026cc0b225d77f3e849a1d3f36f2f8af45972cdb0d7fb37f7e75",
+    "source": "f6fa3556ebeba11c12d5a97d12648e9f1eb6762481bd17fd423f791bfe203bd3"
+  },
+  "DiophantineApproximation.RothInfinity": {
+    "imports": [
+      "DiophantineApproximation.PlacesOver",
+      "DiophantineApproximation.RothTheorem"
+    ],
+    "olean": "4e0fcf403cc65867c74ed7b37d1df534605acd4da6b3f72ad16d79206c5a8331",
+    "source": "a8dd4fe521d416961a0284a0675351dea6fce771da0ceca7b04e3d4eda6e3386"
+  },
+  "DiophantineApproximation.RothKeyInequality": {
+    "imports": [
+      "DiophantineApproximation.GlobalBound",
+      "DiophantineApproximation.RothLocalBound"
+    ],
+    "olean": "abce37c075e426741889482d35c94f32c5a758c626f9f6f59eaf056866dd108f",
+    "source": "2ff13e5b004a5be1b8b48d8ea9e8063dce2d9c91514a7153bf446e7d5ce516a9"
+  },
+  "DiophantineApproximation.RothLemma": {
+    "imports": [
+      "DiophantineApproximation.DisjointVariables",
+      "DiophantineApproximation.RothBaseCase",
+      "DiophantineApproximation.RothDecomposition",
+      "DiophantineApproximation.RothDeterminant",
+      "DiophantineApproximation.RothEstimates"
+    ],
+    "olean": "79c8c6bb76ccc32f4a2f299797578eba4e5da336591aaa4ff66829aad85d2e5c",
+    "source": "e96ac1f3c9c2905c3eeb300346c34ff1d716dcaf0df74a0a1d28e34832c86021"
+  },
+  "DiophantineApproximation.RothLocalBound": {
+    "imports": [
+      "DiophantineApproximation.IndexConditions",
+      "DiophantineApproximation.MvPolynomialEvalBound"
+    ],
+    "olean": "6d608ecc8b39dffe493f523e55aec22bbd4dc7448c95d03e1c69d62708879946",
+    "source": "8d1b3d31f475ea7523da00b37b0651a7d6c7b1e6103bb392cb29cf835b2f565d"
+  },
+  "DiophantineApproximation.RothTheorem": {
+    "imports": [
+      "DiophantineApproximation.LogComparison",
+      "DiophantineApproximation.RothAuxiliary",
+      "DiophantineApproximation.RothClass",
+      "DiophantineApproximation.RothKeyInequality"
+    ],
+    "olean": "5787c379b6441c5c958f01d9c1a7abc7d3157f34478d4aa37c12efa868317a49",
+    "source": "0bd4b26856a1e27c3fca390812d8338e735f1d54f7ee106bba355dd91a566e94"
+  },
+  "DiophantineApproximation.SAdicHeight": {
+    "imports": [
+      "ArithmeticHeights.SRegulator",
+      "DiophantineApproximation.SIntegerLocalization"
+    ],
+    "olean": "57af20bc6aeb27e303aba59a0e620370c0a4d8ae366a629c50c7c2fc901be29d",
+    "source": "851ef8c722070472466baa631ddbe3903690c4427bde79458d1446f11010bda4"
+  },
+  "DiophantineApproximation.SIntegerApproximation": {
+    "imports": [
+      "DiophantineApproximation.ReducedIntegralBasis",
+      "ArithmeticHeights.FinitePlaceIdeal",
+      "DiophantineApproximation.FinitePlaceValues",
+      "DiophantineApproximation.PlacesOverFinite"
+    ],
+    "olean": "c80963899349ca065b27a2f3e8ec8936a65ad668df6f4a72ffcff44297bd34eb",
+    "source": "ed3ac8c10320b89a6c864917b4e08c25ab03fcc41d70412e26eee6dc2e5afeb8"
+  },
+  "DiophantineApproximation.SIntegerLocalization": {
+    "imports": [
+      "ArithmeticHeights.SUnitTheorem"
+    ],
+    "olean": "854951f9131b738f46c1e6a0dc692d52dca15275e2626fa6d3e5b2b245e9a93d",
+    "source": "5c6221f991bdc73e39149db3f6d896740c50c0fda4857ebd3bf76c13fd078c1b"
+  },
+  "DiophantineApproximation.SIntegerSquares": {
+    "imports": [
+      "ArithmeticHeights.SUnitTheorem",
+      "DiophantineApproximation.SIntegerLocalization",
+      "DiophantineApproximation.UnitEquation"
+    ],
+    "olean": "0a751e76ffde7c4eaaae0368ddcb730d3b4179689b10b1bae563052d75a489a9",
+    "source": "1d392ababb0bc2a92189fc34db6042d05e23793ea3a361a8e17ba74e6858f209"
+  },
+  "DiophantineApproximation.SimultaneousSubspaces": {
+    "imports": [
+      "DiophantineApproximation.LinearFormSubspaces"
+    ],
+    "olean": "4077008867ff153e553d00c563a4cd37b9ce1a78234457c894b22385122fdf96",
+    "source": "048c47fb9694c4afb4d7f7110c42e08eae7d68548315a42f2cf93f201a893c7a"
+  },
+  "DiophantineApproximation.SmallPoint": {
+    "imports": [
+      "DiophantineApproximation.MultiHomogeneous",
+      "DiophantineApproximation.MvHasseDerivTaylor",
+      "DiophantineApproximation.PolynomialGrid"
+    ],
+    "olean": "2be329535f60e558798977b70ddef4e0ebd2eb1c8e34c5f0262e40c1519f8bd3",
+    "source": "28b0cce60864c888fa7d8371ccb368bab0dce57f5fea433fbb36351ae6ab570a"
+  },
+  "DiophantineApproximation.SubspaceAffine": {
+    "imports": [
+      "DiophantineApproximation.AffineProd",
+      "DiophantineApproximation.SubspaceAlgebraic",
+      "DiophantineApproximation.PlacesOver",
+      "DiophantineApproximation.SubspaceReduction"
+    ],
+    "olean": "503b1b0f5f5dc6dd6423722d1cdc41198ddbfa0be1e657b4da84b1e83d708cc9",
+    "source": "f2d4cc13f09da10e086f308be4fa9725ea449898ddced3ea491b6d66ca011d0a"
+  },
+  "DiophantineApproximation.SubspaceAlgebraic": {
+    "imports": [
+      "DiophantineApproximation.ExtensionApproxProd",
+      "DiophantineApproximation.SubspaceTheorem",
+      "ArithmeticHeights.Extension",
+      "DiophantineApproximation.PlacesOver"
+    ],
+    "olean": "b794535406481a4407d69b9b8fb9ee5c332de5c27c81401fd2653e2c993fd800",
+    "source": "02a8bd7edcb08fac785611b584d51e90fd2570614f5083b21b475c6a6d3bc9da"
+  },
+  "DiophantineApproximation.SubspaceAuxiliary": {
+    "imports": [
+      "ArithmeticHeights.BombieriVaalerEntries",
+      "ArithmeticHeights.Gelfond",
+      "DiophantineApproximation.MonomialDeviation",
+      "DiophantineApproximation.PolynomialDeterminantHeight",
+      "DiophantineApproximation.MultiHomogeneous",
+      "DiophantineApproximation.MvHasseDerivHeight"
+    ],
+    "olean": "e4ae602f4eb3dc66e42a26ce13129ccfa2e027a04d35a89badcc880aa3f0f50e",
+    "source": "1a5afd0dbf2dd99685c5493ce9c1032399fea432beb50dd9e7c08a97d4b2198a"
+  },
+  "DiophantineApproximation.SubspaceGeneralPosition": {
+    "imports": [
+      "DiophantineApproximation.SubspaceAlgebraic",
+      "DiophantineApproximation.GeneralPosition",
+      "ArithmeticHeights.Northcott",
+      "DiophantineApproximation.SubspaceReduction"
+    ],
+    "olean": "a65de2572388b7b4c5f3dd18fa2e85c3dd4cb9a559d07d9409f700a1d7519137",
+    "source": "74db7b77836d8458efa173d20195415f9d5f785d5881656305caa30987e64013"
+  },
+  "DiophantineApproximation.SubspaceHeightBounds": {
+    "imports": [
+      "DiophantineApproximation.SubspaceNormal",
+      "DiophantineApproximation.LinearFormValue",
+      "DiophantineApproximation.ApproximationRank"
+    ],
+    "olean": "a0b5d67e5f8f47afc22784f41b0d41ad24d2c8e9a91788b296f2c39f9d76e970",
+    "source": "eba69cfbd79fd29c4983f9c1d0c4058428e27a5c71d148527413a232de6a1b34"
+  },
+  "DiophantineApproximation.SubspaceKeyInequality": {
+    "imports": [
+      "DiophantineApproximation.ApproximationDomain",
+      "DiophantineApproximation.GlobalBound",
+      "DiophantineApproximation.SubspaceValueBound"
+    ],
+    "olean": "176e5d9afa2cf7aaaa5134f62c6142658917acd27d1c3d1431f6f67cd84cb481",
+    "source": "d16b302444b5c56e2abae6e9c9bf8771ed6b73b4620d611cae32aa62280f8a9b"
+  },
+  "DiophantineApproximation.SubspaceNormal": {
+    "imports": [
+      "ArithmeticHeights.Duality",
+      "DiophantineApproximation.WedgeForm"
+    ],
+    "olean": "cf6a0f15dd73f7208cc19c831d5f6a8742a14f26cc65749fecb7314fb872cbc6",
+    "source": "231136020475faabbd01d33dc898e55c5a6e5871b0fe467690667817e88f1b5d"
+  },
+  "DiophantineApproximation.SubspaceReduction": {
+    "imports": [
+      "DiophantineApproximation.ApproxProd",
+      "DiophantineApproximation.ApproximationDomain",
+      "DiophantineApproximation.UnitNormalization"
+    ],
+    "olean": "cebc5c3033ab7aa39a1de548b5796144ae405d703ab0cfcf5546b24b98508a40",
+    "source": "e2aa0bfecef03efb7d1964f136192f2920ca947fcb92eb4ec3736c16e564db3c"
+  },
+  "DiophantineApproximation.SubspaceTheorem": {
+    "imports": [
+      "DiophantineApproximation.SubspaceReduction",
+      "DiophantineApproximation.ParametricSubspace",
+      "ArithmeticHeights.Northcott"
+    ],
+    "olean": "85c37f0696cfce92d26d05c9fe62859d54ac495870302bd38efcf24a1d3969cd",
+    "source": "c56bd26843d32244dc80379f2b5edbe0da94bb4dfcc2af7cae80701bf2d462f8"
+  },
+  "DiophantineApproximation.SubspaceValueBound": {
+    "imports": [
+      "DiophantineApproximation.MvHasseDerivHeight",
+      "DiophantineApproximation.MvPolynomialEvalBound",
+      "DiophantineApproximation.SmallPoint",
+      "DiophantineApproximation.SubspaceAuxiliary"
+    ],
+    "olean": "211edab83a64da3bdc7b622728adb67fcb5654fa7475a1d0e6649044606f720a",
+    "source": "ba6cbbce6013f548b5a4382d8a4725b0eabc0f72ec0101b5b8ce8f1a72e9d826"
+  },
+  "DiophantineApproximation.SumForms": {
+    "imports": [
+      "DiophantineApproximation.AffineProd",
+      "DiophantineApproximation.PlaceProd",
+      "DiophantineApproximation.HeightTransport"
+    ],
+    "olean": "b160006b9597ef262112947075dbc14ab0b456e2de8dc6d0a6761331854fdb3c",
+    "source": "48d9afd76f99825baa2fda6d128e5bccae2503d7b8eaa722398f0e3db186f01f"
+  },
+  "DiophantineApproximation.UnitEquation": {
+    "imports": [
+      "DiophantineApproximation.SubspaceGeneralPosition",
+      "ArithmeticHeights.SUnit",
+      "DiophantineApproximation.AffineProd",
+      "DiophantineApproximation.SAdicHeight",
+      "DiophantineApproximation.RationalPlaces"
+    ],
+    "olean": "988eed89b66b5f86fe8b690024956dbc2f213d96063b50b13aad58bf97a82bfe",
+    "source": "3f06b0015c6ecd2c2cf88b277c73ed0b2c651227de4e0a372a088073c640d022"
+  },
+  "DiophantineApproximation.UnitEquationSeveral": {
+    "imports": [
+      "DiophantineApproximation.UnitEquation",
+      "DiophantineApproximation.LinearFormSubspaces",
+      "ArithmeticHeights.SUnit",
+      "DiophantineApproximation.AffineProd",
+      "DiophantineApproximation.RationalPlaces",
+      "DiophantineApproximation.RepetitionSubspaces",
+      "DiophantineApproximation.SAdicHeight"
+    ],
+    "olean": "bf380df0d4c41a2aa35c7998f4ed22899937d7bf6e4ae612a10d35a0e9dafe49",
+    "source": "d814056aa7a858a3a7f1b999d4babf0fad4732a24c040519cf692b76f148ce10"
+  },
+  "DiophantineApproximation.UnitNormalization": {
+    "imports": [
+      "ArithmeticHeights.Affine",
+      "ArithmeticHeights.SRegulator",
+      "ArithmeticHeights.LinearForm",
+      "ArithmeticHeights.SUnit",
+      "DiophantineApproximation.FundamentalInequality",
+      "DiophantineApproximation.RationalPlaces",
+      "DiophantineApproximation.SAdicHeight"
+    ],
+    "olean": "deb6e767f4317abeb057e18a982fecf2cc2a333d68e06cc0417f4eb0562e797d",
+    "source": "29766bcb03a55a4a5f1375281c4b668a9cbc8d6434666db1822579e28b08e0ab"
+  },
+  "DiophantineApproximation.WedgeDomain": {
+    "imports": [
+      "DiophantineApproximation.ApproximationRank",
+      "DiophantineApproximation.WedgeForm",
+      "DiophantineApproximation.EvertseLemma"
+    ],
+    "olean": "4fb426469fc9b6f5c61a6e1ac381f5d165dd03d64f01b5fd23a488569797962c",
+    "source": "eb47b625daf0ccd579976aadff71484593c8f8eb346d8a693ba6341e3ccdb58d"
+  },
+  "DiophantineApproximation.WedgeDomainAt": {
+    "imports": [
+      "DiophantineApproximation.WedgeExponentBound"
+    ],
+    "olean": "130bff4274017a5b4e2ad97e9d130626dfdfe6bc8d225f78e2d76980c2891b7b",
+    "source": "faf402c6c82c243024f778cf9eb2d531dcd0a8d1328588a2912772eb4d34bbeb"
+  },
+  "DiophantineApproximation.WedgeExponentBound": {
+    "imports": [
+      "DiophantineApproximation.WedgeDomain",
+      "DiophantineApproximation.MinimaBounds"
+    ],
+    "olean": "13ebd569fc5de386b708c7fd878b82ae64556ea1ed928e5b0dd6fccdfa7ed2b9",
+    "source": "d54f8902166caa2cde9cdfa03e38f30963af5172375365042a926f06c67ff799"
+  },
+  "DiophantineApproximation.WedgeForm": {
+    "imports": [
+      "ArithmeticHeights.Plucker",
+      "ArithmeticHeights.CauchyBinet"
+    ],
+    "olean": "6a5fa443716e0712451e1b22c7366ecc3aed010f0587550b36c9e107d29b5058",
+    "source": "54084b86d12862b2553a43fe96c6861d139f543998b969069939f53300af36e2"
+  },
+  "DiophantineApproximation.WedgeRecovery": {
+    "imports": [
+      "DiophantineApproximation.WedgeForm"
+    ],
+    "olean": "7f8ac186942383c2a24f00bef5ad3f287bbd25251b2ed3aae74010ffec321056",
+    "source": "12eb7717c8609b050f3af0ef34b18ebc3c674ca3872f14b0146d0417849bd428"
+  },
+  "DiophantineApproximation.WeightedOrder": {
+    "imports": [],
+    "olean": "f8ea4be9a4375c6a6aa8b1265b664fc32e3d405d9e617f2c51cb38c4b83cc45d",
+    "source": "b00ea48effaeb1f354b47a0446fbccf2a45b2722c96b2eaec687938eddd1fab8"
+  },
+  "DiophantineApproximation.Wronskian": {
+    "imports": [],
+    "olean": "2fabf398dce2e64941fa7c0fcd7d553bb7ad46a5d8fab3637fb732b111e63fb7",
+    "source": "257012c90dafdaadb00e93755530b4604fdb6ca9eccb367b39701e79bb1e6959"
+  },
+  "Evertse1984.AdmissiblePoints": {
+    "imports": [
+      "Evertse1984.SUnitSums",
+      "ArithmeticHeights.Northcott",
+      "Evertse1984.Normalization"
+    ],
+    "olean": "5d7c696a26ee921a5132d4990045ff0044275e119e34e78e0d91fc47002a1ac8",
+    "source": "a2196ddde8dcd4c2ba4dd863d9bba399f8ca2696788845165dca047caa56e4c6"
+  },
+  "Evertse1984.Normalization": {
+    "imports": [
+      "DiophantineApproximation.PlaceProd",
+      "ArithmeticHeights.SUnit",
+      "DiophantineApproximation.UnitNormalization"
+    ],
+    "olean": "a729b15be94ad8113e2e1a5622f9ccdae9ced911a5aff6c565b90087377b552c",
+    "source": "23f15be5780d3977ec7cd8379c23ab70699318e3965e330c6d4216a85923fd27"
+  },
+  "Evertse1984.PolynomialValues": {
+    "imports": [
+      "DiophantineApproximation.PlaceProd"
+    ],
+    "olean": "f8c24fc639202df0f70dbfa6e93d8f079a1e0daa6b20a0fb7a759b385cc44a0c",
+    "source": "2be69928f6d91a4070e217c3c10006338f1b33458b378458add7b191062123b8"
+  },
+  "Evertse1984.SUnitSums": {
+    "imports": [
+      "DiophantineApproximation.PlaceProd",
+      "DiophantineApproximation.UnitEquationSeveral",
+      "Evertse1984.SumForms"
+    ],
+    "olean": "4d970203d7e0fe2376d4d3ef7b50bc4ba28edef74c6f7aed7f2cfd82055896f6",
+    "source": "54377070a01a0a68966ad5137e66a67b86201db7cf0ebe32553a90a8499f7802"
+  },
+  "Evertse1984.SumForms": {
+    "imports": [
+      "DiophantineApproximation.SumForms",
+      "DiophantineApproximation.NormForm",
+      "DiophantineApproximation.SubspaceAffine"
+    ],
+    "olean": "177225e2bbc5f2428225a0c0cc866cfae304fc364bc2402fd2ea423d5b4947fa",
+    "source": "3e7d21e9b9deed1e41562254a3db8d22be1a66314bbf4b97b85848f1ed59ce4d"
+  },
+  "Matveev.Baker.AuxFunction": {
+    "imports": [],
+    "olean": "f3ba98ecb1bce72a1801ad07cb93e74f3dbcfa56640a440029c243f2e315505b",
+    "source": "8d85d0f1967f4bd67baf3acade6fca3fed65f71eb1d37e9463b8ce6bd7722a6c"
+  },
+  "Matveev.Baker.Extraction": {
+    "imports": [
+      "Matveev.Baker.AuxFunction",
+      "Matveev.Baker.QFormula"
+    ],
+    "olean": "5de68b36378dfda090c2059622e641523a72d61b1b7599d860b85a5c040a13bf",
+    "source": "f5a4b3035cba08f4f0ba69977e380016e5bd167c240d9b9acaae9cce737e67f0"
+  },
+  "Matveev.Baker.Extrapolation": {
+    "imports": [
+      "Matveev.Baker.AuxFunction",
+      "Matveev.OrderOfVanishing",
+      "Matveev.Schwarz"
+    ],
+    "olean": "d3db280740e05df09857be2f5e7d130005261392de305f3b3bb8eac4f7bae39f",
+    "source": "e24e58bb94e21d54226a6fb9688dfb1bc021d17ab60b712ce6e9d05d3b066d8c"
+  },
+  "Matveev.Baker.IntegralTerms": {
+    "imports": [
+      "Matveev.Baker.QFormula",
+      "Matveev.Baker.SizeBox",
+      "Matveev.Baker.Values"
+    ],
+    "olean": "1c653cc1a80cc6b4b970615cdb0022915376cfb82b4e59cd9b4ec7c55ff98d9f",
+    "source": "dce4c3ca1f058f00fa43da7cecb5400c9b45a06e50665983d377cf8352792f8d"
+  },
+  "Matveev.Baker.Lemma2": {
+    "imports": [
+      "Matveev.Baker.IntegralTerms",
+      "Matveev.Baker.Lemma4",
+      "Matveev.Siegel"
+    ],
+    "olean": "73aad1b638bc80fed320275183e1d6ac94b06451bef54b738745e971aa581e5f",
+    "source": "b0f25928c1485414ae8b7bd2d6b05e0bf5c093f141f43ea6ac0a816de083c5c9"
+  },
+  "Matveev.Baker.Lemma4": {
+    "imports": [
+      "Matveev.Baker.Extrapolation",
+      "Matveev.Baker.LiouvilleBox"
+    ],
+    "olean": "b31e8875ab085cbec10055937ec8f4882c2a654751de07300395271c5e65591c",
+    "source": "453cf46dbb5f71c4bf0a38e760b89565e5041c359ed3b67aa79a498fbf1c9a96"
+  },
+  "Matveev.Baker.Lemma5": {
+    "imports": [
+      "Matveev.Baker.Lemma2",
+      "Matveev.ExpPoly"
+    ],
+    "olean": "3a1daf2666c306b1ef4cf14d951ba5151fa6cd854305c9c616c7493dbbabf92f",
+    "source": "268b9d823ed3d397ad460ee74d3b09de9cc86fe91a71cf2a3bf665ff1abf99c3"
+  },
+  "Matveev.Baker.Lemma8": {
+    "imports": [
+      "Matveev.Baker.Lemma5",
+      "Matveev.Baker.Extraction",
+      "Matveev.IndependentLogs"
+    ],
+    "olean": "9ece74228e40d3ddda97ffe4f39ae359de10c4049d9cfcefa7422e604371f03b",
+    "source": "a53bc69cc168545c7d4eb106075899d3a73333dcf66b269c7c7cc4b44c65ac0d"
+  },
+  "Matveev.Baker.LiouvilleBox": {
+    "imports": [
+      "Matveev.Baker.SizeBox",
+      "Matveev.Baker.ValuesHeight",
+      "Matveev.Baker.ValuesPlaces"
+    ],
+    "olean": "6797da3b844065520240787fbca66436e34df7a2d347258d1bd109f317e216cc",
+    "source": "bf6f73b9dfeac67123fb70e1b089b342adcfe2fafed16b9b6877051646067352"
+  },
+  "Matveev.Baker.QFormula": {
+    "imports": [
+      "Matveev.Baker.AuxFunction"
+    ],
+    "olean": "97021b7a58e31d69bb1d824405fe6f8b53901551fb6d0771eb9281c08edccfe6",
+    "source": "55a82acb81b6423088988969fec6be7b1ccde5b5bc06b1677f7bf0cff6111372"
+  },
+  "Matveev.Baker.SizeBox": {
+    "imports": [
+      "Matveev.Baker.UpperBound"
+    ],
+    "olean": "deb6edaccb57ce178c449d4b11b2901166d20efaa1959b6fb17185eecb4b7e60",
+    "source": "5839107d9eb985c38abea09c790e2c9182d4e74a19afb39acd406c90d06b2535"
+  },
+  "Matveev.Baker.Theorem21": {
+    "imports": [
+      "Matveev.Baker.Lemma8"
+    ],
+    "olean": "9eb54b2739bb336044e08bdb35d69c94bcdc3b6a93a5ccb4a00e4aa5ff0f514e",
+    "source": "eab54df9c30f1a5d21f5a4617909fcbf79228f5704c6cd1378b70986029a00b6"
+  },
+  "Matveev.Baker.UpperBound": {
+    "imports": [
+      "Matveev.Baker.QFormula"
+    ],
+    "olean": "0969d5a6f779b7448d140cd8b0ed4dabb2a44e32f42809f743fb147ef7a6b5f1",
+    "source": "133401bce19c894d274bf1cff16e994e6f18ef1ce6431812281341a2c29396dd"
+  },
+  "Matveev.Baker.Values": {
+    "imports": [
+      "Matveev.Baker.AuxFunction"
+    ],
+    "olean": "a83e2c6d13c793ef1b112bafa54512b899046c3855499d21686ea886b6a22ec0",
+    "source": "ccfe745aee47ca87a3abfa66ca4da28de245a253b080f7a6b1556c02258b3f35"
+  },
+  "Matveev.Baker.ValuesHeight": {
+    "imports": [
+      "Matveev.Baker.QFormula",
+      "Matveev.Baker.Values",
+      "Matveev.HeightArith",
+      "Matveev.Liouville"
+    ],
+    "olean": "b30bf9b3d1084f1df08068707f80ae39621e127f1d8dd0b879fd7820f5febce8",
+    "source": "8c09dad195a3fce5f6175ca475885d466f9e9a19dfc98294c5bdcd33933ea38d"
+  },
+  "Matveev.Baker.ValuesPlaces": {
+    "imports": [
+      "Matveev.Baker.QFormula",
+      "Matveev.Baker.Values",
+      "Matveev.PolynomialHeight"
+    ],
+    "olean": "4ff442456b3e7ea6fe0d5256f8321ef1997386600c4feb998810c9526516fb6d",
+    "source": "f6da6de0533e60dabd175c1196a1b0500a237a0030703bc73eee955b745175ee"
+  },
+  "Matveev.ExpPoly": {
+    "imports": [],
+    "olean": "38ef178b72c0d15cb9b51696fc6cbbc24be21a5959d02c04b0287d935246cf59",
+    "source": "d2654b3d4e8430d4ae4462996c5f0c23cd9a74c8dd6c0ed2d27f4ad271a26dfd"
+  },
+  "Matveev.HeightArith": {
+    "imports": [],
+    "olean": "1ebff9b3b6781bdf54ac7e813c8488c4cb791e273ea0960b7eed4881aa119931",
+    "source": "cd86ad8a56bddf7b628a924d6cd7d1582dcd57e63d2a68ebf38141f5637464e6"
+  },
+  "Matveev.IndependentLogs": {
+    "imports": [
+      "Matveev.Liouville"
+    ],
+    "olean": "f17fa70b7172fb9b554742c5be7f4af46848e3c87f0b25663d52359f5326cb97",
+    "source": "1bfc5a524a28cc01bcaba720b48759ca2b2f2cd8b39e13426fe2765b094905e0"
+  },
+  "Matveev.Liouville": {
+    "imports": [],
+    "olean": "69e27cf61d1851a620cec20d479596f4c623a46fd93f7a4944ff5d07b9b1c366",
+    "source": "43f0cf2ecc27ef9c1f8d66e6f5489f58cb14942df6c0dc20dc0c0e6c478f73d6"
+  },
+  "Matveev.OrderOfVanishing": {
+    "imports": [],
+    "olean": "51cfe0ab15ed9006e6919d55666555bbd4a9f2c370222c5569ed571432670a44",
+    "source": "90771e1af5864a71334e9eea08204ca8463ac2429c315f68c72ba3f35978dbee"
+  },
+  "Matveev.PolynomialHeight": {
+    "imports": [
+      "Matveev.Liouville"
+    ],
+    "olean": "d75362536918d369feb0e64f409f10950706b744df13caac8f365395a8cb4bda",
+    "source": "a982c1c6d23bac1d3b02d41c608c6827c1a01276beb98360f7482342266b9488"
+  },
+  "Matveev.Schwarz": {
+    "imports": [],
+    "olean": "e8c5359ad45627c2e8d53e53f7479b8c0b5df670ba13601bb6cdf96ab90b1d87",
+    "source": "6de2965ad4ac4e549c71197348c1c27fbdfe42bc434fee4422ae67b0567adbc6"
+  },
+  "Matveev.Siegel": {
+    "imports": [],
+    "olean": "c5c679ed2e7c89676e5842a35a5183ad0fdc5e68a2bfaca6ca2ea41a2f97d67a",
+    "source": "944f3843c3d6e8aee1f14caeff9bf243e7d52239e319c8731b01e8127c11995c"
+  },
+  "Q475.AlgebraicBridge": {
+    "imports": [
+      "Q475.AlgebraicRows",
+      "Q475.SlowBridge"
+    ],
+    "olean": "eca5124fbcf075080969432e51f966fb1bf34aed4abd2df42284068d113063fb",
+    "source": "29a589a648211f63631c6cd133bc4542ab9c21db7f37fa67b6f9cb38863272cd"
+  },
+  "Q475.AlgebraicDagger": {
+    "imports": [
+      "Q475.Dagger",
+      "Q475.AlgebraicBridge"
+    ],
+    "olean": "aceb2661fb4e733782d70078e9924f9f0e2bac1d128ca977a10e637e1486755d",
+    "source": "d4904577100f23c5dc387e0ff1752e73b4755f88f701b581e214f582c54b2a10"
+  },
+  "Q475.AlgebraicPart": {
+    "imports": [
+      "Q475.Dagger"
+    ],
+    "olean": "0aeeea27a99e1a030e8e73eefb984fac69fba06e9250501ef70c9b19045bd7d3",
+    "source": "49c8e84d37605a613d4bea76073767394bf8793ce56814ab49db89dadb53679e"
+  },
+  "Q475.AlgebraicProjection": {
+    "imports": [],
+    "olean": "1f909341e81981007109db70bf246d375fb9a76381b1f874b260315b341d51ed",
+    "source": "b7ac6c0ab14ac25a0f6b5e5dd3ce17fe689e3f6db867cbfa42999ae294617190"
+  },
+  "Q475.AlgebraicRows": {
+    "imports": [
+      "Q475.AlgebraicSupport",
+      "Q475.LaurentRows",
+      "Q475.LatticeLog"
+    ],
+    "olean": "896ba5144663240bc1b5e756157a748fa6e4f2bd36eac62777a77393d8a60629",
+    "source": "f702ea98dcb7f00e25229da05cfecdac5de028b48ef2b2bb7a3614940711ffb0"
+  },
+  "Q475.AlgebraicSupport": {
+    "imports": [],
+    "olean": "d23e73f739254b06d3f0c908a904883f1a6403780e9fe11abd580d17fd6e2349",
+    "source": "04abc51aa79ab485511327ac1228e4ae7a8df6070c23e0621e4a84aac437dfbd"
+  },
+  "Q475.Arithmetic": {
+    "imports": [
+      "Q475.LaurentLinear",
+      "Q475.SlowBridge",
+      "Q475.Faith",
+      "Q475.Descent",
+      "Q475.DescentIndependent"
+    ],
+    "olean": "32f2fa56b90d1fdc618c733804075feae7eb30b759c03a0f46930da1eee3843a",
+    "source": "03c301748b6ff4ed7a017aa32533f891d204d0096f97942106d4f31302df0c50"
+  },
+  "Q475.BakerMatrix": {
+    "imports": [
+      "Q475.UltraConjugate"
+    ],
+    "olean": "60e7028c3dd556847150e4c621cf26397765ffcd0c3b59db8e6a2cc27bd10c56",
+    "source": "2ba05e21d725846775df26bf7ebf3f26164c146cde4aa5193efce2866a1f60e9"
+  },
+  "Q475.Conjugate": {
+    "imports": [
+      "Q475.Fixed",
+      "Q475.Separate"
+    ],
+    "olean": "35e8369f46c95c899810d47a588c08cecd008395cee38a9dc4b4cf6a61761127",
+    "source": "687ca68274e74639b2d0b832593c35072a7f90e18813748bc3219d81d5fc7b15"
+  },
+  "Q475.ConjugateBridge": {
+    "imports": [
+      "Q475.Conjugate"
+    ],
+    "olean": "5bf3d739ccb6ab3f392904eecc02a61a75f58065034a025ebe677f8e0be167f3",
+    "source": "0b1b26bc4568cefc022113f473ff9db78250b8ee3685397ca01d04ddf40f9f8b"
+  },
+  "Q475.Coset": {
+    "imports": [
+      "Q475.AlgebraicPart",
+      "Q475.SEACTranslate"
+    ],
+    "olean": "0e64693301fdfe92eb2f20b68bee3b61870bbde6b206f2be669b6f52b3a971d0",
+    "source": "576164bbf42d5ad72e5bbcdc99c51e88dbaddc56bc69f1c84c5d70440ba6cf42"
+  },
+  "Q475.Dagger": {
+    "imports": [
+      "Q475.Main",
+      "Q475Baker"
+    ],
+    "olean": "0aedb360a138e9c56fa4267061a9bd6498ba02917ac3f2b8375f6f4452607db3",
+    "source": "8d3030007709d47dd2b1e4d819eb6271ed0e56b29a3b84fe4ad1cb8ec2a2e87f"
+  },
+  "Q475.Denominator": {
+    "imports": [
+      "Q475.DenominatorBlocks",
+      "Q475.DenominatorBound",
+      "Q475.DenominatorClosed",
+      "Q475.DenominatorFG",
+      "Q475.DenominatorGeneric",
+      "Q475.DenominatorStabilizer"
+    ],
+    "olean": "c5235299bdebf201a7ebeeedc2aad2a3fb9e3c33baf8734e349945ae43d4656d",
+    "source": "2854da99dd9941d085939e366245921dc4459259940b10d7ab22567fcc1c0b13"
+  },
+  "Q475.DenominatorBase": {
+    "imports": [
+      "Q475.Variety"
+    ],
+    "olean": "ee6426787a5891435d0857bbca58959d0fbcb2602ee172595c9db57d6a19471d",
+    "source": "e14368558acd4cc2992760b054cd0876eb658506a3a8c1f80d1bcf3a6ce7d4b1"
+  },
+  "Q475.DenominatorBlocks": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "0521e09a21e4c2d35241ccbea884baaeffe80fc790a63294592365ed419456c1",
+    "source": "ebfe79705f3ac3fe2fedd3af4c28b85b4c8b744f456054a528306df10beefbee"
+  },
+  "Q475.DenominatorBound": {
+    "imports": [
+      "Q475.DenominatorInput",
+      "Q475.DenominatorRows"
+    ],
+    "olean": "8baa5ed859d6a463bf993ce44338b11545bceb92bf2743ffea96443962f6670c",
+    "source": "c4e3583d9881d0b83d26464f690c1ee89fa4f33b716c414d203cb1d5d359bd19"
+  },
+  "Q475.DenominatorClosed": {
+    "imports": [
+      "Q475.DenominatorBase",
+      "Q475.RotundBase"
+    ],
+    "olean": "8b0ee13f3d782880b2d67c35e46a4fe1f62f81657aa87667c475306fe594780d",
+    "source": "4ef8d8b7b9afd3575a86e14a23288d6ab071f521bff788e27b78af394af6b6eb"
+  },
+  "Q475.DenominatorFG": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "00ca03eb55963b1ff53d9b1fc9bfe0999ee5ad27f1ae2117b223339f2f093011",
+    "source": "f470ecbbcc2e946aabe66adc9910053401a6b6c0d06e57c68fcf41894ca5a1d5"
+  },
+  "Q475.DenominatorGeneric": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "ceebc538a1202058933e2e78e331adca1757400b76f64708a6eb06707f670898",
+    "source": "909101b49c8ff43c5b1fe037c13b09336dcbe0a7492fd2c71cf52e2f47f12874"
+  },
+  "Q475.DenominatorInput": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "51a61af2a90acdbfc0c27701689c6af57d987584064194db26c3c91567fd2f30",
+    "source": "df1b59d1bb32ba93b543cc2af10371c261b4a90272cb0a5c32262aea470c903b"
+  },
+  "Q475.DenominatorRows": {
+    "imports": [],
+    "olean": "a45f920cb8eed6cfcbec0dc0d7905b8dcddbd12d60fd0ba1ec4304f95cf97c1a",
+    "source": "a31ee8f607d0b234ef946d4381c226d773cb0ef05acc8f1a979d40f14902c7ae"
+  },
+  "Q475.DenominatorStabilizer": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "556e2ca0208682f784e06b46dc224d56286e39b22c5537b6267b5df3082fa15e",
+    "source": "646ab11f5d5c85b780313348aaf7dcefb338a1a653bc6be2e76483c44a429c25"
+  },
+  "Q475.Descent": {
+    "imports": [
+      "Q475.DescentSupport",
+      "Q475.DescentTransfer"
+    ],
+    "olean": "89430bdce042fad676cbee838dd193c775ef5ab7689f1a8e048e5af1d229df44",
+    "source": "04a28b2bdb43de49f061fd51ee6cd789fe805d6183784e616eac253150dd69cd"
+  },
+  "Q475.DescentIndependent": {
+    "imports": [],
+    "olean": "fdd0f02ddce2b1188c781473f14b3eea2a8a6912ae4625e52196b749620d4504",
+    "source": "d6970071bafff1d17a071385b37077231fb706be8d90848d51e21e8ed4addc56"
+  },
+  "Q475.DescentSupport": {
+    "imports": [],
+    "olean": "002804876a8508fdac90d2d82ea42dd73476785e9801687b15200b5f2ded8e5b",
+    "source": "8d8492a528778d58d118b3b5edc2a671f4528d68ae4f4879d88c431eba0c3cbc"
+  },
+  "Q475.DescentTransfer": {
+    "imports": [],
+    "olean": "9bdc83055a0af3488d1bf11a4f09b4511465e8bc0e2637c85f47f22a113c5072",
+    "source": "8880dd8c0dd7c4fa907ca00e191d1d13022a68e794a49e847a15616434883a76"
+  },
+  "Q475.Dimension": {
+    "imports": [
+      "Q475.Variety"
+    ],
+    "olean": "804833ae5fd0265c98c396e07012a068511cf0b32df03de3a772db3978d47d46",
+    "source": "842dabcb616fcd3b21bbd312f1be5f980a96a3b6d90f8f23df79b2a9e66986fc"
+  },
+  "Q475.EACIndependent": {
+    "imports": [],
+    "olean": "d87a27f3bc38a76eeb455b5b693d8c07d4f20cf45017b5b20802f7b73b34cac4",
+    "source": "bc1e33f660c0ad8e22f6bca1149881a3267e423ba04b3c2ba8b3a876c458d55d"
+  },
+  "Q475.EvertseGrowth": {
+    "imports": [
+      "Evertse1984.PolynomialValues",
+      "DiophantineApproximation.DecomposableForm"
+    ],
+    "olean": "f1aaa9e6974daaed79e3dbadeae586ee6fefe767c641d58a7b6052e1e0f76d81",
+    "source": "5fa7cfea984d6bf613034873fa47b3e5cf52e47df55c60e4750ad6d7fda8e3b8"
+  },
+  "Q475.EvertseRatio": {
+    "imports": [
+      "Evertse1984.AdmissiblePoints",
+      "Evertse1984.PolynomialValues",
+      "ArithmeticHeights.Northcott"
+    ],
+    "olean": "740efa8f444e17b05b322f224daa3c1e05ef687ec974e995189a2f83088e39c7",
+    "source": "49e80b27763e576e35ace099382a6e3cf8b58f9d2c6092a7a5d039da0539a6a0"
+  },
+  "Q475.Faith": {
+    "imports": [
+      "Q475.Ultra"
+    ],
+    "olean": "4679545d2ce14a2c16344f7ef95361519678553fffa0046b38ff45820d9d28d2",
+    "source": "059f5237420da98a5051bba1bd8120b0a2ac6642bf29d59524298230218c8841"
+  },
+  "Q475.FiniteRank": {
+    "imports": [
+      "Q475.Denominator",
+      "Q475.WronskianCoset",
+      "Q475.Coset"
+    ],
+    "olean": "f15b0da6d5134f0502f22f7052c807841cc01b22d6d0382f241b373abd937436",
+    "source": "67db8d50467dc280cdde3061aecc846421dbb462ad58f57949da8be66459413a"
+  },
+  "Q475.Fixed": {
+    "imports": [],
+    "olean": "f1e94c7f79c0f987c2b6c2cf08d32a615d1f79f586681b7c131f51f9caf7ee72",
+    "source": "68470ae8466d6b30df925c62201850a37f3e8529da250326bcfd6b1e67f8100b"
+  },
+  "Q475.Generator": {
+    "imports": [
+      "Q475.GeneratorBasis",
+      "Q475.GeneratorClear",
+      "Q475.GeneratorIndependent",
+      "Q475.GeneratorExp"
+    ],
+    "olean": "024b24d0d9e0e409899f3c4b5df19a752ffcc23be83c383a032b71b0dfb98461",
+    "source": "4fcac8bb58b21d931c0850de4dc10250b119fea06931736ce260e8614f331888"
+  },
+  "Q475.GeneratorBasis": {
+    "imports": [],
+    "olean": "d3467d498db2e1b842b0e5ab7d90c85e89164834cc2c056e68e9dbc1407fc429",
+    "source": "2803863760e39b607a55b198adc6d85a4bfcc0e6e45959c2f59558a784f1a669"
+  },
+  "Q475.GeneratorChar": {
+    "imports": [
+      "Q475.Ultra"
+    ],
+    "olean": "e293377508c63a4710321729615ee02acd66c2ff7923d3220703dd1d27c4f712",
+    "source": "da8cb4e25a909eeb0b819a48a01b871297bd8d245a608c09d14df4fde0cc7da2"
+  },
+  "Q475.GeneratorClear": {
+    "imports": [],
+    "olean": "49c7eba54b9a269aa54d5488ddccc2662e59dc8b99d86ff400f60a17d8e543d7",
+    "source": "2a6de94f2d0858226ce120c3cbda9bfba62124a9aae71e97ca4520574b500a5c"
+  },
+  "Q475.GeneratorExp": {
+    "imports": [],
+    "olean": "fa976207b0b1a983d05ce9f66980103ef35a9c1c342cb68966171c2ef109c5a6",
+    "source": "3d22e6ecec2c5f68ec4bbfa9b1a57c8531199fb84b016e05f14546632ebebbe1"
+  },
+  "Q475.GeneratorIndependent": {
+    "imports": [],
+    "olean": "49d4abeb05bcaebd618df3011be1510959bb707ed585e5c5fc55a18f9ec5dec3",
+    "source": "84cd244c5e2d02109b1cc82db9df8b2643f1b4490b5ed6e5ba5df48e51fa57ef"
+  },
+  "Q475.GermAut": {
+    "imports": [
+      "Q475.Ultra"
+    ],
+    "olean": "41d0b2ae849ff9436fa8f8e2f3840ea8d4700fe97c61abf8cc0c9480a3000b7f",
+    "source": "43d414e096ea44b7da3928ff9bc54832159263e01617e6b77e03351424191bf3"
+  },
+  "Q475.Growth": {
+    "imports": [
+      "Q475.GrowthBasis",
+      "Q475.GrowthBounds",
+      "Q475.GrowthRank"
+    ],
+    "olean": "5771199545fc5e053b102e152f64524544da3967f408adfae7299eb09b8cdd20",
+    "source": "fa8bc7a5d07b84764491f8b82e0c0ecebd161a22b03954fd28ddc81c182f9642"
+  },
+  "Q475.GrowthBasis": {
+    "imports": [],
+    "olean": "5942b27add63f546226ff2ee1ed69f14f68208d4fb37f547529e1452ef79503e",
+    "source": "aebc4ecf276cb8e30c1cc089c0062bcad8b35d6f18fd5aea810d58b060b6c0a7"
+  },
+  "Q475.GrowthBounds": {
+    "imports": [],
+    "olean": "387ef8cceefabace3a8e7b2a518771246711d63e4856f0e042e699f589ad6727",
+    "source": "7352864d205b0fba5577011ba0a03cc0ced4838c2de9393b899ac929ca07e887"
+  },
+  "Q475.GrowthRank": {
+    "imports": [],
+    "olean": "18bcbab90ac8ac76cd290b429844b71c4c608b53d73ec3580b2ccaeb3a585b1b",
+    "source": "0822c9759453fc392371d6a66136f7f49017638b58520c70dffc27c98eaf30fe"
+  },
+  "Q475.LatticeHeight": {
+    "imports": [],
+    "olean": "94cbb488447e39f21551774ff9c011223fafe52fc1be602ab0bbbbd02d837863",
+    "source": "5214550a5e20ecfa8efa73017ac1d81f2bf123f57edc07f5ad8232f096d3b0e9"
+  },
+  "Q475.LatticeLog": {
+    "imports": [],
+    "olean": "94b0878cefe2cfec87da22a7abaabcadf145436df1307e7a9c9e206eb36b7b93",
+    "source": "b06ea162ea76d17c381d828017861239f1d445af24c0f79a3bbada5ef075fe1e"
+  },
+  "Q475.Laurent": {
+    "imports": [
+      "Q475.LaurentBase",
+      "Q475.LaurentRows",
+      "Q475.LaurentConst"
+    ],
+    "olean": "af27cf24c4053d0a3150ff56dd969858cf8ee959d80e904fe312f8ac3eb929f0",
+    "source": "f4234be5ab343d21bf1626e129d5e29041438f8cee28b86d8d0f6f6fa6988124"
+  },
+  "Q475.LaurentBase": {
+    "imports": [],
+    "olean": "9739f82d71feac2749db59efd3205cc407342b38f401a43c53bcb02a90eaab3e",
+    "source": "329edbe287688ce43568975fcbeac98d7648a5a163249dbb86906c8f445cc230"
+  },
+  "Q475.LaurentConst": {
+    "imports": [
+      "Q475.LaurentBase",
+      "Q475.LaurentRows"
+    ],
+    "olean": "92fe6145b34415007b3b8a63820536ab3417de996c98b835dc0418bafd59f3ea",
+    "source": "7837df34d1f36c1269fba146b4554d5382b3dc35294aae6b1fffc045c603fa2c"
+  },
+  "Q475.LaurentHeight": {
+    "imports": [
+      "Q475.LatticeHeight"
+    ],
+    "olean": "ed5628ad749f143b5bb1523b613c9ddb9d5baa1fbd2cbda029784e2907682515",
+    "source": "66fc73c894ec20a02ea3b4f9a369f8e87bf048a834705f1603203e6403fbfefd"
+  },
+  "Q475.LaurentLinear": {
+    "imports": [
+      "Q475.Ultra",
+      "Q475.Laurent",
+      "Q475.LaurentMinimal"
+    ],
+    "olean": "5166976147556a27d09323b7d25f5a2f08cf03933e411b728e8931ca1135a171",
+    "source": "eff439369dc94f45263d4eb37b0392570b1e25f545372072a31adffad2992372"
+  },
+  "Q475.LaurentMinimal": {
+    "imports": [],
+    "olean": "7185e16aea0872c8f66556d7b682547ef394a2c84d064956a1c676d9e0c7cfc4",
+    "source": "25ee7fa0238beae770775d45f97ab4326ab79c545fef531dafff00e9ab0f30ed"
+  },
+  "Q475.LaurentRows": {
+    "imports": [],
+    "olean": "5764893c5338a539c67e4ba6ee52233a3f06ac9142c837984cb76dd3eff783a4",
+    "source": "1a292eec3affbf5b651761b3c3b88c4a05fa5df64c20086159fd047010dbdf7b"
+  },
+  "Q475.Main": {
+    "imports": [
+      "Q475.Dimension",
+      "Q475.Generator",
+      "Q475.GeneratorChar",
+      "Q475.BakerMatrix",
+      "Q475.Arithmetic"
+    ],
+    "olean": "ee6429340e70c5471fa799bfc8464bf6de108f07f57de123b68ba5664a98a7b6",
+    "source": "50b04ce2f4fb245f58b3fe56dc88d225a8fd14449e20b78fd1e114902954515e"
+  },
+  "Q475.NumberSupport": {
+    "imports": [
+      "Q475.EvertseRatio",
+      "Q475.EvertseGrowth",
+      "Q475.LaurentHeight"
+    ],
+    "olean": "06d8413d6907622764d2fb01c634fd3b7ca98af7b3be93012557dc5b82f5ef4c",
+    "source": "037ce62d49b5f8e5505415d0cbafe5fafcba2a887bfc17fb0ecea25f3a3bb764"
+  },
+  "Q475.Perfect": {
+    "imports": [
+      "Q475.RankBound",
+      "Q475.SEACBase",
+      "Q475.Stabilizer"
+    ],
+    "olean": "1f9f3227893198846b022555c17a6c1a4e94a915fe375f553176f8b0e1c83d0a",
+    "source": "6465844acc5ef60611002c74158fe3e67dbd6441d59517adc2f5f309e623f411"
+  },
+  "Q475.RankBound": {
+    "imports": [
+      "Q475.FiniteRank",
+      "Q475.WronskianDerivation"
+    ],
+    "olean": "318b6b21e8c2321aa34d37c4c97a55457f866326f8dc119910e56242fefe9db2",
+    "source": "38f22112d9d29763e255b09fea690cece20353df5072ed4af9d4c58116157621"
+  },
+  "Q475.RotundBase": {
+    "imports": [
+      "Q475.Variety"
+    ],
+    "olean": "cca0bc0f69e364dc3d517e3dd8c97544da9202614f5204542894d9eebbb5c63c",
+    "source": "bc5b0bc731abf56c29c3a0fe70d489aafc4e9ffa8dbdc3a99fa12c9957a3ef6e"
+  },
+  "Q475.RotundPull": {
+    "imports": [
+      "Q475.RotundBase"
+    ],
+    "olean": "0e5e99ce4cf90b79e51cdb820bda5638f065209dca14578a62fae372fd6ad090",
+    "source": "f683d8cfcd0b1832f4ca4722e644ccd0ae92407f41e11188209dc8255b91e9cb"
+  },
+  "Q475.SEACBase": {
+    "imports": [
+      "Q475.StrongBase",
+      "Q475.SEACRank",
+      "Q475.RotundBase"
+    ],
+    "olean": "d261d87a506e1c25d99a1215387310fefc75d90236baaee7cd11c0ec312e426e",
+    "source": "a595ad5e246328941048be199a2b8ce26aa61003370afa7fbc275cf7176227cd"
+  },
+  "Q475.SEACRank": {
+    "imports": [],
+    "olean": "b40c2000436678d52802f9e6a37d4e168792b858aa37d4bd631de2f32633c20e",
+    "source": "e3249e7c0f589db39a64d80df6bddf271f81a5ca1be61281d1b8a99d597b7b02"
+  },
+  "Q475.SEACTranslate": {
+    "imports": [
+      "Q475.Variety"
+    ],
+    "olean": "2797400a68f1297d69ebc3eb33c40768a7589407d83328630617e0ebe3897477",
+    "source": "12968237cd9b2caa415225690e9f4a8f5bb11691e7ac4a251574d8e386739fd7"
+  },
+  "Q475.Separate": {
+    "imports": [],
+    "olean": "1e890fc9783583a77489f421109fc3f6b87d2b3d9d566d1af0c1ed1c8b556e58",
+    "source": "b887fd2fce6d28c489da11cf039d09261646e95d290589a3ce796942caf87113"
+  },
+  "Q475.SlowBridge": {
+    "imports": [
+      "Q475.Growth",
+      "Q475.Laurent",
+      "Q475.LaurentLinear",
+      "Q475.Ultra"
+    ],
+    "olean": "1342a843996b5b4c807bf3752344b885179ef6045e796cbef86078a2010af318",
+    "source": "906fa2970fddf133c1b8c81c9dde5fec2f54f03d4195aa16f11bfc0d04680f00"
+  },
+  "Q475.Stabilizer": {
+    "imports": [
+      "Q475.DenominatorBlocks",
+      "Q475.DenominatorClosed",
+      "Q475.StabilizerBlocks",
+      "Q475.StabilizerCoord",
+      "Q475.StabilizerDimension",
+      "Q475.StabilizerFinite",
+      "Q475.StabilizerOne",
+      "Q475.StabilizerRows"
+    ],
+    "olean": "3cfada6fb0deda24d2f6a6e8c0e4c1b9cce5ff78a8506d4853d92d68741c8fd0",
+    "source": "c55fe540eca8b829d9a082ea5481b74efcc74f6eb441b8c8c2a6080a020da492"
+  },
+  "Q475.StabilizerBlocks": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "d554a03895af36a5fe2a7e48a251d1dd84c67f6fa8f1d2dfe6df2d310744dec1",
+    "source": "0da0fe305611dc7b52c90f7d436c52e289406d190a22f25ddabd536762d4b7bd"
+  },
+  "Q475.StabilizerCoord": {
+    "imports": [
+      "Q475.RotundBase",
+      "Q475.DenominatorBase",
+      "Q475.RotundPull"
+    ],
+    "olean": "13135f1fb02f4b82b941a79c7b6a680ce3d8fd897645d8ad1eb4388c85edaf59",
+    "source": "02621d096c55b149347026b553e551439258915c1b69f5a77409d9fd8658e277"
+  },
+  "Q475.StabilizerDimension": {
+    "imports": [
+      "Q475.DenominatorBase",
+      "Q475.EACIndependent"
+    ],
+    "olean": "b7bb9a06954de53a9db6c8bd8cb3ace888a54f7f2926e4e35c68c40b27b93d92",
+    "source": "c2c33d7d0c947f57f4ef4c6f59fc744c8b1a4a27bfc23cab419fcbead934d828"
+  },
+  "Q475.StabilizerFinite": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "085c7b25d4174d3ad039f2a210e329c7fc32d0cd427e28c1b14c940b0a88e413",
+    "source": "18ece9b6f0ea90e0131fc077fdcb35fc6decb7b9345bf560c34e04dc31585ff4"
+  },
+  "Q475.StabilizerOne": {
+    "imports": [
+      "Q475.RotundPull",
+      "Q475.EACIndependent"
+    ],
+    "olean": "3162ffe85d155248684e28234c6ce247009067ed6cde9714f43fa10eb47f527d",
+    "source": "4e5348eeb0f9de64322dede9164aee91ec4a3b780ac19c6c1d3d8f5e83c86263"
+  },
+  "Q475.StabilizerRows": {
+    "imports": [
+      "Q475.DenominatorBase",
+      "Q475.DenominatorStabilizer"
+    ],
+    "olean": "657f25cf170fbb93bd50696fa76f486a3608d789be4d1703d58e9446cad0b42b",
+    "source": "d52965a16ecd327775b44e291e74d171b1ab02c4d08d35a1ebd95bbc532e4f0a"
+  },
+  "Q475.StrongBase": {
+    "imports": [],
+    "olean": "3d43692c8644e4ee1b99703d1ea5b93c5617076456381b5e1e4d7a1a45aceb9c",
+    "source": "80d4ee5be0e796b879fd4435ea441b51c972d1cd609dc218d5e774bdd045b87e"
+  },
+  "Q475.SupportProof": {
+    "imports": [
+      "Q475.AlgebraicSupport",
+      "Q475.AlgebraicProjection",
+      "Q475.NumberSupport"
+    ],
+    "olean": "ba20b3ada51590cbb253dd58d146dc63efc909b4be700a7fcc5118bb0342be52",
+    "source": "7eafe813e03084e5a6fa4b239603010e3d4880a4e368d51e89d079dadadeabd0"
+  },
+  "Q475.Ultra": {
+    "imports": [],
+    "olean": "c4ca06c27f18b8ba339153110372fd0a44c551ea7ff2276346bac958bd44730a",
+    "source": "350ac5cbbdaf62d0b7b08e2777b8124c7bec221514262c60a9f7dd099d01bcc5"
+  },
+  "Q475.UltraConjugate": {
+    "imports": [
+      "Q475.GermAut",
+      "Q475.ConjugateBridge"
+    ],
+    "olean": "0da6616d25d273b5f936833274524c03eaaf7e70c035293f88f94f604451cd82",
+    "source": "7e3672b2827e84984f8f694b7464524f924c4e79ec6393ec914de2bcf5fa8a61"
+  },
+  "Q475.Unconditional": {
+    "imports": [
+      "Q475.SupportProof",
+      "Q475.AlgebraicDagger",
+      "Q475.Perfect"
+    ],
+    "olean": "a3841b6601d71a848de95665a59453ea2182b1dbb758b4cdbf65e72142b2464e",
+    "source": "55f289a575094fd03fa496aa719ae5578eb1563625fb115e6f54b7b7783cb82a"
+  },
+  "Q475.Variety": {
+    "imports": [
+      "Q475.Ultra"
+    ],
+    "olean": "e880357af89ba51252cf69fbdd6d547d2c131a08e16fd6e168568c31ac6c63fa",
+    "source": "b680245a751d59ee88dc697837d8162d19fc2c75273fcf1f1a86b8d5ef322955"
+  },
+  "Q475.Wronskian": {
+    "imports": [
+      "Q475.WronskianCriterion",
+      "Q475.WronskianRatio"
+    ],
+    "olean": "5f0d9e49147d3d34ad64ef36809ce2f4c267a452379028cbecd1db4bd3df6ed5",
+    "source": "d42c58c8ecf8250c04a17adda8cb4319e7f82effff5a5dec31e528473a0e527a"
+  },
+  "Q475.WronskianBound": {
+    "imports": [
+      "Q475.WronskianCircuit"
+    ],
+    "olean": "e95e2fd41e9d51a1a0991eed6d31410ad47ee29e89ea22871599c03d1ff2e13f",
+    "source": "daf9b995446d3d59be786717f2e71637dbadfc538096994c8e00f46337dcea04"
+  },
+  "Q475.WronskianCircuit": {
+    "imports": [],
+    "olean": "d88cc7d579f071c338d76a41ca84e0173885a9003e9ec92b4c8c50d839eace69",
+    "source": "5b90069828c6b1d296a5bf04c0deab7003d299f0fe83a1c19ca370ef1b0a59e8"
+  },
+  "Q475.WronskianCoefficients": {
+    "imports": [],
+    "olean": "62270099aa60aa7044f8484fd91296a2f803f3479de9c9d329bd848d7816de5f",
+    "source": "5340ba707c6870d9ee5c9ee0be2c44f3918d1c0fbb24135775d343afa14473db"
+  },
+  "Q475.WronskianCoset": {
+    "imports": [
+      "Q475.WronskianOrders",
+      "Q475.WronskianSelect",
+      "Q475.WronskianField",
+      "Q475.WronskianGamma",
+      "Q475.WronskianSupport"
+    ],
+    "olean": "91210a4acf17dfc2a8580a773b070732838423e78b29ec429e920abdd61e1f20",
+    "source": "ce327b5a6be69b9ebd2601261c1be904bafaca2cb85d1903c3ae808e91705d44"
+  },
+  "Q475.WronskianCriterion": {
+    "imports": [],
+    "olean": "41339da5f4eaf6eb64d078028dc6be5c0e4d96e2d10948d15f27a2ab5534994c",
+    "source": "747195f28d2532493e39f382ac4073ad7dd633a43020b3efb22933113ecc2270"
+  },
+  "Q475.WronskianDerivation": {
+    "imports": [
+      "Q475.WronskianDerivationEuler",
+      "Q475.WronskianExtension"
+    ],
+    "olean": "39410e050f8e85c79ef46ab0f40455f473be200b88ca6e2363e8914d1bbf4c4f",
+    "source": "50f10acce125cdbc2aedd3ab96a6d4435c7a82ca235cb1c786822a764d55694b"
+  },
+  "Q475.WronskianDerivationEuler": {
+    "imports": [],
+    "olean": "d209184319ed4d4e48c0586ee2a032b65d60933ea440c4a1f1fe8db76dc305fd",
+    "source": "43e60c6b95e1889e2f5c97cc2fd50596ee947f1ee56fa8a53ad331baa0ec3fc1"
+  },
+  "Q475.WronskianDet": {
+    "imports": [],
+    "olean": "b03349d77097ee92e1706e8bb1585f30e771c5b207e31ac13f6bb3bdb2db12c3",
+    "source": "10d881b75acfa3520adb4df727a521305f968dc167504f21bd793d4ce14ba259"
+  },
+  "Q475.WronskianExtension": {
+    "imports": [],
+    "olean": "ef195b38838c183320aa3df4c99287c19d36b67ac523a1a2b22e01a75eb61ef1",
+    "source": "a60d6e6c1a52f43884608fadb019c3766078c07c92224256178ceee935b96d42"
+  },
+  "Q475.WronskianField": {
+    "imports": [],
+    "olean": "7adad317e72a9bb4c92e52fc3dab8b112106d5cdc5118ffbe429756b7d61bdf1",
+    "source": "e84a78bef6a3ef2cfb35d53fbe9c151135a2b0620ef28edfce0f169c925b250d"
+  },
+  "Q475.WronskianGamma": {
+    "imports": [
+      "Q475.DenominatorBase",
+      "Q475.WronskianCoefficients"
+    ],
+    "olean": "e9686d276f278f3b2489ef69326d36adeaede07370da7b7d64fdb6a0a48f1af7",
+    "source": "1df50758913d315901350336de072545eae4c08ed7bdf444f696b35cedf5f43f"
+  },
+  "Q475.WronskianLift": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "63ee9f9f15d65ed5ecdd95c57ae976eeb4d181913a8550496498ccc581e24ac8",
+    "source": "43cc91f1613072d8fb5e13b5ad12db1beba544e68c208b660b296e8cdf9c43e2"
+  },
+  "Q475.WronskianLog": {
+    "imports": [],
+    "olean": "fe2b5da6d4673543afeb5dabf9393ccaaae94eb0c9d57ba31c0e380f06889a7f",
+    "source": "e3075e62b1692c152aece296c713bf5f3fbb101643ff5176f4b056bbddbd64b6"
+  },
+  "Q475.WronskianModel": {
+    "imports": [],
+    "olean": "274a369e06533f2d856c4c519cdb540ff6c190a0185e18a35429fbbb666eca75",
+    "source": "24b7f7725d1035000257228fd00411d49e8a9e6da72db04e500fc0036a956438"
+  },
+  "Q475.WronskianOrders": {
+    "imports": [
+      "Q475.WronskianModel",
+      "Q475.WronskianUniform",
+      "Q475.WronskianLog",
+      "Q475.WronskianLift",
+      "Q475.WronskianStabilize"
+    ],
+    "olean": "9e95b94c175c5f778cd81f927e93c9d0c41134f03323e6ff12d71d8e8ec95e47",
+    "source": "edfc6b45b4ba6b7bcfeb36a7a2dfd07bf62e5c253be861505f98f87ca1119557"
+  },
+  "Q475.WronskianRank": {
+    "imports": [
+      "Q475.DenominatorBase"
+    ],
+    "olean": "ea722c7e786fa5baa5fcda02b30398fe4d5a7f111947a536b57022b725a7d4bd",
+    "source": "31ff4b2eb18928271eb4eb43b4065aa60ab9e0c4eb82e9798c5ce508fdbd0984"
+  },
+  "Q475.WronskianRatio": {
+    "imports": [],
+    "olean": "a82561c26c9c1c7b237900ee3be523595b742a80086964e9ac92d78dd7a60a20",
+    "source": "2e036661b355fcb4d26f960aac9043fcb7f7c67a141d7b4f7cd370659bdad149"
+  },
+  "Q475.WronskianSelect": {
+    "imports": [
+      "Q475.WronskianModel"
+    ],
+    "olean": "b44f34e15ea158c7603fc41bb21c56596240d12398960479856947cf618ae137",
+    "source": "54817e542701cae5de98bcc8e7b9013e2ce3eab0cf20b6c672500aa9285786f6"
+  },
+  "Q475.WronskianSpaces": {
+    "imports": [],
+    "olean": "b36fbfb1c76c8b7564d874a931f506666a64b845ea1610f439392a8eb4861cd1",
+    "source": "30ad0d2b51f13eb55f423b7cc8e6eb3a0ade4d7038cbd9abf81a384ca252f16f"
+  },
+  "Q475.WronskianStabilize": {
+    "imports": [
+      "Q475.WronskianRank"
+    ],
+    "olean": "23152a104f659fa341b39c9a8a6ec6a945cfb7a62128455ab7413f9620b8a14a",
+    "source": "809296a7c26e5f9cbd7bb1c2f7daeb15310d76fceedf5f5eca240b4dcab68b92"
+  },
+  "Q475.WronskianSupport": {
+    "imports": [
+      "Q475.WronskianModel",
+      "Q475.WronskianLog"
+    ],
+    "olean": "f367c3e4455cd5d44bad6e6fe5738f02d91da7640a936f7a5446a2e4ad8bdbd1",
+    "source": "cc23c48c9e41489adae1d109a231895d2e54778e578b0865e966029b6324975a"
+  },
+  "Q475.WronskianUniform": {
+    "imports": [
+      "Q475.Wronskian",
+      "Q475.WronskianBound",
+      "Q475.WronskianDet",
+      "Q475.WronskianSpaces",
+      "Q475.WronskianVal"
+    ],
+    "olean": "bb913b596ab2632bcaedae7b88b5ad259176862fb0f03caa4ca9ca44aa6613b6",
+    "source": "5a9d0cc73cf9b958b87f2abfb2cc97fec3d20c1d5fab2849f3c1f9677f91b37b"
+  },
+  "Q475.WronskianVal": {
+    "imports": [],
+    "olean": "9a5757b5ae964e0b5d69b4efa3d15cc3fa349447c5f0c9670c4f73e4b01f85b9",
+    "source": "e33785c9d8d1f75a8e3a0f5422cc9e1d697899e46e3c81c88c72283ed4f7af60"
+  },
+  "Q475Baker": {
+    "imports": [
+      "Matveev.Baker.Theorem21"
+    ],
+    "olean": "b4148daa0521f1fc485d7d52cdb00192b553e8e3b5b309e18f6e488e939e0992",
+    "source": "14386477a0e912bccefe7528a1826d757f51dc7e3848ebccc478522f2db1a638"
+  }
+}

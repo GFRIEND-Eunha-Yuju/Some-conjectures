@@ -1,0 +1,4 @@
+SOURCE SHA256 14386477a0e912bccefe7528a1826d757f51dc7e3848ebccc478522f2db1a638
+nice -n 15 timeout 360 lean -j2 -o build/Q475Baker.olean Q475Baker.lean
+
+RESULT=0

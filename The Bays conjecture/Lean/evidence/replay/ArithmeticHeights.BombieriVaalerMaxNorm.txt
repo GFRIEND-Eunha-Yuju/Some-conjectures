@@ -1,0 +1,4 @@
+["2ff99c93422e0543a0f42a4d7681ec2207028585ae52b2b185cdfc0e36358276", "124a6b54b1e8a1357e00cfa969a3c7d6716b40f1e9643eb2cfc9a9087e6bda8a"]
+replaying ArithmeticHeights.BombieriVaalerMaxNorm
+
+RESULT=0

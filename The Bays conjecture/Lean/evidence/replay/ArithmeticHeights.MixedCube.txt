@@ -1,0 +1,4 @@
+["daf6f3a09311c63b78e3c461e2a4d3c214913eadf5bd35efc6eda9ab64fefaad", "a7c99200f5b4bb20cfdcb1f080f526046779a69a0f62cd23bf7c8f149847e7f3"]
+replaying ArithmeticHeights.MixedCube
+
+RESULT=0

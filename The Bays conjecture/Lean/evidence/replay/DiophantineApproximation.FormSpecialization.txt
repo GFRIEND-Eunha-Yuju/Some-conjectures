@@ -1,0 +1,4 @@
+["1a95af51a0f7e0b8098aad291bcb536a96ce878ac8256746205dc51f0ed65e5f", "0dfb67cf7a6fd2a5e336bb7b2b0949501aba10861e84b78bf111f36cdb67b1ce"]
+replaying DiophantineApproximation.FormSpecialization
+
+RESULT=0

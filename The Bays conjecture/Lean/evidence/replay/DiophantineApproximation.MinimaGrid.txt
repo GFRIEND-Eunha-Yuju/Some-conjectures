@@ -1,0 +1,4 @@
+["108a1361cf745bdc6d9240a4daffb2dfbf280c785141980eeca115f678bb3067", "2e24467d42f2e0b5a7a0d34c0b584edccd3fa533a1ba41345a05455a21d61797"]
+replaying DiophantineApproximation.MinimaGrid
+
+RESULT=0

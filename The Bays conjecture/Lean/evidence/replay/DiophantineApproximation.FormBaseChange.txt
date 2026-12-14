@@ -1,0 +1,4 @@
+["a4565ef22c621f547f4f75dc86b0972d9ed0ea8799ea444d0a0fde4d989c99aa", "3fb3150ea8ae73ca459768b715d774caa5648469096df00f8366bb6bed69b9f1"]
+replaying DiophantineApproximation.FormBaseChange
+
+RESULT=0

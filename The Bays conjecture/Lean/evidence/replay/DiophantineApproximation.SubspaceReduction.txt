@@ -1,0 +1,4 @@
+["e2aa0bfecef03efb7d1964f136192f2920ca947fcb92eb4ec3736c16e564db3c", "cebc5c3033ab7aa39a1de548b5796144ae405d703ab0cfcf5546b24b98508a40"]
+replaying DiophantineApproximation.SubspaceReduction
+
+RESULT=0

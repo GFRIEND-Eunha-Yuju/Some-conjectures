@@ -1,0 +1,4 @@
+SOURCE SHA256 8d85d0f1967f4bd67baf3acade6fca3fed65f71eb1d37e9463b8ce6bd7722a6c
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/AuxFunction.olean Matveev/Baker/AuxFunction.lean
+
+RESULT=0

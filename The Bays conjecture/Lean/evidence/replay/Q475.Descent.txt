@@ -1,0 +1,4 @@
+["04a28b2bdb43de49f061fd51ee6cd789fe805d6183784e616eac253150dd69cd", "89430bdce042fad676cbee838dd193c775ef5ab7689f1a8e048e5af1d229df44"]
+replaying Q475.Descent
+
+RESULT=0

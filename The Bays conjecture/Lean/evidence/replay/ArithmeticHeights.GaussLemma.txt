@@ -1,0 +1,4 @@
+["9e94f32f81794a402db8d5df21a779ddc690fda4739ac1444ef2a4b5d67638eb", "4dfe01a022f80e94a2c7a6e12e52b170d6d062c7d4429105976cf993633fbcfe"]
+replaying ArithmeticHeights.GaussLemma
+
+RESULT=0

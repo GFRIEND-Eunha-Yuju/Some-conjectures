@@ -1,0 +1,4 @@
+["e8501df541ff2069cae1e0afa654132758803cd8361fba28040fa357e15f5d8d", "277f7f087c7a93aff61ee9ecad6d6abafc7075fe6d407b8fc1353a1499292149"]
+replaying DiophantineApproximation.LocalExtension
+
+RESULT=0

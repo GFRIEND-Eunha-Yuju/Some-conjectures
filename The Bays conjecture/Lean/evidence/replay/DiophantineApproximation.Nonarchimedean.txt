@@ -1,0 +1,4 @@
+["739bed42b00100b41b0d88e4e2491046d5ef74270e4cee29301bfcbfc6effbbc", "7c32d9207da2f666fe5b1d7b8b5bb2ba66893af9b612a3aebac07620f8e7aa93"]
+replaying DiophantineApproximation.Nonarchimedean
+
+RESULT=0

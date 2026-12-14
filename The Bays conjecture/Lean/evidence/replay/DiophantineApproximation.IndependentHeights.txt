@@ -1,0 +1,4 @@
+["4aad55daad1798483c64c5d580821b75bd1388bfbabe03f9443e4d0a1a92734e", "d10ecad081e6f1753b546ba203d873b4a4def92210263ca7d57eda6bacced664"]
+replaying DiophantineApproximation.IndependentHeights
+
+RESULT=0

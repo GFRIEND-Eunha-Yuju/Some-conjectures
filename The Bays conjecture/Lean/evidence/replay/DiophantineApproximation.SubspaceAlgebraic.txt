@@ -1,0 +1,4 @@
+["02a8bd7edcb08fac785611b584d51e90fd2570614f5083b21b475c6a6d3bc9da", "b794535406481a4407d69b9b8fb9ee5c332de5c27c81401fd2653e2c993fd800"]
+replaying DiophantineApproximation.SubspaceAlgebraic
+
+RESULT=0

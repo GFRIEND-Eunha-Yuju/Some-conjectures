@@ -1,0 +1,4 @@
+SOURCE SHA256 55a82acb81b6423088988969fec6be7b1ccde5b5bc06b1677f7bf0cff6111372
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/QFormula.olean Matveev/Baker/QFormula.lean
+
+RESULT=0

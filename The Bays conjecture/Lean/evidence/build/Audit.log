@@ -1,0 +1,9 @@
+SOURCE SHA256 7847f4b6f28d316e024670f8c78b08beb0f8e8d655224c1dac916fc998430dc0
+nice -n 15 timeout 360 lean -j2 -o build/Audit.olean Audit.lean
+Q475.baker_checked (r : ℕ) (β : Fin r → ℂ) :
+  LinearIndependent ℚ β →
+    (∀ (j : Fin r), IsAlgebraic ℚ (Complex.exp (β j))) → LinearIndependent (↥(algebraicClosure ℚ ℂ)) β
+'Matveev.Baker.baker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q475.baker_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RESULT=0

@@ -1,0 +1,4 @@
+["fbd2312711bacb7770b5c2dab9a31367eba1da5b4366b40df9aac16bb977f88f", "4b21457dcc6ea970de94c5cb5f40882db643a22f18f08882af0a5fa12e3e08bc"]
+replaying DiophantineApproximation.LogComparison
+
+RESULT=0

@@ -1,0 +1,4 @@
+["354119e337062cd2fb448c7db951d65789a50f521911d0700ed1750b867c0b52", "08e5a30fcee964d481312a508f0d8c833cc92519d06eb59b360168e04abf6f44"]
+replaying DiophantineApproximation.ProjectiveTarget
+
+RESULT=0

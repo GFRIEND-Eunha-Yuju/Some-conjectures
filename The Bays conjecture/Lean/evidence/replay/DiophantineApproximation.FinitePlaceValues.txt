@@ -1,0 +1,4 @@
+["fbc20183645eb51d6457c1df9c26431f8ada3da48423989b2a2808b351936f38", "5e6b09c143249f1ab3ea82a07323969cc25dc67e160734a78f811047b1acd14b"]
+replaying DiophantineApproximation.FinitePlaceValues
+
+RESULT=0

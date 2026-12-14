@@ -1,0 +1,4 @@
+["614daae79f5e88feaea2dfa4f052961303a5c67621be234a12c63d418ab6363c", "17046e45015c7024d0a59954602de60cde0fa56dee106ae2555ab7ba5da60b7b"]
+replaying ArithmeticHeights.GramCovolume
+
+RESULT=0

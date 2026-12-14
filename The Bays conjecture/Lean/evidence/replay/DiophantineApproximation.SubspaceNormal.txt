@@ -1,0 +1,4 @@
+["231136020475faabbd01d33dc898e55c5a6e5871b0fe467690667817e88f1b5d", "cf6a0f15dd73f7208cc19c831d5f6a8742a14f26cc65749fecb7314fb872cbc6"]
+replaying DiophantineApproximation.SubspaceNormal
+
+RESULT=0

@@ -1,0 +1,4 @@
+["b0ac25e73231d8140a28f20352d0df56499e3387e63d558dc4d6d4c2848bb7b5", "4ce8b43c8093c5032867e06588b2d9d7fca9b202b56c0fe7a7cb546c65e595f3"]
+replaying DiophantineApproximation.ReducedIntegralBasis
+
+RESULT=0

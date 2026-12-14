@@ -1,0 +1,17 @@
+SHA256 2e036661b355fcb4d26f960aac9043fcb7f7c67a141d7b4f7cd370659bdad149
+Q475/WronskianRatio.lean:22:18: warning: This simp argument is unused:
+  Matrix.updateCol_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, σ, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Q475/WronskianRatio.lean:22:45: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, σ, Matrix.updateCol_apply, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+RESULT=0

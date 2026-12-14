@@ -1,0 +1,4 @@
+["d16b302444b5c56e2abae6e9c9bf8771ed6b73b4620d611cae32aa62280f8a9b", "176e5d9afa2cf7aaaa5134f62c6142658917acd27d1c3d1431f6f67cd84cb481"]
+replaying DiophantineApproximation.SubspaceKeyInequality
+
+RESULT=0

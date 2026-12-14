@@ -1,0 +1,4 @@
+["48d9afd76f99825baa2fda6d128e5bccae2503d7b8eaa722398f0e3db186f01f", "b160006b9597ef262112947075dbc14ab0b456e2de8dc6d0a6761331854fdb3c"]
+replaying DiophantineApproximation.SumForms
+
+RESULT=0

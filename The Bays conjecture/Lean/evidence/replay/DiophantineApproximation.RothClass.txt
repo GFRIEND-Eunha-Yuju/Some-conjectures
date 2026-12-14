@@ -1,0 +1,4 @@
+["17512f0d4b9a2245aca593cabde9d2b5da53373502f823710a5f391402f82fdb", "48456606b3e9ac21a5dcca63715a81257d59ed13238a88b59f4440c6fb88c5be"]
+replaying DiophantineApproximation.RothClass
+
+RESULT=0

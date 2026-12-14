@@ -1,0 +1,4 @@
+["8b0158ee1129f3c4d9a60298c33aefebe212ef9965f97292e69604c6a832b794", "c468e0b86b057af1e95a7b15dd59642457e11b51542d4e99676195194a9e9150"]
+replaying DiophantineApproximation.IndexConditions
+
+RESULT=0

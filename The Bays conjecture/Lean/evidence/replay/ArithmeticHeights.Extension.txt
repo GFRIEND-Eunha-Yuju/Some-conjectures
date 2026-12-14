@@ -1,0 +1,4 @@
+["e39435858a567eacfc243641ab0aacc7acdf3c55163388d01fb2915f658bcad1", "fb0520a96f149d2501e3b2912c3a9e13d0a0b7739ad6dd459ac785c33f9b1c35"]
+replaying ArithmeticHeights.Extension
+
+RESULT=0

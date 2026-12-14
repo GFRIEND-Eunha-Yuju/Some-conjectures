@@ -1,0 +1,4 @@
+["692478ed8fa69215b06666bc68ec97208f2dc519b4fbbae3435f68ffe1d19408", "ad09f57276820bdf7f6bb6fd0f78a168e60b395b91e8a3f8c79205cc88cdab61"]
+replaying DiophantineApproximation.HeightTransport
+
+RESULT=0

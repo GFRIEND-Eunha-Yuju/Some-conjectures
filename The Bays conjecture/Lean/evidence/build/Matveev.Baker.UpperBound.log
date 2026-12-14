@@ -1,0 +1,4 @@
+SOURCE SHA256 133401bce19c894d274bf1cff16e994e6f18ef1ce6431812281341a2c29396dd
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/UpperBound.olean Matveev/Baker/UpperBound.lean
+
+RESULT=0

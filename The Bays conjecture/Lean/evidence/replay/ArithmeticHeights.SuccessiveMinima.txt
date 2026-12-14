@@ -1,0 +1,4 @@
+["03937568c8f0da73cf3e9cfa06ea43ede1500f5959c0e74cf71b9bb147856541", "cca7c302f66b1f53cb3fa61d136d0d9a2d66692c7b7de90694a15ff3c8959c51"]
+replaying ArithmeticHeights.SuccessiveMinima
+
+RESULT=0

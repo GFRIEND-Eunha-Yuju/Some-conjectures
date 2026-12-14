@@ -1,0 +1,4 @@
+["d4de6f6680f40bea51195bd4d71e607471b8ef7d08338f30538d6361378ef6f7", "fb790131f37e7a661f793ce47314143eb63b9598486dcb893619f2f704a95fd6"]
+replaying DiophantineApproximation.ExponentGrid
+
+RESULT=0

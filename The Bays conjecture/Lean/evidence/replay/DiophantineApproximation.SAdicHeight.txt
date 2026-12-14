@@ -1,0 +1,4 @@
+["851ef8c722070472466baa631ddbe3903690c4427bde79458d1446f11010bda4", "57af20bc6aeb27e303aba59a0e620370c0a4d8ae366a629c50c7c2fc901be29d"]
+replaying DiophantineApproximation.SAdicHeight
+
+RESULT=0

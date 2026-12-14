@@ -1,0 +1,4 @@
+["8d1b3d31f475ea7523da00b37b0651a7d6c7b1e6103bb392cb29cf835b2f565d", "6d608ecc8b39dffe493f523e55aec22bbd4dc7448c95d03e1c69d62708879946"]
+replaying DiophantineApproximation.RothLocalBound
+
+RESULT=0

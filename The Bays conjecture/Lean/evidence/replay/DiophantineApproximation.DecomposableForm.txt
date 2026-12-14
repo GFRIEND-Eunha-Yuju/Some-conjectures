@@ -1,0 +1,4 @@
+["2db186f3a72770d1a474f8738abfb5d31688e778177072f4cd51556074d197ff", "f10cd33c66352049e4364acd33065982ddc33979c7e77ce63b317ad71d0844c9"]
+replaying DiophantineApproximation.DecomposableForm
+
+RESULT=0

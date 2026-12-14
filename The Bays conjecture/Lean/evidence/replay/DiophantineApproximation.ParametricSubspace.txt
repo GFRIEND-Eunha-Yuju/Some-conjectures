@@ -1,0 +1,4 @@
+["1aa4a2933760173270580e8fdd5512b3bf6e866576a8f4b2b72841fa549479a9", "e4faac9c9eb82fa4626d7b38f26c93589af5d92a79ed718b321a1eccd6495078"]
+replaying DiophantineApproximation.ParametricSubspace
+
+RESULT=0

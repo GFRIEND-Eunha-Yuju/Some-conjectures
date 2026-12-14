@@ -1,0 +1,4 @@
+["fba3eac7e4bfa651128165472884c2e55ba5c34f6c8a6aa6fd0df42d8be9c888", "10a7704c65ab6d57bdd50022f5860824e9a78c760fecfbf7a3af2270c60cf3df"]
+replaying ArithmeticHeights.Duality
+
+RESULT=0

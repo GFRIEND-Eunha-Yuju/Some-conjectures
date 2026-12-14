@@ -1,0 +1,4 @@
+["f6fa3556ebeba11c12d5a97d12648e9f1eb6762481bd17fd423f791bfe203bd3", "5805f9cba9d7026cc0b225d77f3e849a1d3f36f2f8af45972cdb0d7fb37f7e75"]
+replaying DiophantineApproximation.RothEstimates
+
+RESULT=0

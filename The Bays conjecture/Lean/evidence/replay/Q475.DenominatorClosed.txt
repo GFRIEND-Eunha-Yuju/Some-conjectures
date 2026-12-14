@@ -1,0 +1,4 @@
+["4ef8d8b7b9afd3575a86e14a23288d6ab071f521bff788e27b78af394af6b6eb", "8b0ee13f3d782880b2d67c35e46a4fe1f62f81657aa87667c475306fe594780d"]
+replaying Q475.DenominatorClosed
+
+RESULT=0

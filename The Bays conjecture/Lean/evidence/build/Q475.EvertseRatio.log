@@ -1,0 +1,4 @@
+SHA256 49e80b27763e576e35ace099382a6e3cf8b58f9d2c6092a7a5d039da0539a6a0
+'Q475.evertse_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RESULT=0

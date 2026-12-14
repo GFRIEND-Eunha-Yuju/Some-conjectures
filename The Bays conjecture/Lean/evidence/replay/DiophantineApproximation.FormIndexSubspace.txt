@@ -1,0 +1,4 @@
+["a68a740d989a9c0b39eda96d9eb3bb583201ec4da8d66fe1e29cb255d085acc3", "bfbacebdc99375ead5151dfafeeda71fceeeb7d7334f4f6f5586b18f9806a4d3"]
+replaying DiophantineApproximation.FormIndexSubspace
+
+RESULT=0

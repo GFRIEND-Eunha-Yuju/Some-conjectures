@@ -1,0 +1,4 @@
+["5026e3643f86fac7afe3e4eb0bdde851d4347f7f45c3b0ddf5baccadc3c1fa98", "1dbf6cc45cbf1c585c0644e1da886daaee1797459d21501442948e5c91c1a0dc"]
+replaying DiophantineApproximation.FieldMinkowski
+
+RESULT=0

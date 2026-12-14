@@ -1,0 +1,4 @@
+["66fc73c894ec20a02ea3b4f9a369f8e87bf048a834705f1603203e6403fbfefd", "ed5628ad749f143b5bb1523b613c9ddb9d5baa1fbd2cbda029784e2907682515"]
+replaying Q475.LaurentHeight
+
+RESULT=0

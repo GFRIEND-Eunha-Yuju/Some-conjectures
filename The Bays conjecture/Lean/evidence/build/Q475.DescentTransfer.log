@@ -1,0 +1,9 @@
+SHA256 8880dd8c0dd7c4fa907ca00e191d1d13022a68e794a49e847a15616434883a76
+Q475/DescentTransfer.lean:33:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Q475/DescentTransfer.lean:33:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+RESULT=0

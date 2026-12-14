@@ -1,0 +1,4 @@
+SOURCE SHA256 f6da6de0533e60dabd175c1196a1b0500a237a0030703bc73eee955b745175ee
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/ValuesPlaces.olean Matveev/Baker/ValuesPlaces.lean
+
+RESULT=0

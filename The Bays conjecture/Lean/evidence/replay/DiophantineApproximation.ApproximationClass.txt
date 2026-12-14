@@ -1,0 +1,4 @@
+["a48aa71888befb9899a4e9ea41e813d67e70bfa2b5ac3c60caff149ddcf40cb6", "71704d229d27f5699aa6aef6ef31274d4ae5d4ead688d5409575a88178a046eb"]
+replaying DiophantineApproximation.ApproximationClass
+
+RESULT=0

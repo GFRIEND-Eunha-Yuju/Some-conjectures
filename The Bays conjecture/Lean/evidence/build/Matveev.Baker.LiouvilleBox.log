@@ -1,0 +1,4 @@
+SOURCE SHA256 bf6f73b9dfeac67123fb70e1b089b342adcfe2fafed16b9b6877051646067352
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/LiouvilleBox.olean Matveev/Baker/LiouvilleBox.lean
+
+RESULT=0

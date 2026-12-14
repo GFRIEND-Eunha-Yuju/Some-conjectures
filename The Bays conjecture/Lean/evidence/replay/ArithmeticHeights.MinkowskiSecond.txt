@@ -1,0 +1,4 @@
+["30ce522c12f8905072ddf542fd6477ed5a296213d49b7e0263b8cdcb56f1bf64", "184455c66425c814e3e4b49e040a013c8c3373762f4ca069d2c5ed1364a478b7"]
+replaying ArithmeticHeights.MinkowskiSecond
+
+RESULT=0

@@ -1,0 +1,4 @@
+["a61bb36feb70c10df85fc990d8e5f7fc03dad9927a83dc5f69795fb8cd09a96f", "34a170a21c941fe7d2557ffc562ca309a881a955f7a01f6b173047f06aa0a634"]
+replaying DiophantineApproximation.MvHasseDerivTaylor
+
+RESULT=0

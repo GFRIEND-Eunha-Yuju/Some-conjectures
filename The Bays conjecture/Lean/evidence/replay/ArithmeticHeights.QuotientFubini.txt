@@ -1,0 +1,4 @@
+["2409d3ae58854768df964f3db1086569ad91c2b5c8fecf8fa7de5ac5f953d490", "1acdfe6e6648d88dc276479bcd521de425a127cbafb012d97e681935eb058e67"]
+replaying ArithmeticHeights.QuotientFubini
+
+RESULT=0

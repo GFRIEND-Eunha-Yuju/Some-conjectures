@@ -1,0 +1,4 @@
+["5684f7759c5f968b33af5edaced03d2480d4e9ca81c9254c2470dbd44d063970", "2643391a08cad636fcd1d6206c9ccfc8f39df5fee9b5c720af68377a81a99f9a"]
+replaying ArithmeticHeights.GaussMeasure
+
+RESULT=0

@@ -1,0 +1,4 @@
+SOURCE SHA256 1bfc5a524a28cc01bcaba720b48759ca2b2f2cd8b39e13426fe2765b094905e0
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/IndependentLogs.olean Matveev/IndependentLogs.lean
+
+RESULT=0

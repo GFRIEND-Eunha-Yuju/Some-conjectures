@@ -1,0 +1,4 @@
+["ceff9cf331bf91ca9b1abecda8cdc68aca7dbaa731bb61354d5a230bd6f28da9", "488c12d5d49c2b6ff40cf105c5a1930386201e3fc0f594c80189eb338e9c27b0"]
+replaying ArithmeticHeights.Gelfond
+
+RESULT=0

@@ -1,0 +1,4 @@
+["eba69cfbd79fd29c4983f9c1d0c4058428e27a5c71d148527413a232de6a1b34", "a0b5d67e5f8f47afc22784f41b0d41ad24d2c8e9a91788b296f2c39f9d76e970"]
+replaying DiophantineApproximation.SubspaceHeightBounds
+
+RESULT=0

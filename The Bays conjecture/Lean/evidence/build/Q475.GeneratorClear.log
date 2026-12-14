@@ -1,0 +1,12 @@
+SHA256 2a6de94f2d0858226ce120c3cbda9bfba62124a9aae71e97ca4520574b500a5c
+Q475/GeneratorClear.lean:11:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q475/GeneratorClear.lean:11:13: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q475/GeneratorClear.lean:11:17: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+RESULT=0

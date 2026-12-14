@@ -1,0 +1,4 @@
+["e84d03e39ec896a43697b0101ce9e96a453d43ab8b6661c9d51a0c6f1753d63b", "a14cbb91467ff2cc0600970abecf9ad43ce0a03213114d5300430c3e84fd7577"]
+replaying ArithmeticHeights.RestrictScalars
+
+RESULT=0

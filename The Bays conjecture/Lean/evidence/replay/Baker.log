@@ -1,0 +1,106 @@
+ulimit -s 131072
+nice -n 15 timeout 600 leanchecker -v Audit
+replaying Audit
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.AuxFunction
+replaying Matveev.Baker.AuxFunction
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Extraction
+replaying Matveev.Baker.Extraction
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Extrapolation
+replaying Matveev.Baker.Extrapolation
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.IntegralTerms
+replaying Matveev.Baker.IntegralTerms
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Lemma2
+replaying Matveev.Baker.Lemma2
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Lemma4
+replaying Matveev.Baker.Lemma4
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Lemma5
+replaying Matveev.Baker.Lemma5
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Lemma8
+replaying Matveev.Baker.Lemma8
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.LiouvilleBox
+replaying Matveev.Baker.LiouvilleBox
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.QFormula
+replaying Matveev.Baker.QFormula
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.SizeBox
+replaying Matveev.Baker.SizeBox
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Theorem21
+replaying Matveev.Baker.Theorem21
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.UpperBound
+replaying Matveev.Baker.UpperBound
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.Values
+replaying Matveev.Baker.Values
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.ValuesHeight
+replaying Matveev.Baker.ValuesHeight
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Baker.ValuesPlaces
+replaying Matveev.Baker.ValuesPlaces
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.ExpPoly
+replaying Matveev.ExpPoly
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.HeightArith
+replaying Matveev.HeightArith
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.IndependentLogs
+replaying Matveev.IndependentLogs
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Liouville
+replaying Matveev.Liouville
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.OrderOfVanishing
+replaying Matveev.OrderOfVanishing
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.PolynomialHeight
+replaying Matveev.PolynomialHeight
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Schwarz
+replaying Matveev.Schwarz
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Matveev.Siegel
+replaying Matveev.Siegel
+
+RESULT=0
+nice -n 15 timeout 600 leanchecker -v Q475Baker
+replaying Q475Baker
+
+RESULT=0
+ALL 26 MODULES PASSED in 75.55s

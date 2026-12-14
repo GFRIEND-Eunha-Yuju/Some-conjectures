@@ -1,0 +1,4 @@
+["9a5413044b6e7590ed2166d31376b3878808b3ac4cea05551674788225c1fe13", "e4e8d7770da7371e57460d9d655e047cfd51ce5633d4b021b02c0de1ba7f15e5"]
+replaying ArithmeticHeights.SRegulator
+
+RESULT=0

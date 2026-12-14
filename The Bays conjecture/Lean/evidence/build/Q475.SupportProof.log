@@ -1,0 +1,4 @@
+SHA256 7eafe813e03084e5a6fa4b239603010e3d4880a4e368d51e89d079dadadeabd0
+'Q475.algebraicSupport_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RESULT=0

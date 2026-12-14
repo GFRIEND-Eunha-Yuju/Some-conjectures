@@ -1,0 +1,4 @@
+SOURCE SHA256 dce4c3ca1f058f00fa43da7cecb5400c9b45a06e50665983d377cf8352792f8d
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/IntegralTerms.olean Matveev/Baker/IntegralTerms.lean
+
+RESULT=0

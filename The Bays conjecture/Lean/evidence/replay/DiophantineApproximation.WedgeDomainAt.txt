@@ -1,0 +1,4 @@
+["faf402c6c82c243024f778cf9eb2d531dcd0a8d1328588a2912772eb4d34bbeb", "130bff4274017a5b4e2ad97e9d130626dfdfe6bc8d225f78e2d76980c2891b7b"]
+replaying DiophantineApproximation.WedgeDomainAt
+
+RESULT=0

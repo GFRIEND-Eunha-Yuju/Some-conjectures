@@ -1,0 +1,4 @@
+["2ff13e5b004a5be1b8b48d8ea9e8063dce2d9c91514a7153bf446e7d5ce516a9", "abce37c075e426741889482d35c94f32c5a758c626f9f6f59eaf056866dd108f"]
+replaying DiophantineApproximation.RothKeyInequality
+
+RESULT=0

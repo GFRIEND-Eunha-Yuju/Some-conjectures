@@ -1,0 +1,4 @@
+SOURCE SHA256 8c09dad195a3fce5f6175ca475885d466f9e9a19dfc98294c5bdcd33933ea38d
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/ValuesHeight.olean Matveev/Baker/ValuesHeight.lean
+
+RESULT=0

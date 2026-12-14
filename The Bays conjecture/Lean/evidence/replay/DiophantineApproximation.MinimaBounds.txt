@@ -1,0 +1,4 @@
+["538d0c3facbcacf7678c7bc225f9bb2569ae16f4ea21121c5a23d231a71d82f4", "5a7370622cac88ca552a2910149ddee22761799eaf9bfcbd231bde532e7a30d8"]
+replaying DiophantineApproximation.MinimaBounds
+
+RESULT=0

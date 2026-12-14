@@ -1,0 +1,4 @@
+SOURCE SHA256 90771e1af5864a71334e9eea08204ca8463ac2429c315f68c72ba3f35978dbee
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/OrderOfVanishing.olean Matveev/OrderOfVanishing.lean
+
+RESULT=0

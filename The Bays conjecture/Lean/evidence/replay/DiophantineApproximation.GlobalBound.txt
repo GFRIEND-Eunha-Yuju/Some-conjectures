@@ -1,0 +1,4 @@
+["82037ea9e7485f28b16e12ed8ff9378ad3fa4d42fbe01b4a0c260934aa99f697", "e25adc077b82f3eac462599a857c6c94dabf676ad474108bb05cbe01bf5a6efe"]
+replaying DiophantineApproximation.GlobalBound
+
+RESULT=0

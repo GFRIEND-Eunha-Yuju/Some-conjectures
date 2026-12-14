@@ -1,0 +1,4 @@
+["1bdb5aada4e6abd177968dd594612d3340bbef76fa228885953a8846c079c21d", "534475cbe6f69d909600ffa713268f8d30581a3338a7923193441e0c50b3dac8"]
+replaying ArithmeticHeights.Polynomial
+
+RESULT=0

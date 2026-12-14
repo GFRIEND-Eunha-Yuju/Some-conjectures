@@ -1,0 +1,4 @@
+["5c6221f991bdc73e39149db3f6d896740c50c0fda4857ebd3bf76c13fd078c1b", "854951f9131b738f46c1e6a0dc692d52dca15275e2626fa6d3e5b2b245e9a93d"]
+replaying DiophantineApproximation.SIntegerLocalization
+
+RESULT=0

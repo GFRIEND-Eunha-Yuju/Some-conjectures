@@ -1,0 +1,4 @@
+SOURCE SHA256 d2654b3d4e8430d4ae4462996c5f0c23cd9a74c8dd6c0ed2d27f4ad271a26dfd
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/ExpPoly.olean Matveev/ExpPoly.lean
+
+RESULT=0

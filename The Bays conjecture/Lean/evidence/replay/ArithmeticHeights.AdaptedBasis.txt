@@ -1,0 +1,4 @@
+["7ea7003700d0cbbf4f3e3949e6b888ca053e16e7321c26a42981eb3affa4e654", "091e0ace6e3bcf800ea230b9a6d960cedb30d6820d1014132748d34c7a7c11cc"]
+replaying ArithmeticHeights.AdaptedBasis
+
+RESULT=0

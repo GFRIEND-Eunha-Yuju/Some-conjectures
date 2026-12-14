@@ -1,0 +1,4 @@
+["13e51706870abf33d5a6fd1633746d2091aaafae68b188084d416fae8111b761", "e166c13dcc75a2382d11fe1b2ba2680c7d8edb8c40c84ce665bdb26296004e45"]
+replaying DiophantineApproximation.RationalPlaces
+
+RESULT=0

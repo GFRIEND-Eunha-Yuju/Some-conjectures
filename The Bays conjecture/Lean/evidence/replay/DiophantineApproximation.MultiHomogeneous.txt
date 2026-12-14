@@ -1,0 +1,4 @@
+["47f0d4ed4f33b9fca81541517c5af2d3d1cc347399756f9d181a92a302dbbe91", "401be1ab7133a7f06bf6f408864238b9e2ad18749461bc744cece8c996397ad7"]
+replaying DiophantineApproximation.MultiHomogeneous
+
+RESULT=0

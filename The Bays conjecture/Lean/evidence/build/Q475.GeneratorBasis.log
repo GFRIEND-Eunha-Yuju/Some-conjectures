@@ -1,0 +1,9 @@
+SHA256 2803863760e39b607a55b198adc6d85a4bfcc0e6e45959c2f59558a784f1a669
+Q475/GeneratorBasis.lean:22:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+RESULT=0

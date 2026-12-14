@@ -1,0 +1,4 @@
+["aebc4ecf276cb8e30c1cc089c0062bcad8b35d6f18fd5aea810d58b060b6c0a7", "5942b27add63f546226ff2ee1ed69f14f68208d4fb37f547529e1452ef79503e"]
+replaying Q475.GrowthBasis
+
+RESULT=0

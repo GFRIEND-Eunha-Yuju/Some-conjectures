@@ -1,0 +1,4 @@
+["bf013782f7cc76daff628ef0d9d975b79298090b8ab5f2d1050ba73909c2925c", "377af021d59131f15d500adcfc41b870aa884e2d624f567860c07eb55466a968"]
+replaying ArithmeticHeights.Plucker
+
+RESULT=0

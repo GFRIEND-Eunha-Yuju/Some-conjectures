@@ -1,0 +1,4 @@
+["18ece9b6f0ea90e0131fc077fdcb35fc6decb7b9345bf560c34e04dc31585ff4", "085c7b25d4174d3ad039f2a210e329c7fc32d0cd427e28c1b14c940b0a88e413"]
+replaying Q475.StabilizerFinite
+
+RESULT=0

@@ -1,0 +1,4 @@
+["f7fd7551b77e4c48f9fbbfd94abadd5135e8760aee616f7ae96e0e1dad143f5b", "17dd721725ea3436882f877bb690dafc0bb3df3c03fef9f327ed6776ca5876cd"]
+replaying DiophantineApproximation.PlacesOver
+
+RESULT=0

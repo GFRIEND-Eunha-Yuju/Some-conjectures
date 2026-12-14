@@ -1,0 +1,4 @@
+SOURCE SHA256 e24e58bb94e21d54226a6fb9688dfb1bc021d17ab60b712ce6e9d05d3b066d8c
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/Extrapolation.olean Matveev/Baker/Extrapolation.lean
+
+RESULT=0

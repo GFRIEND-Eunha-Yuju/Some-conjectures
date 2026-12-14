@@ -1,0 +1,4 @@
+SOURCE SHA256 cd86ad8a56bddf7b628a924d6cd7d1582dcd57e63d2a68ebf38141f5637464e6
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/HeightArith.olean Matveev/HeightArith.lean
+
+RESULT=0

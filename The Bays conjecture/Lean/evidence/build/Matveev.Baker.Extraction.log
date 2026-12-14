@@ -1,0 +1,4 @@
+SOURCE SHA256 f5a4b3035cba08f4f0ba69977e380016e5bd167c240d9b9acaae9cce737e67f0
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/Extraction.olean Matveev/Baker/Extraction.lean
+
+RESULT=0

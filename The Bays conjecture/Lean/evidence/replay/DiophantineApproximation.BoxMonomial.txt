@@ -1,0 +1,4 @@
+["d3aae5d444ace0c3752349e985b257c7e193b0e6ba80abb2682ba0a2b01e885f", "a6ac8e3a8b23f9bc9badf39ff21617e5eb03e3b0a1b266c6a1c74110fe04a5d0"]
+replaying DiophantineApproximation.BoxMonomial
+
+RESULT=0

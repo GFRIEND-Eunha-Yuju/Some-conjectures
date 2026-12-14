@@ -1,0 +1,4 @@
+["60faa19bd666ceb4ef9c9e0f55543d688179677b5766ecf3de7b06e3cb13cd2a", "ad70614b890e045ba3024cfebb9c5121efc8c9628a42c4560aa20c14368cedc2"]
+replaying DiophantineApproximation.ApproximationDomain
+
+RESULT=0

@@ -1,0 +1,4 @@
+["2495626ea199a37f9910a6915938415448b80509240800b20249a729afb2f19e", "086bb30a0e62643ed82f3c69aa37c0933a15cc7e57b5ccda0e38f986803f2bd4"]
+replaying DiophantineApproximation.PlaceProd
+
+RESULT=0

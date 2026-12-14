@@ -1,0 +1,4 @@
+["6c77401adcabe6a754ffd20410c448f37d51c2ffdab372eaa8663de241a5cba9", "8c68c76ab54bf4d46fdccbad4e46939a27a9d55a3dad28706c42bd9220ff216d"]
+replaying DiophantineApproximation.DisjointVariables
+
+RESULT=0

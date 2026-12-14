@@ -1,0 +1,4 @@
+SOURCE SHA256 a982c1c6d23bac1d3b02d41c608c6827c1a01276beb98360f7482342266b9488
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/PolynomialHeight.olean Matveev/PolynomialHeight.lean
+
+RESULT=0

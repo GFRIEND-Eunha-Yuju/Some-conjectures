@@ -1,0 +1,4 @@
+["f550662791c1d3f390424ed1bcfc325a778952a85e85385dad4a0fec181e1837", "55f8ab3e54903ff4a4cc061ac3d4b87882a8023bbd0b1fce6f5d58ca54b78369"]
+replaying ArithmeticHeights.BombieriVaalerEntries
+
+RESULT=0

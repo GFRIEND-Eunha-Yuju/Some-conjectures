@@ -1,0 +1,4 @@
+["74db7b77836d8458efa173d20195415f9d5f785d5881656305caa30987e64013", "a65de2572388b7b4c5f3dd18fa2e85c3dd4cb9a559d07d9409f700a1d7519137"]
+replaying DiophantineApproximation.SubspaceGeneralPosition
+
+RESULT=0

@@ -1,0 +1,4 @@
+SOURCE SHA256 43f0cf2ecc27ef9c1f8d66e6f5489f58cb14942df6c0dc20dc0c0e6c478f73d6
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Liouville.olean Matveev/Liouville.lean
+
+RESULT=0

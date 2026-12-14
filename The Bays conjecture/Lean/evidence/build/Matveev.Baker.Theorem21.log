@@ -1,0 +1,4 @@
+SOURCE SHA256 eab54df9c30f1a5d21f5a4617909fcbf79228f5704c6cd1378b70986029a00b6
+nice -n 15 timeout 360 lean -j2 -o build/Matveev/Baker/Theorem21.olean Matveev/Baker/Theorem21.lean
+
+RESULT=0
