@@ -1,0 +1,13 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/PrimeBridge/Transport.olean Q473/PrimeBridge/Transport.lean
+Q473/PrimeBridge/Transport.lean:26:0: warning: automatically included section variable(s) unused in theorem `Q473.PrimeBridge.diagonalBlocks_comp`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q473/PrimeBridge/Transport.lean:33:0: warning: automatically included section variable(s) unused in theorem `Q473.PrimeBridge.diagonalBlocks_id`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,31 @@
+'Q473.Main.solvable_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q473.Main.solvable_torsion_of_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q473.Main.solvable_torsion {g d : ℕ} (hg : 0 < g) (_hd : 0 < d) (ground : Q473.Main.FixedGroundColeman)
+  (analytic : Q473.ModelBridge.GeometricUniformisation) (semisimple : Q473.Main.GroundSemisimplicity)
+  (lattices : Q473.Main.OrderLatticeFiniteness) (poincare : Q473.Division.PoincareDecomposition)
+  (quotients : Q473.Division.FiniteEtaleQuotients) :
+  Q473.Variety.FieldPrimeClaim g d ∧ ∀ (h : ℕ), Q473.Variety.FieldCardinalityClaim g d h
+Q473.Main.solvable_torsion_of_jacobian {g d : ℕ} (hg : 0 < g) (hd : 0 < d)
+  (jacobian : Q473.Height.FixedRelativeJacobian) (serre : Q473.CountBridge.SerreHyperplaneHilbert)
+  (goel : Q473.Main.GoelTheorem) (analytic : Q473.ModelBridge.GeometricUniformisation)
+  (semisimple : Q473.Main.GroundSemisimplicity) (lattices : Q473.Main.OrderLatticeFiniteness)
+  (poincare : Q473.Division.PoincareDecomposition) (quotients : Q473.Division.FiniteEtaleQuotients) :
+  Q473.Variety.FieldPrimeClaim g d ∧ ∀ (h : ℕ), Q473.Variety.FieldCardinalityClaim g d h
+def Q473.Variety.FieldPrimeClaim : ℕ → ℕ → Prop :=
+fun g d =>
+  ∃ S,
+    (∀ p ∈ S, Nat.Prime p) ∧
+      ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K] (A : Q473.Variety.AbelianVariety K),
+        A.dim = g →
+          Module.finrank ℚ K ≤ d →
+            Q473.Variety.NoGeometricCMFactor A →
+              ∀ (p : ℕ), Nat.Prime p → p ∉ S → ∀ (x : A.fieldPoints (Q473.Fields.solvableClosure K)), p • x = 0 → x = 0
+def Q473.Variety.FieldCardinalityClaim : ℕ → ℕ → ℕ → Prop :=
+fun g d h =>
+  ∃ C,
+    ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K] (A : Q473.Variety.AbelianVariety K),
+      A.dim = g →
+        Module.finrank ℚ K ≤ d →
+          Q473.Variety.NoGeometricCMFactor A →
+            Finite ↥(A.fieldTorsion (Q473.Fields.solvableLayer K h)) ∧
+              Nat.card ↥(A.fieldTorsion (Q473.Fields.solvableLayer K h)) ≤ C

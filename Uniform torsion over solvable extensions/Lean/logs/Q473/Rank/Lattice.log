@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Rank/Lattice.olean Q473/Rank/Lattice.lean

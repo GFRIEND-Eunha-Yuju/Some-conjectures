@@ -1,0 +1,23 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Rank/SplitModel.olean Q473/Rank/SplitModel.lean
+Q473/Rank/SplitModel.lean:10:0: warning: automatically included section variable(s) unused in theorem `Q473.Rank.hasRankOne_scalar_extension`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q473/Rank/SplitModel.lean:40:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Q473/Rank/SplitModel.lean:41:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

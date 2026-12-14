@@ -1,0 +1,2 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Limit/Padic.olean Q473/Limit/Padic.lean
+Q473/Limit/Padic.lean:30:6: warning: `Submodule.closed_of_finiteDimensional` has been deprecated: Use `Submodule.isClosed_of_finiteDimensional` instead

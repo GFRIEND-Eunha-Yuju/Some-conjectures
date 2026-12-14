@@ -1,0 +1,10 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/Homogenize.olean Q473/HeightBridge/Homogenize.lean
+Q473/HeightBridge/Homogenize.lean:86:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q473/HeightBridge/Homogenize.lean:86:13: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q473/HeightBridge/Homogenize.lean:86:17: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

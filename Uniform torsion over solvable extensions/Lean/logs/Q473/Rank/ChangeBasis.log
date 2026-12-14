@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Rank/ChangeBasis.olean Q473/Rank/ChangeBasis.lean

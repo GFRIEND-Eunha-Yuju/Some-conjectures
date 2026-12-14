@@ -1,0 +1,1104 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{amscd}
+\usepackage[colorlinks=true,allcolors=blue,pdftitle={Uniform torsion over solvable extensions},pdfauthor={Ziyu Neroli}]{hyperref}
+\setlength{\emergencystretch}{1.5em}
+\setcounter{tocdepth}{1}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\LangStatement}{Let $X$ be a smooth projective geometrically integral variety of general type and positive dimension over a number field $k$. Then $X(k)$ is not Zariski dense in $X$.}
+\newcommand{\ColemanStatement}{For fixed positive integers $g$ and $d$, only finitely many isomorphism classes of rings $\operatorname{End}_K(A)$ occur as $A$ ranges over the $g$-dimensional abelian varieties over number fields $K$ of degree at most $d$. The same holds for the geometric endomorphism rings.}
+\newcommand{\PrimeStatement}{Fix positive integers $g$ and $d$. There is a finite set of primes $\Sigma(g,d)$ such that for every number field $K$ of degree at most $d$ and every $g$-dimensional abelian variety $A/K$ with no geometric CM factor,
+\[
+ A(K^{\mathrm{sol}})[\ell]=0\qquad\text{for all primes }\ell\notin\Sigma(g,d).
+\]}
+\newcommand{\BoundStatement}{For positive integers $g,d$ and a non-negative integer $h$, there is a constant $B(g,d,h)$ such that every $g$-dimensional abelian variety $A$ with no geometric CM factor over a number field $K$ of degree at most $d$ satisfies
+\[
+ \#A(K^{(h)})_{\mathrm{tors}}\le B(g,d,h).
+\]}
+\title{Uniform torsion over solvable extensions}
+\author{Ziyu Neroli\\[4pt]
+\small Our Proof \& Imperial College London, United Kingdom}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For abelian varieties with no geometric CM factor, we bound the primes occurring in torsion over the maximal solvable extension in terms of the dimension and the degree of the ground field. A bound on the derived length also gives a uniform bound on the order of the torsion subgroup. We deduce both assertions from Coleman's finiteness conjecture by realising invariant lines as images of endomorphisms of powers of abelian varieties. We derive the required finiteness from the relative Jacobian inequality of OpenAI via the weak Bombieri--Lang conjecture.
+\end{abstract}
+\tableofcontents
+
+\section{Introduction}
+Let $E$ be an elliptic curve without complex multiplication over a number field $K$.
+If $E[2]$ is rational over $K$, the field $K(E[2^n])$ has degree a power of two over $K$ for every $n$.
+Indeed, the successive kernels of reduction modulo powers of two are elementary abelian $2$-groups.
+Thus every point of $2$-power order is rational over the maximal solvable extension.
+How many other primes can occur? How far up the tower can we go if we bound the derived length?
+
+\begin{definition}
+Inside a fixed algebraic closure $\overline K$, let $K^{(h)}$ be the compositum of the finite Galois extensions of $K$ whose groups have derived length at most $h$. We start the derived series with the group itself and take the closure of each commutator subgroup for profinite groups. In particular $K^{(0)}=K$ and $K^{\mathrm{sol}}=\bigcup_{h\ge0}K^{(h)}$.
+An abelian variety has \emph{no geometric CM factor} if none of the simple isogeny factors over $\overline K$ is of CM type.
+\end{definition}
+
+For a fixed abelian variety with no geometric CM factor, Huryn proved finiteness for bounded derived length and finiteness of the prime support for arbitrary derived length \cite[Theorem~1.1]{Huryn}.
+Here both the variety and its field of definition vary.
+For example, if the mod-$5$ image of an elliptic curve is $\operatorname{GL}_2(\mathbb F_5)$, a non-zero point of order $5$ has $24$ conjugates and their span carries a non-solvable action. This excludes $5$ even over $K^{\mathrm{sol}}$. For general abelian varieties we need a test that works without specifying the Galois image.
+
+\subsection{Main results}
+The arithmetic input is the fixed-field case of the relative Jacobian inequality in Proposition~\ref{prop:relative-jacobian}. We first give the two consequences needed for the uniformity argument.
+
+\medskip\noindent\textbf{Theorem~\ref{thm:lang}.} \LangStatement
+
+\medskip\noindent\textbf{Theorem~\ref{thm:coleman}.} \ColemanStatement
+
+\medskip
+Starting with Theorem~\ref{thm:coleman} in all dimensions and degrees, the rest of the argument is independent of the height inequality. We obtain the following two uniform bounds.
+
+\medskip\noindent\textbf{Theorem~\ref{thm:prime}.} \PrimeStatement
+\noindent\textbf{Theorem~\ref{thm:bound}.} \BoundStatement
+\noindent The bounds are ineffective.
+
+
+\subsection{From a line to an endomorphism}
+In Lemma~\ref{lem:line} we show that a solvable linear group over an algebraically closed field preserves a line after passage to a subgroup of bounded index. The line may require an extension of the coefficient field. Taking a quotient by a stable subgroup gives an isogeny whose target may differ from its source.
+
+Let $V$ be a vector space over $k$ and let $L/k$ have basis $\beta_1,\ldots,\beta_r$.
+An $L$-line in $V\otimes_k L$ gives a $k$-subspace in $V^r$.
+For $V=A[\ell]$ this subspace defines a quotient of $A^r$.
+For related uniformity questions concerning integral representations see \cite[Section~4.2]{OSZ}. Theorem~\ref{thm:coleman} supplies a second isogeny to that quotient of uniformly bounded degree, as in R\'emond's formulation of the isogeny conjecture \cite{Remond}.
+For large $\ell$ we obtain a matrix of endomorphisms with precisely that subspace as image.
+
+\begin{figure}[htb]
+\centering
+\[
+\begin{CD}
+ V^r @>{(f_{ij})}>> V^r \\
+ @A{\iota_j}AA @VV{(v_i)\mapsto\sum_i\beta_i v_i}V\\
+ V @>>{\sum_i \beta_i f_{ij}}> V\otimes_k L
+\end{CD}
+\]
+\caption{The inclusion $\iota_j$ selects column $j$. If the composite along the top and right has image an $L$-line, a non-zero column has rank one after extending scalars.}
+\label{fig:column}
+\end{figure}
+
+The multiplicities in the homology of a simple abelian variety rule out such a column unless there is a CM factor.
+For fixed $\ell$ we pass to a limit of Galois images and then recover the line as the rational image of a limit of integral matrices. The order in which we take these limits lets us use the isogeny bound in a fixed dimension.
+
+\section{Rational points and logarithmic differentials}\label{sec:height}
+
+We deduce the weak Bombieri--Lang conjecture from the relative Jacobian
+inequality of OpenAI~\cite{OAI}. The inequality allows us to choose a
+different tuple of rational functions at each place. We shall choose
+their logarithmic differentials to give a local frame of the canonical
+bundle at the reduction of a rational point.
+
+\subsection{The Jacobian inequality over a fixed number field}
+
+Let \(k\) be a number field. At each place \(v\) of \(k\) above a place
+\(u\) of \(\mathbb Q\), we take the absolute value extending the usual
+one at \(u\), with \(|p|_p=p^{-1}\) for a rational prime \(p\). Put
+\[
+ w_v:=\frac{[k_v:\mathbb Q_u]}{[k:\mathbb Q]},
+ \qquad
+ h([z_0:\cdots:z_N]):=\sum_v w_v\log\max_j|z_j|_v .
+\]
+Thus \(h\) is the absolute logarithmic height. We write
+\(h(z):=h([1:z])\). For a tuple \(y\in(k^\times)^n\), put
+\[
+ \operatorname{penalty}_v(y):=
+ \begin{cases}
+   (\log p)/e_v & \text{if }v\mid p\text{ and }|y_j|_v\ne1
+                   \text{ for some }j,\\
+   0 & \text{otherwise},
+ \end{cases}
+\]
+where \(e_v\) is the ramification index of \(v\) over \(p\).
+In particular, the penalty vanishes at every infinite place.
+
+Let \(F\) be a finitely generated field extension of \(\mathbb Q\) and
+let \(\mathcal U\) be a non-principal ultrafilter on \(\mathbb N\).
+We say that a property holds for \(\mathcal U\)-almost all \(i\) if the
+set of such indices belongs to \(\mathcal U\). Suppose that the maps
+\(\operatorname{ev}_i\colon F\to k\) satisfy, for each fixed \(x,y\in F\)
+and for \(\mathcal U\)-almost all \(i\),
+\[
+ \begin{aligned}
+ \operatorname{ev}_i(0)&=0,\qquad \operatorname{ev}_i(1)=1,\\
+ \operatorname{ev}_i(x+y)&=\operatorname{ev}_i(x)+\operatorname{ev}_i(y),\\
+ \operatorname{ev}_i(xy)&=\operatorname{ev}_i(x)\operatorname{ev}_i(y).
+ \end{aligned}
+\]
+Let \(H_i\) tend to infinity along \(\mathcal U\). Assume that for every
+\(x\in F\) there is a constant \(C_x\) such that
+\(h(\operatorname{ev}_i(x))\le C_x H_i\) for \(\mathcal U\)-almost all \(i\).
+
+Choose a basis \(b_1,\ldots,b_n\) of \(\Omega^1_{F/\mathbb Q}\) and put
+\(\beta:=b_1\wedge\cdots\wedge b_n\). For a finite non-empty set \(A\),
+choose tuples \(f_a=(f_{a1},\ldots,f_{an})\in(F^\times)^n\), \(a\in A\),
+whose logarithmic differentials satisfy
+\[
+ \bigwedge_{j=1}^n\frac{df_{aj}}{f_{aj}}=J_a\beta,
+ \qquad J_a\in F^\times .
+\]
+For each \(x\) on the finite list of \(f_{aj}\) and \(J_a\), we have
+\(\operatorname{ev}_i(x)\operatorname{ev}_i(x^{-1})=1\) for
+\(\mathcal U\)-almost all \(i\). Thus all these elements take non-zero
+values simultaneously for \(\mathcal U\)-almost all \(i\). For each such
+\(i\), all the values are units outside a finite set of places.
+We apply \(\operatorname{ev}_i\) to tuples coordinatewise.
+
+\begin{proposition}\label{prop:relative-jacobian}
+Under these hypotheses, for every \(\varepsilon>0\) and for
+\(\mathcal U\)-almost all \(i\), the inequality
+\begin{equation}\label{eq:relative-jacobian}
+ \sum_v w_v\left(
+   \log|\operatorname{ev}_i(J_{a(v)})|_v
+   -\operatorname{penalty}_v(\operatorname{ev}_i(f_{a(v)}))
+ \right)\le \varepsilon H_i
+\end{equation}
+holds for every choice of \(a(v)\in A\) at each place \(v\) of \(k\).
+\end{proposition}
+
+\begin{proof}
+We specialise \texttt{relativeJacobianBound} of~\cite{OAI}, whose
+module is included in the independent replay recorded in~\cite{MIT}.
+The field \(F\) is the fraction field of a finitely generated
+\(\mathbb Q\)-algebra, so it is essentially of finite type over
+\(\mathbb Q\). The four identities above give the required evaluation
+in the ultraproduct. The determinant of the logarithmic differentials
+in the chosen basis is \(J_a\).
+
+Take both number fields at every index to be \(k\), with the identity
+inclusion. The relative degree is one and every relative ramification
+index is one, so the relative ramification term vanishes. For the
+condition \texttt{NegligibleFieldCost}, take the rate to be identically
+one. For each function \(C\colon\mathbb R\to\mathbb R\), the quantity
+\(C(1)\operatorname{cost}(1,k)\) is constant in \(i\), hence is at most
+\(H_i\) for \(\mathcal U\)-almost all \(i\). The resulting bound
+is~\eqref{eq:relative-jacobian}, with the choice of \(a(v)\) allowed
+to depend on \(i\).
+\end{proof}
+
+\subsection{The weak Bombieri--Lang conjecture}
+
+\begin{theorem}\label{thm:lang}
+\LangStatement
+\end{theorem}
+
+\begin{proof}
+Let \(X\) be a smooth projective geometrically integral variety of
+general type over \(k\), of dimension \(n>0\). Fix a projective
+embedding with coordinate sections \(x_0,\ldots,x_N\) of
+\(\mathcal O_X(1)\). Since the canonical bundle \(\omega_X\) is big,
+there are an integer \(m>0\) and a non-zero section
+\[
+ t\in H^0\bigl(X,\omega_X^{\otimes m}\otimes\mathcal O_X(-1)\bigr)
+\]
+defined over \(k\). Indeed, on a general hyperplane section the
+dimension of the space of sections of \(\omega_X^{\otimes m}\) is
+\(O(m^{n-1})\), by embedding the restriction of \(\omega_X\) into
+a sufficiently ample line bundle and using its Hilbert polynomial.
+On \(X\) the dimension grows at least as a positive multiple of \(m^n\)
+along a subsequence. The restriction map therefore has a non-zero
+kernel for some \(m\).
+
+Take \(F:=k(X)\). Since \(k/\mathbb Q\) is finite and separable, we may
+identify \(\Omega^1_{F/\mathbb Q}\) with \(\Omega^1_{F/k}\). Choose a
+basis as above, so that \(\beta\) is a rational section of \(\omega_X\).
+We can cover \(X\) by finitely many open sets \(U_a\) on each of which
+there are units \(f_{a1},\ldots,f_{an}\) such that
+\[
+ \omega_a:=\bigwedge_{j=1}^n\frac{df_{aj}}{f_{aj}}=J_a\beta
+\]
+generates \(\omega_X\) on \(U_a\). Indeed, at each closed point choose
+regular functions whose differentials form a basis of the cotangent
+space. Adding constants from \(k\) makes the functions non-zero at the
+point and leaves their differentials unchanged. Shrinking the
+neighbourhood then gives the required units and frame. These opens cover
+\(X\), since any non-empty closed subset has a closed point, and
+quasi-compactness gives a finite subcover.
+
+Multiplication by \(t\) turns the projective coordinates into
+pluricanonical sections. The rational functions
+\(g_j:=t x_j/\beta^{\otimes m}\) thus satisfy
+\begin{equation}\label{eq:height-frame}
+ \frac{g_j}{J_a^m}=\frac{t x_j}{\omega_a^{\otimes m}}
+       \in\mathcal O_X(U_a)
+ \qquad (0\le j\le N).
+\end{equation}
+We shall use these regular functions to bound the height of a rational
+point by the sum in~\eqref{eq:relative-jacobian}.
+
+Suppose that \(X(k)\) is Zariski dense. Enumerate the proper closed
+subsets of \(X\) defined over \(k\), which is possible since \(k\) is
+countable. Choose \(P_i\in X(k)\) outside the first \(i\) of these
+subsets with \(H_i:=h(P_i)>i\). By Northcott's theorem only finitely
+many points fail the height condition at each stage. We may also require that \(t\)
+and \(\beta\) be regular and non-vanishing at every \(P_i\), and that
+all the \(f_{aj}\) and \(J_a\) take finite non-zero values there.
+
+For \(x\in F\), let \(\operatorname{ev}_i(x)\) be \(x(P_i)\) if \(x\)
+is regular at \(P_i\), and zero otherwise. Each fixed pair of rational
+functions is regular at all but finitely many \(P_i\), so the four
+evaluation identities hold for any non-principal ultrafilter on
+\(\mathbb N\). Write \(x\) as a quotient of two homogeneous polynomials
+of the same degree \(d\) in the projective coordinates. The denominator is
+non-zero at all but finitely many \(P_i\). At such points, the local
+polynomial bounds and the product formula give
+\[
+ h(\operatorname{ev}_i(x))\le d H_i+O_x(1).
+\]
+This verifies the height hypothesis of
+Proposition~\ref{prop:relative-jacobian}.
+
+Outside a finite set \(S\) of places containing the infinite places,
+we can extend \(X\) to a projective model over the ring of
+\(S\)-integers of \(k\), together with the open cover, the functions
+\(f_{aj}\) and their inverses on the respective opens, and the regular
+functions in~\eqref{eq:height-frame}. For \(v\notin S\), properness
+extends \(P_i\) to a point over the valuation ring of \(k_v\). Choose
+\(a(v)\) so that the corresponding open contains the reduction of
+\(P_i\). It then contains the whole local section. Thus each
+\(f_{a(v)j}(P_i)\) is a unit at \(v\), so the penalty is zero, and
+integrality in~\eqref{eq:height-frame} gives
+\[
+ \max_j|g_j(P_i)|_v\le |J_{a(v)}(P_i)|_v^m .
+\]
+
+For each \(v\in S\), every point of \(X(k_v)\) has a neighbourhood in
+some \(U_a(k_v)\) on which all the functions in~\eqref{eq:height-frame}
+are bounded. By compactness, finitely many such neighbourhoods cover
+\(X(k_v)\). Thus for some \(C_v\ge1\) independent of \(i\) we can
+choose \(a(v)\) with
+\[
+ \max_j|g_j(P_i)|_v\le C_v |J_{a(v)}(P_i)|_v^m .
+\]
+At each of these finitely many places the penalty is bounded
+independently of \(i\).
+
+The values of the \(g_j\) at \(P_i\) give the original projective
+coordinates up to a common non-zero factor. Summing the local bounds
+with the weights \(w_v\), we obtain
+\[
+ \begin{aligned}
+ H_i
+ &=\sum_v w_v\log\max_j|g_j(P_i)|_v\\
+ &\le m\sum_v w_v\left(
+    \log|J_{a(v)}(P_i)|_v
+    -\operatorname{penalty}_v(f_{a(v)}(P_i))
+    \right)+O(1).
+ \end{aligned}
+\]
+Taking \(\varepsilon:=1/(2m)\) in~\eqref{eq:relative-jacobian} gives
+\(H_i\le H_i/2+O(1)\) for \(\mathcal U\)-almost all \(i\), contradicting
+\(H_i>i\).
+\end{proof}
+
+\section{Endomorphism rings in bounded degree}\label{sec:coleman}
+
+For a principally polarised abelian variety \(X\), a large gap between
+successive minima of its endomorphism ring gives rise to many principal
+polarisations on a power of \(X\). Goel uses this observation on the cube
+to deduce Coleman's conjecture from weak Bombieri--Lang
+\cite[Theorem~1.2 and Sections~3--6]{Goel}. We give a proof using \(X^4\).
+Two hyperbolic planes allow us to use an arbitrary endomorphism in a
+skew-adjoint matrix. We distinguish the resulting polarisations by the
+prime divisors of certain lattice indices.
+
+\subsection{Counting points over fields of bounded degree}
+
+Fix a positive integer \(m\), a power \(N:=3^u>48m\) and a primitive
+\(N\)-th root of unity \(\zeta_N\). Let \(Y\) be the fine moduli space
+over \(k:=\mathbb Q(\zeta_N)\) of principally polarised abelian
+varieties of dimension \(4m\) with a full symplectic level \(N\)
+structure relative to \(\zeta_N\). By Brunebarbe's theorem
+\cite{Brunebarbe}, every positive-dimensional geometric subvariety
+of \(Y\) is of general type, since \(N>12\cdot 4m\). Throughout this
+section, a variety is of general type if a smooth projective model is
+of general type.
+
+\begin{lemma}\label{lem:coleman-points}
+For each positive integer \(D\), the numbers \(\#Y(L)\) are uniformly
+bounded as \(L\) ranges over extensions of \(k\) with \([L:k]\le D\).
+\end{lemma}
+
+This is the constant family case of \cite[Theorem~1.7]{AV}, using
+Theorem~\ref{thm:lang} and Abramovich's fibre power theorem
+\cite[Theorem~0.1]{Abramovich}. As observed in the proof of
+\cite[Theorem~B]{Bresciani}, the weak Lang property of the ground
+field suffices for this application. We give the argument to explain
+how the degree bound enters and how to handle the open moduli space.
+
+\begin{proof}
+Fix \(1\le e\le D\). Over the open subset of \(\mathbb A^e_k\)
+parametrising monic separable polynomials of degree \(e\), the
+universal polynomial defines a finite \'etale cover of degree \(e\).
+Base change \(Y\) to this cover and take the Weil restriction along
+the cover. This gives a family with geometric fibres isomorphic to
+\(Y^e\). By the primitive element theorem, every extension \(L/k\)
+of degree \(e\) occurs as the algebra of a fibre of the cover over
+a \(k\)-point. The \(k\)-points of the corresponding fibre of the
+Weil restriction are then precisely \(Y(L)\).
+
+Every positive-dimensional geometric subvariety of \(Y^e\) is of
+general type. Indeed, take a smooth projective model of each
+positive-dimensional projection image and a smooth projective model
+of the subvariety on which all the induced rational maps are
+morphisms. Each morphism is dominant and together they give a map
+generically finite onto its image. The tensor product of the pullbacks
+of the canonical bundles of the projection models is big. To see
+this, write each canonical divisor up to \(\mathbb Q\)-linear
+equivalence as the sum of an ample and an effective \(\mathbb Q\)-divisor.
+The ample parts give an ample divisor on the product, whose pullback
+is big by generic finiteness. Dominance makes the pullbacks of the
+effective parts effective. Taking the top exterior power of each
+differential and then their tensor product embeds this big line
+bundle in a tensor power of the cotangent bundle. The criterion of
+Campana and P\u{a}un \cite[Theorem~1]{Schnell} now applies.
+
+We prove the required uniformity for any finite type family
+\(U\to B\) of quasi-projective schemes over \(k\) in which every
+positive-dimensional subvariety of every geometric fibre is of
+general type. Suppose that the numbers \(\#U_b(k)\), for \(b\in B(k)\),
+are unbounded. Among all such counterexamples choose one minimising
+first the maximum fibre dimension and then \(\dim B\). The maximum
+fibre dimension is positive, since a quasi-finite morphism of finite
+type has bounded fibre cardinalities.
+
+Pass to the reductions and to an irreducible component of the base
+on which the counts are unbounded. We may shrink this integral base
+at any stage, since the counts over a proper closed subset are
+bounded by minimality. In particular, we may assume that \(B\) is
+smooth, all components of \(U\) dominate \(B\), and the dimensions
+of the fibres of each component are constant. The generic fibre is
+reduced and hence geometrically reduced in characteristic zero.
+Retain the smooth locus of its top-dimensional components away
+from all other components. Its complement has smaller dimension.
+After shrinking \(B\), this open part spreads out to a smooth family
+whose complement in each fibre has smaller dimension, by
+constructibility of the fibre dimension strata. The complement
+therefore contributes a bounded number of points. Write \(r\) for
+the common dimension of the remaining fibres.
+
+To separate the geometric components, choose a finite Galois
+extension of \(k(B)\) over which they are all defined. Their finite
+Galois set defines a finite \'etale scheme over \(k(B)\). The smooth
+components are disjoint, so the map sending each point to its
+component descends to a morphism to this scheme. After another
+shrinking, we obtain a factorisation
+\[
+ U\longrightarrow B'\longrightarrow B
+\]
+of the remaining family, where \(B'\to B\) is finite \'etale and
+\(U\to B'\) is smooth with geometrically integral fibres of
+dimension \(r\). Here we use constructibility of geometric
+integrality for a morphism of finite presentation, applied over
+each component of \(B'\). Each \(k\)-point in a fibre over \(B\)
+determines a \(k\)-point of \(B'\) above it. There are at most
+\(\deg(B'/B)\) choices, so the counts remain unbounded over some
+integral component of \(B'\). Replace the base by that component
+and denote the family again by \(U\to B\). The dimensions used in
+the minimality argument have not changed. The smooth integral base
+has a \(k\)-point and is geometrically integral, since the geometric
+component through that point is Galois invariant and the components
+are conjugate.
+
+For every \(n\ge 0\) and every integer \(M\ge 0\), we claim that
+the tuples in \(U_b(k)^n\) over all \(b\in B(k)\) with
+\(\#U_b(k)>M\) are dense in the \(n\)-fold fibre product \(U^n_B\).
+For \(n=0\) the product is \(B\), and the claim follows from the
+minimality of \(\dim B\). Suppose that a proper closed subset
+\(Z\subset U^n_B\) contains all these tuples, with \(n\ge 1\).
+The projection forgetting the last coordinate is smooth and open.
+Thus the image of \(U^n_B\setminus Z\) is a nonempty open subset
+of \(U^{n-1}_B\). Over this open subset, the fibres of \(Z\) are
+proper closed subsets of geometrically integral \(r\)-dimensional
+fibres. By minimality of \(r\), their numbers of \(k\)-points have
+a common bound. Increase \(M\) to exceed this bound. For every
+remaining \(b\), each tuple in \(U_b(k)^{n-1}\) admits more than
+\(M\) choices of last coordinate in \(Z\). Hence all these shorter
+tuples avoid the nonempty open subset, contrary to induction.
+
+Compactify the smooth generic fibre and resolve the boundary to
+obtain a smooth projective model containing it as a dense open
+subset. Spread out the model and the open immersion, shrinking
+\(B\) so that the resulting projective family is smooth with
+geometrically integral fibres. Its fibres contain the original open
+fibres as dense open subsets and are therefore of general type.
+The density just proved holds on every fibre power of this
+projective family. By \cite[Theorem~0.1]{Abramovich}, over
+\(\mathbb C\) some fibre power admits a dominant rational map to a
+positive-dimensional variety of general type.
+
+We explain why the last assertion gives a contradiction over a
+number field. Replace the target by a smooth projective model.
+Choose a point where the rational map is defined and has surjective
+differential. On the target choose pluricanonical sections of a
+common degree giving a rational map of full rank at some point.
+Spread out the target, both maps on their domains of definition,
+the sections and the two points over a finitely generated
+\(k\)-subalgebra of \(\mathbb C\). After localisation the target
+remains smooth, projective and geometrically integral of the same
+dimension, and the two rank conditions persist. A closed point of
+this base has residue field finite over \(k\). In that fibre the
+first map is dominant and the pluricanonical map is generically
+finite onto its image, so the target is still of general type.
+The original dense set of \(k\)-points remains dense after extending
+scalars, as one sees on affine opens by expanding coefficients in
+a field basis. Its image on the domain of the first map contradicts
+Theorem~\ref{thm:lang} over the residue field. This proves the
+uniform bound for each \(e\), and taking the maximum proves the lemma.
+\end{proof}
+
+\subsection{Principal polarisations on the fourth power}
+
+Let \(X/K\) be a principally polarised abelian variety of dimension
+\(m\) with \([K:\mathbb Q]\le d\). The Weil pairing gives
+\(\mathbb Q(\zeta_N)\subseteq K(X[N])\). Put \(L:=K(X[N])\). Then
+\[
+ [L:\mathbb Q]\le d\,|\operatorname{GL}_{2m}(\mathbb Z/N\mathbb Z)|.
+\]
+By Lemma~\ref{lem:coleman-points} we can choose a positive integer
+\(C\), depending only on \(m,d\), such that \(\#Y(L)\le C\). Here
+we fix \(N\) as a function of \(m\). Choose \(C+1\) distinct primes
+\(p\equiv 1\pmod 4\), and let \(P\) be the largest of them.
+
+Write \(E:=\operatorname{End}_K(X)\) and denote the Rosati involution
+by \(*\), extended to matrices by conjugate transposition. Fix an
+embedding \(K\hookrightarrow\mathbb C\) and use the inner product
+\[
+ \langle x,y\rangle:=
+ \operatorname{Tr}_{H_1(X(\mathbb C),\mathbb Q)}(x^*y)
+\]
+on \(E\otimes_{\mathbb Z}\mathbb R\), extending the trace by
+linearity. The principal polarisation makes \(*\) integral on
+\(E\). On real homology it is the adjoint for the positive definite
+metric induced by the polarisation. Thus the inner product is
+integral on \(E\) and its norm is the Hilbert--Schmidt norm, with
+\(\|xy\|\le\|x\|\|y\|\) and \(\|1\|=\sqrt{2m}\).
+
+Let \(\lambda_j\) be the successive minima of this lattice.
+Suppose that for some \(1\le i<\operatorname{rank}_{\mathbb Z}E\)
+we have
+\begin{equation}\label{eq:coleman-gap}
+ \lambda_{i+1}>P^2\max\{\lambda_i,\sqrt{2m}\}.
+\end{equation}
+The rational span \(S\) of the elements of length at most
+\(\lambda_i\) has dimension \(i\). It contains \(1\), since otherwise
+adjoining \(1\) would contradict \eqref{eq:coleman-gap}. The lattice
+\(O:=E\cap S\) is saturated in \(E\). Choose \(z\in E\) whose class
+in the free abelian group \(E/O\) is primitive.
+
+For each selected prime \(p\), lift a square root of \(-1\) modulo
+\(p\) and choose integers \(a,c\) satisfying
+\[
+ a^2\equiv-1\pmod{p^2},\qquad 2ac\equiv-1\pmod{p^2}.
+\]
+Define
+\[
+ Z:=\begin{pmatrix}0&z\\-z^*&0\end{pmatrix},\qquad
+ T_p:=
+ \left(\begin{pmatrix}1&c\\a&1+ac\end{pmatrix}\otimes I_2\right)
+ \begin{pmatrix}I_2&0\\ Z&I_2\end{pmatrix}
+ \begin{pmatrix}p^{-1}I_2&0\\0&pI_2\end{pmatrix}.
+\]
+Both \(pT_p\) and \(pT_p^{-1}\) belong to \(M_4(E)\).
+The two columns of the scalar matrix in the first factor have
+squared lengths \(1+a^2\) and \(1+2ac+(1+a^2)c^2\), and their
+inner product is \(a+c(1+a^2)\). Thus the Gram matrix of the first
+factor is congruent modulo \(p^2\) to
+\[
+ \begin{pmatrix}0&aI_2\\aI_2&0\end{pmatrix}.
+\]
+The middle factor preserves this form because \(Z^*=-Z\).
+Multiplication on both sides by the last factor divides the upper
+left block by \(p^2\) and introduces no other denominators. Thus
+\(T_p^*T_p\in M_4(E)\).
+Each factor of \(T_p\) has determinant one on rational homology.
+Consequently, if \(\mu\) is the product polarisation, the integral
+homomorphism \(\mu T_p^*T_p\) is a principal polarisation over \(K\).
+Indeed, its Riemann form is the pullback by \(T_p\) of the form
+of \(\mu\), hence is positive and unimodular.
+
+Fix a symplectic level \(N\) marking \(\alpha\) for \(\mu\) over
+\(L\). Since \(p\nmid N\), both \(T_p\) and its inverse act on
+\(X^4[N]\) over \(K\). The Weil pairing for \(\mu T_p^*T_p\) is the
+pullback of the original pairing by \(T_p\), so \(T_p^{-1}\alpha\)
+is a symplectic marking for the new polarisation. These \(C+1\)
+marked varieties give points of \(Y(L)\). Two of them, indexed by
+distinct primes \(p,q\), must represent the same point.
+
+Let \(f\) be a geometric isomorphism from the marked variety for
+\(p\) to that for \(q\). On \(X^4[N]\) it acts as \(T_q^{-1}T_p\),
+which is defined over \(K\). For each \(\sigma\in
+\operatorname{Gal}(\overline K/K)\), the automorphism \(f^{-1}f^\sigma\)
+therefore fixes \(X^4[3]\) pointwise and preserves the source
+polarisation. The group of automorphisms preserving a polarisation
+is finite, since it acts faithfully on real homology preserving both
+the integral lattice and a positive definite metric. The principal congruence
+subgroup of level \(3\) in an integral general linear group is
+torsion-free. Indeed, for a nonidentity element of prime order
+\(s\) write it as \(I+3^j V\) with \(j\ge 1\) and \(V\) nonzero
+modulo \(3\). In its \(s\)-th power the linear term has strictly
+smaller \(3\)-adic valuation than every higher term, also when
+\(s=3\). Thus \(f^\sigma=f\), and \(f\in\operatorname{GL}_4(E)\).
+
+\subsection{Covolumes of the intersection lattices}
+
+The matrix \(G:=T_q f T_p^{-1}\) satisfies \(G^*G=I_4\), and
+\(pqG\) is integral. On \((E\otimes_{\mathbb Z}\mathbb R)^4\)
+the matrix \(G\) preserves the sum of the four squared norms.
+Place any \(x\in E\) with \(\|x\|\le\lambda_i\) in one coordinate
+of a column and put zeros in the others. Every coordinate of the
+image under \(pqG\) belongs to \(E\) and has norm at most
+\(pq\lambda_i<\lambda_{i+1}\). All these coordinates lie in \(S\),
+since any one outside \(S\) would give an additional independent
+vector of length less than \(\lambda_{i+1}\). Hence \(G(S^4)=S^4\).
+As \(f(E^4)=E^4\), the map \(G\) induces an isometry
+\[
+ T_pE^4\cap S^4 \longrightarrow T_qE^4\cap S^4.
+\]
+
+We compute the covolume of the first lattice relative to \(O^4\).
+It lies between \(pO^4\) and \(p^{-1}O^4\) by the integrality of
+\(pT_p\) and \(pT_p^{-1}\). The first factor of \(T_p\) preserves
+\(S^4\) and \(O^4\), so removing it leaves the covolume unchanged.
+Multiplying the resulting intersection lattice by \(p\) gives
+\[
+ \{(x,y)\in O^2\oplus O^2\mid y-Zx\in p^2E^2\}.
+\]
+Indeed, after removing the first factor and multiplying by \(p\),
+the resulting matrix sends \((x,v)\in E^2\oplus E^2\) to
+\((x,Zx+p^2v)\). The index of the displayed lattice in \(O^4\)
+is the order of the image of
+\[
+ O^2\oplus O^2\longrightarrow E^2/p^2E^2,\qquad
+ (x,y)\longmapsto y-Zx\bmod p^2E^2.
+\]
+Modulo \(p\), the image contains \(O^2/pO^2\) by saturation and
+also the vector \((z,0)\), obtained from \(x=(0,-1)\) and \(y=0\).
+Primitivity of the class of \(z\) makes this vector independent of
+\(O^2/pO^2\). A minor of size \(2i+1\) is therefore a unit modulo
+\(p^2\), so the image has order at least \(p^{4i+2}\). Its order
+is a power of \(p\). Scaling back divides the covolume by
+\(p^{4i}\), since \(O^4\) has rank \(4i\). Thus the relative
+covolume is a strictly positive power of \(p\). The corresponding
+power of \(q\) is different, contradicting the isometry.
+
+This rules out \eqref{eq:coleman-gap}. Since
+\(\lambda_1\le\sqrt{2m}\) and
+\(\operatorname{rank}_{\mathbb Z}E\le 4m^2\), induction bounds the
+last successive minimum in terms of \(m,d\) alone.
+
+\subsection{Recovering the ring and removing the polarisation}
+
+\begin{theorem}\label{thm:coleman}
+\ColemanStatement
+\end{theorem}
+
+\begin{proof}
+First take \(X/K\) as above and choose a rational basis of
+\(E\otimes_{\mathbb Z}\mathbb Q\) consisting of elements of \(E\)
+of uniformly bounded norm. Its Gram matrix has bounded integral
+entries and positive determinant. The square of the index of the
+lattice generated by this basis in \(E\) is at most that determinant,
+since the Gram determinant of \(E\) is a positive integer. The
+inner products of a product of two basis elements with a third
+are bounded integers, by submultiplicativity and Cauchy--Schwarz.
+Multiplying by the inverse Gram matrix recovers the coordinates of
+each product. Thus only finitely many rational multiplication tables
+occur. For each table there are only finitely many possible lattices
+\(E\), since an overlattice of index \(j\) lies in \(1/j\) times
+the lattice generated by the basis. This proves finiteness for
+principally polarised varieties.
+
+For an arbitrary abelian variety \(A/K\), Zarhin's trick
+\cite[Theorem~1.1]{Zarhin} gives a principal polarisation over
+\(K\) on \((A\times A^\vee)^4\). Its endomorphism ring \(R\)
+over \(K\) is an order in a semisimple rational algebra by
+Poincar\'e complete reducibility. The projection onto the first
+copy of \(A\) gives an idempotent \(e\in R\) with
+\(eRe\simeq\operatorname{End}_K(A)\). For fixed \(R\), the
+Jordan--Zassenhaus theorem \cite[Theorem~26.4]{Reiner} applied to
+the opposite order gives only finitely many isomorphism classes of
+the right \(R\)-lattices \(eR\) and \((1-e)R\), since their ranks
+are bounded by the rank of \(R\). If two idempotents give
+isomorphic ordered pairs of summands, the direct sum of the
+isomorphisms is an automorphism of the right regular module.
+It is left multiplication by a unit and intertwines the two
+projections. The idempotents are therefore conjugate, so only
+finitely many corner rings occur.
+
+Finally, the geometric endomorphisms are all defined over an
+extension of uniformly bounded degree. Indeed, Galois acts through
+a finite group on their free abelian group, since a finite basis
+is defined over some finite extension. This group of matrices
+injects under reduction modulo \(3\) by the congruence argument
+above, and the rank is at most \(4(\dim A)^2\). Applying the result
+over the fixed field of the kernel gives the geometric assertion.
+\end{proof}
+
+\section{Isogenies and endomorphisms of rank one}\label{sec:rank}
+
+We use Theorem~\ref{thm:coleman} twice. It gives a finite list of integral
+representations in which to test for endomorphisms of rank one. It also
+bounds the degree of an isogeny to a prescribed quotient. We shall apply
+the latter bound to powers of an abelian variety to recover a line defined
+over an extension of the coefficient field.
+
+\begin{lemma}\label{lem:models}
+Fix positive integers \(g,d\). Let \(K\) range over number fields of
+degree at most \(d\) and \(A/K\) over abelian varieties of dimension
+at most \(g\).
+\begin{enumerate}
+\item For all embeddings \(K\hookrightarrow\mathbb C\), the pairs
+\[
+ \bigl(\operatorname{End}_K(A),H_1(A(\mathbb C),\mathbb Z)\bigr)
+\]
+fall into finitely many isomorphism classes, where the second entry
+is a left module over the first.
+\item There is an integer \(C(g,d)\geq 1\) such that whenever \(X,Y\)
+in this range are isogenous over \(K\), there is a \(K\)-isogeny
+\(X\to Y\) of degree at most \(C(g,d)\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By Theorem~\ref{thm:coleman}, only finitely many rings occur in the
+first assertion. Each is an order in a semisimple rational algebra by
+Poincar\'e complete reducibility. For each order the Jordan--Zassenhaus
+theorem \cite[Theorem~26.4]{Reiner} gives finitely many isomorphism
+classes of lattices of \(\mathbb Z\)-rank at most \(2g\). This proves
+the first assertion. After extending the embedding to \(\overline K\),
+complex uniformisation identifies the reduction of the homology lattice
+modulo \(\ell^n\) with \(A[\ell^n](\overline K)\), compatibly with
+endomorphisms. Passing to the inverse limit gives the same integral
+matrices on \(T_\ell A\) for every prime \(\ell\).
+
+The second assertion follows from R\'emond's theorem
+\cite[Theorem~1.1(2)]{Remond}. We give a direct argument. Apply
+Theorem~\ref{thm:coleman} in dimensions at most \(2g\) to
+\(R=\operatorname{End}_K(X\times Y)\). For each possible \(R\), its
+idempotents fall into finitely many conjugacy classes under \(R^\times\).
+Indeed, the right lattices \(eR\) and \((1-e)R\) each have only finitely
+many possible isomorphism types by Jordan--Zassenhaus. Isomorphisms
+between the corresponding summands for two idempotents give by direct
+sum an automorphism of the right regular module intertwining the
+projections. This automorphism is left multiplication by a unit.
+
+Let \(e\) be the projection onto \(X\). A \(K\)-isogeny from \(X\)
+to \(Y\) has an inverse in the rational isogeny category. Clearing
+denominators gives
+\[
+ x\in(1-e)Re,\qquad y\in eR(1-e),\qquad
+ yx=ne,\qquad xy=n(1-e)
+\]
+for some positive integer \(n\). Conjugation transports these equations,
+so we may choose \(n\) once for each ring and each conjugacy class that
+occurs. The resulting homomorphism \(x\colon X\to Y\) is surjective
+and has kernel contained in \(X[n]\). Its degree is at most
+\(n^{2\dim X}\), giving the required uniform bound.
+\end{proof}
+
+\begin{lemma}\label{lem:rank}
+Suppose that \(A/K\) has no geometric CM factor. For every field \(k\)
+of characteristic zero the image of
+\[
+ \operatorname{End}_K(A)\otimes_{\mathbb Z} k
+ \longrightarrow
+ \operatorname{End}_k\bigl(H_1(A(\mathbb C),\mathbb Z)
+                    \otimes_{\mathbb Z} k\bigr)
+\]
+contains no matrix of rank one. The same holds over
+\(\overline{\mathbb F}_\ell\) outside a finite set of primes depending
+only on upper bounds for \(\dim A\) and \([K:\mathbb Q]\).
+\end{lemma}
+
+\begin{proof}
+In characteristic zero we may extend \(k\) to its algebraic closure
+and consider all geometric endomorphisms. Up to isogeny over
+\(\overline K\), the variety is a product of powers \(X^m\) of pairwise
+non-isogenous simple varieties. The corresponding endomorphism algebras
+act on distinct summands of rational homology. For one such \(X\), let
+\(D=\operatorname{End}_{\overline K}(X)\otimes_{\mathbb Z}\mathbb Q\),
+a division algebra with centre \(F\), and write \([D:F]=s^2\).
+The left \(D\)-vector space \(H_1(X(\mathbb C),\mathbb Q)\) has some
+dimension \(t\geq 1\). For each embedding of \(F\) into the algebraically
+closed field, the corresponding factor of \(M_m(D)\) becomes
+\(M_{ms}(k)\). On that summand of the homology of \(X^m\) the standard
+module occurs \(ts\) times. Indeed, each of the \(t\) copies of \(D^m\)
+becomes the space of \(ms\)-by-\(s\) matrices with the action by left
+multiplication on its \(s\) columns.
+
+A matrix of rank one would therefore force \(ts=1\) for some \(X\).
+Then \(D=F\) and \([F:\mathbb Q]=2\dim X\), so \(X\) has CM.
+This contradicts the hypothesis.
+
+For positive characteristic take the finite list in
+Lemma~\ref{lem:models}(1) restricted to the varieties in the statement.
+In each representation form a matrix with indeterminate coefficients
+in a \(\mathbb Z\)-basis of the endomorphism ring. Impose the vanishing
+of all its two-by-two minors and require one specified entry to equal
+\(1\). Over \(\overline{\mathbb Q}\) these equations have no solution.
+By the Nullstellensatz over \(\mathbb Q\), followed by clearing
+denominators, their ideal over \(\mathbb Z\) contains a non-zero integer.
+The same equations have no solution in any characteristic prime to
+this integer. There are only finitely many representations and choices
+of entry. Since any rank-one matrix can be scaled to have an entry
+equal to \(1\), the result follows.
+\end{proof}
+
+\begin{lemma}\label{lem:lattice}
+Let \(X/K\) be an abelian variety, \(n\geq 1\), and let
+\(W\subseteq X[\ell^n](\overline K)\) be a Galois-stable subgroup.
+Write \(\Lambda\) for its inverse image in \(T_\ell X\).
+If there is a \(K\)-isogeny \(\alpha\colon X\to X/W\) of degree at
+most \(C\), then with \(b=\lfloor\log_\ell C\rfloor\) some
+\(f\in\operatorname{End}_K(X)\) satisfies
+\[
+ \ell^b\Lambda\subseteq f(T_\ell X)\subseteq\Lambda,\qquad
+ \ell^b W\subseteq f(X[\ell^n])\subseteq W.
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(q\colon X\to X/W\) be the quotient. Since \([\ell^n]\) kills
+\(W\), it factors through \(q\), giving a \(K\)-isogeny
+\(q'\colon X/W\to X\) with \(q'q=[\ell^n]\) and \(qq'=[\ell^n]\).
+Thus
+\[
+ q'(T_\ell(X/W))
+ =\{v\in T_\ell X\mid qv\in\ell^n T_\ell(X/W)\}=\Lambda.
+\]
+Indeed, if \(qv=\ell^n w\), then \(\ell^n v=\ell^n q'w\), so \(v=q'w\).
+The last equality follows by reducing \(q\) modulo \(\ell^n\).
+The cokernel of \(T_\ell\alpha\) has order
+\(\ell^{v_\ell(\deg\alpha)}\) and is killed by \(\ell^b\).
+Taking \(f=q'\alpha\) gives the first pair of inclusions.
+Reduction modulo \(\ell^n\) gives the second.
+\end{proof}
+
+\begin{lemma}\label{lem:column}
+Let \(V\) be a finite-dimensional vector space over a field \(k\)
+and let \(L/k\) be a finite extension with basis
+\(\beta_1,\ldots,\beta_r\). Identify \(V^r\) with the underlying
+\(k\)-space of \(V\otimes_k L\) by sending \((v_i)_i\) to
+\(\sum_i v_i\otimes\beta_i\). Suppose that under this identification
+the image of a block matrix \((f_{ij})\in M_r(\operatorname{End}_k(V))\)
+is an \(L\)-line. Then for some \(j\) the endomorphism
+\(\sum_i\beta_i f_{ij}\) of \(V\otimes_k L\) has rank one over \(L\).
+\end{lemma}
+
+\begin{proof}
+On \(V\otimes 1\) the indicated endomorphism gives the image of the
+\(j\)-th copy of \(V\) under the block matrix. This image lies in the
+line, so its \(L\)-span does as well. At least one column is non-zero,
+and its image after extension of scalars is the whole line.
+\end{proof}
+
+\section{Prime divisors over the maximal solvable extension}\label{sec:primes}
+
+We first find an invariant line after passing to a subgroup of bounded
+index. For finite groups this follows from Larsen--Pink \cite[Theorem~0.2]{LP}.
+We give an elementary argument that works in every characteristic and also applies to infinite groups.
+
+\begin{lemma}\label{lem:line}
+For every positive integer \(n\) the integer \(J(n):=n^2(n^2)!\) has
+the following property. If a solvable group acts linearly on a
+non-zero vector space of dimension at most \(n\) over an algebraically
+closed field, a subgroup of index at most \(J(n)\) preserves a line.
+\end{lemma}
+
+\begin{proof}
+We may replace the group by its image \(G\) on the vector space \(V\),
+since taking inverse images preserves indices. We argue by induction
+on \(n\), starting with \(J(1)=1\).
+
+Suppose first that \(G\) has an abelian normal subgroup containing a
+non-scalar element. Its elements commute, so they have a non-zero
+common eigenspace for some character. Indeed, among the non-zero simultaneous eigenspaces for finite subsets choose one of smallest dimension. Each remaining element preserves this space and hence has an eigenvector in it. Minimality forces it to act by a scalar there. Take the full eigenspace for
+this character. It is proper, as the subgroup does not act by scalars.
+Normality implies that \(G\) permutes these eigenspaces. Eigenspaces
+for distinct characters form a direct sum, so the chosen eigenspace
+has at most \(n\) conjugates. Its stabiliser has index at most \(n\).
+Applying induction to the action of the stabiliser on this eigenspace
+gives a line with stabiliser in \(G\) of index at most \(nJ(n-1)\).
+
+Now suppose that every abelian normal subgroup of \(G\) consists of
+scalars. The centre \(Z\) of \(G\) is then precisely the scalar subgroup.
+Choose a normal subgroup \(N\) maximal by inclusion subject to
+\(Z\subseteq N\) and \([N,N]\subseteq Z\). Such a subgroup exists by Zorn's lemma, since the union of a chain satisfies both conditions. Its centre is characteristic
+in \(N\), hence abelian and normal in \(G\), so it equals \(Z\).
+
+We claim that \(C_G(N)=Z\). Otherwise, take in \(C_G(N)\) the inverse
+image of the last non-trivial term of the derived series of
+\(C_G(N)/Z\). The resulting subgroup is normal in \(G\), strictly
+contains \(Z\), and has commutator subgroup contained in \(Z\).
+It centralises \(N\) and meets \(N\) in its centre \(Z\).
+Its product with \(N\) therefore contradicts the maximality of \(N\).
+
+Choose one representative of each coset in \(N/Z\). Under conjugation
+by \(N\) each representative \(x\), regarded as an element of
+\(\operatorname{End}(V)\), is an eigenvector with character
+\(u\mapsto uxu^{-1}x^{-1}\) taking values in \(Z\). Equal characters
+would give representatives differing by an element of the centre
+of \(N\). The representatives are therefore linearly independent,
+and \(|N/Z|\leq n^2\).
+
+Let \(H\) be the kernel of the conjugation action of \(G\) on \(N/Z\).
+Then \([G:H]\leq (n^2)!\). The map
+\[
+ H\longrightarrow\operatorname{Hom}(N/Z,Z),\qquad
+ h\longmapsto\bigl(xZ\longmapsto hxh^{-1}x^{-1}\bigr)
+\]
+is a homomorphism since the commutators in the formula are central.
+Its kernel is \(C_G(N)=Z\). The scalar group \(Z\) lies in the multiplicative group of a field,
+so a cyclic group of order \(m\) has at most \(m\) homomorphisms to
+\(Z\), one for each possible image of a generator among the roots of \(x^m=1\). Decomposing the abelian group \(N/Z\) into cyclic factors
+gives \([H:Z]\leq |N/Z|\leq n^2\).
+As \(Z\) preserves every line, it remains to compare the two bounds. For \(n\ge 2\), we have \(n\le (n-1)^2+1\le n^2\), so
+\[
+ nJ(n-1) \le (n-1)^2\bigl((n-1)^2+1\bigr)! \le n^2(n^2)!=J(n). \qedhere
+\]
+\end{proof}
+
+\begin{theorem}\label{thm:prime}
+\PrimeStatement
+\end{theorem}
+\begin{proof}
+Suppose that \(A(K^{\mathrm{sol}})[\ell]\) contains a non-zero point.
+The point is defined over a finite solvable Galois extension of \(K\),
+since a finite compositum of such extensions is again solvable and
+Galois. All conjugates of the point are defined over the same extension.
+Thus the Galois action on the \(\mathbb F_\ell\)-span of its orbit
+has finite solvable image. Extend scalars to \(\overline{\mathbb F}_\ell\)
+and apply Lemma~\ref{lem:line}. Taking the fixed field of the inverse
+image of the subgroup in that lemma gives an extension \(K'/K\) of
+degree at most \(J(2g)\) such that
+\(\operatorname{Gal}(\overline K/K')\) preserves a line in
+\(A[\ell]\otimes_{\mathbb F_\ell}\overline{\mathbb F}_\ell\).
+
+Let \(\chi\) be the character on this line and let
+\(L=\mathbb F_{\ell^r}\) be the field generated over \(\mathbb F_\ell\)
+by its values. This field is finite since the action has finite image.
+The matrices of the action are defined over \(\mathbb F_\ell\), so
+applying Frobenius to a common eigenvector gives common eigenvectors
+for all the conjugate characters. There are \(r\) distinct characters,
+since their values generate \(L\). Their eigenspaces form a direct sum,
+whence \(r\leq 2g\). The equations for a common eigenvector with
+character \(\chi\) are linear over \(L\). They have a non-zero solution
+over \(L\), as they do over its algebraic closure.
+
+Choose an \(\mathbb F_\ell\)-basis of \(L\). By restriction of scalars
+the \(L\)-line generated by this solution gives a Galois-stable
+subgroup \(W\subseteq A^r[\ell]\) over \(K'\), since the identification
+in Lemma~\ref{lem:column} intertwines the Galois actions. We have
+\[
+ \dim A^r\leq 2g^2,\qquad [K':\mathbb Q]\leq dJ(2g).
+\]
+Lemma~\ref{lem:models}(2) supplies a \(K'\)-isogeny
+\(A^r\to A^r/W\) of degree at most \(C(2g^2,dJ(2g))\).
+For \(\ell\) larger than this bound, Lemma~\ref{lem:lattice} with
+\(n=1\) and \(b=0\) gives an endomorphism of \(A^r\) over \(K'\)
+whose image on \(A^r[\ell]\) is exactly \(W\). Its blocks belong
+to \(\operatorname{End}_{K'}(A)\). Lemma~\ref{lem:column} now gives
+an element of \(\operatorname{End}_{K'}(A)\otimes_{\mathbb Z} L\)
+acting with rank one on \(A[\ell]\otimes_{\mathbb F_\ell} L\).
+
+The variety over \(K'\) still has no geometric CM factor. By
+Lemma~\ref{lem:rank} the rank-one conclusion is impossible outside
+a finite set of primes depending only on \(g\) and \(dJ(2g)\).
+Adjoining the primes at most \(C(2g^2,dJ(2g))\) to this set gives
+the required \(\Sigma(g,d)\).
+\end{proof}
+
+\section{Torsion of prime power order and bounded derived length}\label{sec:powers}
+
+For a fixed prime \(\ell\), the factor \(\ell^b\) in
+Lemma~\ref{lem:lattice} may be greater than one. We pass to a limit
+of Galois images to find an invariant line in characteristic zero.
+We then approximate its underlying \(\mathbb Q_\ell\)-space by finite
+subgroups, keeping the same \(b\) at every level.
+
+\begin{proposition}\label{prop:fixed}
+Fix positive integers \(g,d\), a non-negative integer \(h\) and a
+prime \(\ell\). There is a non-negative integer \(e(g,d,h,\ell)\)
+such that \(\ell^{e(g,d,h,\ell)}\) kills
+\(A(K^{(h)})[\ell^\infty]\) for every \(g\)-dimensional abelian
+variety \(A\) with no geometric CM factor over a number field \(K\)
+of degree at most \(d\).
+\end{proposition}
+
+\begin{proof}
+Suppose otherwise. Choose a sequence of such varieties \(A_i/K_i\)
+and points \(P_i\in A_i(K_i^{(h)})\) of exact orders \(\ell^{n_i}\)
+with \(n_i\) tending to infinity. By the last paragraph of the proof
+of Theorem~\ref{thm:coleman}, we may enlarge each \(K_i\) so that
+all geometric endomorphisms of \(A_i\) are defined over \(K_i\),
+keeping the degrees over \(\mathbb Q\) bounded. The points retain
+the stated rationality property, since after base change the Galois
+group of a finite Galois extension embeds in the original group.
+
+By Lemma~\ref{lem:models}(1) and the comparison with integral homology,
+we can pass to a subsequence and identify all \(T_\ell A_i\) with
+\(T:=\mathbb Z_\ell^{2g}\) in such a way that the images of
+\[
+ \operatorname{End}_{K_i}(A_i)\otimes_{\mathbb Z}\mathbb Z_\ell
+ \longrightarrow \operatorname{End}_{\mathbb Z_\ell}(T)
+\]
+are one and the same closed subalgebra \(E\). Write \(G_i\) for the
+Galois image in \(\operatorname{GL}(T)\). Lift \(P_i\) from
+\(T/\ell^{n_i}T\) to a vector \(v_i\in T\), which is primitive by
+the order of \(P_i\).
+
+At each level \(k\ge1\) there are only finitely many possibilities
+for the reductions of \(G_i\) and \(v_i\) modulo \(\ell^k\).
+Pass to a diagonal subsequence along which both reductions are
+eventually constant at every level. The maps between successive
+limiting groups are surjective, since we can compute both groups
+using the same \(i\). Their inverse limit is therefore a closed
+subgroup \(G\) of \(\operatorname{GL}(T)\) with precisely these
+reductions. The vectors \(v_i\) converge to a primitive vector \(v\).
+
+Each \(P_i\) is defined over a finite Galois extension of \(K_i\)
+of derived length at most \(h\), since finite composita preserve
+this bound. Thus the \(h\)-th derived subgroup of \(G_i\) fixes
+\(v_i\) modulo \(\ell^{n_i}\). For each fixed \(k\) we can compute
+the limiting reductions using an \(i\) with \(n_i\ge k\).
+Reduction maps the closed derived series onto the derived series
+of the finite image. Hence the \(h\)-th closed derived subgroup
+of \(G\) fixes \(v\) modulo every \(\ell^k\), and so fixes \(v\).
+By normality it fixes the entire orbit \(Gv\). The image of \(G\)
+on the \(\mathbb Q_\ell\)-span of \(Gv\) is therefore solvable of
+derived length at most \(h\).
+
+Extend scalars on this non-zero span to
+\(\overline{\mathbb Q}_\ell\). By Lemma~\ref{lem:line}, some line
+has stabiliser of finite index in \(G\). A non-zero vector on the
+line has coordinates in a finite extension \(L/\mathbb Q_\ell\).
+The stabiliser is closed, since proportionality of this vector
+and its translate is given by the vanishing of two-by-two minors
+over \(L\). Being of finite index, it is open and contains
+\[
+ G\cap\bigl(1+\ell^a\operatorname{End}_{\mathbb Z_\ell}(T)\bigr)
+\]
+for some \(a\ge1\). Put \(r:=[L:\mathbb Q_\ell]\). Using a
+\(\mathbb Z_\ell\)-basis of the ring of integers of \(L\) as in
+Lemma~\ref{lem:column}, let \(W\subset T^r\otimes_{\mathbb Z_\ell}
+\mathbb Q_\ell\) be the underlying \(\mathbb Q_\ell\)-space of the
+\(L\)-line. Both \(a\) and \(r\) are now fixed.
+
+For \(k\ge a\), choose \(i=i(k)\) so that \(G_i\) and \(G\)
+have the same image modulo \(\ell^k\). Their kernels of reduction
+modulo \(\ell^a\) then have the same image modulo \(\ell^k\),
+namely the kernel of reduction from level \(k\) to level \(a\)
+in the common finite image. The kernel in \(G\) preserves \(W\)
+under the diagonal action. Consequently the kernel in \(G_i\)
+preserves the lattice
+\[
+ \Lambda_k:=(W\cap T^r)+\ell^k T^r.
+\]
+Thus \(\Lambda_k/\ell^k T^r\) is a Galois-stable subgroup of
+\(A_i^r[\ell^k]\) over \(K_i(A_i[\ell^a])\). The degree of this
+field over \(K_i\) is at most
+\(\lvert\operatorname{GL}_{2g}(\mathbb Z/\ell^a\mathbb Z)\rvert\).
+
+Apply Lemma~\ref{lem:models}(2) to \(A_i^r\) and its quotient by
+this subgroup. The dimension \(rg\) is fixed and the field degrees
+over \(\mathbb Q\) are bounded independently of \(k\). Hence
+Lemma~\ref{lem:lattice} gives a single integer \(b\ge0\) and
+matrices \(f_k\in M_r(E)\) such that
+\[
+ \ell^b\Lambda_k\subseteq f_k(T^r)\subseteq\Lambda_k.
+\]
+Here the blocks lie in \(E\) because all geometric endomorphisms
+were already defined over \(K_i\).
+
+By compactness of \(M_r(E)\), pass to a subsequence converging to
+\(f\in M_r(E)\). The lattices \(\Lambda_k\) are closed and decrease
+to \(W\cap T^r\), so \(f(T^r)\subseteq W\cap T^r\). For each
+\(w\in W\cap T^r\), choose \(u_k\in T^r\) with \(f_k(u_k)=\ell^b w\).
+A further subsequence of the \(u_k\) converges in \(T^r\), and its
+limit maps to \(\ell^b w\) under \(f\). We have proved
+\[
+ \ell^b(W\cap T^r)\subseteq f(T^r)\subseteq W\cap T^r.
+\]
+After tensoring with \(\mathbb Q_\ell\) the image is exactly \(W\).
+Lemma~\ref{lem:column} now gives a matrix of rank one in
+\(E\otimes_{\mathbb Z_\ell}L\), contradicting the characteristic
+zero assertion of Lemma~\ref{lem:rank}.
+\end{proof}
+
+\begin{theorem}\label{thm:bound}
+\BoundStatement
+\end{theorem}
+\begin{proof}
+Since \(K^{(h)}\subseteq K^{\mathrm{sol}}\), Theorem~\ref{thm:prime}
+restricts the prime divisors of the orders of torsion points to
+\(\Sigma(g,d)\). For each prime \(\ell\) in this finite set,
+Proposition~\ref{prop:fixed} places the \(\ell\)-primary subgroup
+inside \(A[\ell^{e(g,d,h,\ell)}]\). Thus we may take
+\[
+ B(g,d,h):=\prod_{\ell\in\Sigma(g,d)}\ell^{2g e(g,d,h,\ell)}.
+ \qedhere
+\]
+\end{proof}
+
+\section*{Sources and verification}
+\begingroup\raggedright
+The input to Proposition~\ref{prop:relative-jacobian} is the Lean theorem
+\texttt{relativeJacobianBound} in \path{RelativeJacobian.lean} at the revision of \cite{OAI} specified below.
+Its type is given in \path{Transfer/JacobianInequalities.lean}, lines 37--60.
+The independent verification records in \cite{MIT} list the module in both the Lean kernel and the \texttt{lean4lean} replay logs. The proof term for \texttt{sharp\_higher\_abc} uses this theorem directly in \path{SharpHigherAbc.lean}, line~24. The recorded axiom dependencies for that downstream theorem are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+
+\par\endgroup
+The \href{https://github.com/Nero-17/Some-conjectures/tree/main/Uniform\%20torsion\%20over\%20solvable\%20extensions/Lean}{Lean sources and verification records} accompany the two uniform bounds. The Lean~4.36.0 development proves both uniform bounds for points over the indicated fields from six explicit inputs. The theorem \path{Q473.Main.solvable_torsion} takes Coleman's finiteness statement for endomorphism rings over the ground field, complex uniformisation, semisimplicity of the rational endomorphism algebra over the ground field, the Jordan--Zassenhaus theorem for orders, geometric Poincar\'e decomposition and the existence of quotients by finite \'etale subgroup schemes. The proof constructs the integral representations, relates their torsion to geometric points and descends the finite subgroups used to form the quotients.
+
+The second proof, \path{Q473.Main.solvable_torsion_of_jacobian}, replaces the Coleman input by the relative Jacobian inequality over a fixed number field, a Serre vanishing and Hilbert polynomial statement for hyperplane sections, and the implication in \cite[Theorem~1.2]{Goel}. It derives weak Bombieri--Lang from the first two inputs and applies the third in place of the argument on the fourth power given here. The eight hypotheses and their sources are listed in the accompanying \path{Lean/README.md}.
+
+AI tools assisted with literature searches, proof development, cross-checking and drafting.
+
+\clearpage
+
+\begin{thebibliography}{99}
+\small
+\bibitem{Abramovich} D.~Abramovich, \emph{A high fibered power of a family of varieties of general type dominates a variety of general type}, \href{https://arxiv.org/abs/alg-geom/9604024}{arXiv:alg-geom/9604024}.
+
+\bibitem{AV} D.~Abramovich and J.~F.~Voloch, \emph{Lang's conjectures, fibered powers, and uniformity}, \href{https://nyjm.albany.edu/j/1996/Abramovich-Voloch.pdf}{New York J. Math. \textbf{2} (1996), 20--34}.
+
+\bibitem{Bresciani} G.~Bresciani, \emph{On the Bombieri--Lang conjecture over finitely generated fields}, \href{https://arxiv.org/abs/2012.15765}{arXiv:2012.15765}.
+
+\bibitem{Brunebarbe} Y.~Brunebarbe, \emph{A strong hyperbolicity property of locally symmetric varieties}, \href{https://arxiv.org/abs/1606.03972}{arXiv:1606.03972}.
+
+\bibitem{Goel} D.~Goel, \emph{Weak Bombieri--Lang implies Coleman's endomorphism conjecture in every dimension}, \href{https://hexagonmath.org/pdf/2612.01578v1}{Hexagon 2612.01578v1 (2026)}.
+
+\bibitem{Huryn} J.~Huryn, \emph{Torsion of abelian varieties over solvable extensions of number fields}, \href{https://doi.org/10.1090/proc/17774}{Proc. Amer. Math. Soc. \textbf{154} (2026), 4213--4217}.
+
+\bibitem{LP} M.~J.~Larsen and R.~Pink, \emph{Finite subgroups of algebraic groups}, \href{https://people.math.ethz.ch/~pink/ftp/LP5.pdf}{J. Amer. Math. Soc. \textbf{24} (2011), 1105--1158}.
+
+
+
+\bibitem{OAI} OpenAI, \emph{Relative Jacobian inequality}, \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/RelativeJacobian.lean}{Lean source at commit \texttt{0a7d702ba75d} (2026)}.
+
+\bibitem{OSZ} M.~Orr, A.~N.~Skorobogatov and Y.~G.~Zarhin, \emph{On uniformity conjectures for abelian varieties and K3 surfaces}, \href{https://arxiv.org/abs/1809.01440}{arXiv:1809.01440}.
+
+
+\bibitem{Reiner} I.~Reiner, \emph{Maximal Orders}, Oxford University Press, 2003.
+
+\bibitem{Remond} G.~R\'emond, \emph{Conjectures uniformes sur les vari\'et\'es ab\'eliennes}, \href{https://www-fourier.univ-grenoble-alpes.fr/~remond/8573.pdf}{Q. J. Math. \textbf{69} (2018), 459--486}.
+
+\bibitem{Schnell} C.~Schnell, \emph{On a theorem of Campana and P\u{a}un}, \href{https://arxiv.org/abs/1704.03034}{arXiv:1704.03034}.
+
+\bibitem{MIT} A.~V.~Sutherland, \emph{Independent verification of the Lean proof of the $abc$ conjecture}, \href{https://math.mit.edu/~drew/abc/}{MIT verification logs, December 2026}.
+
+\bibitem{Zarhin} Y.~G.~Zarhin, \emph{Abelian varieties, quaternion trick and endomorphisms}, \href{https://arxiv.org/abs/2010.07995}{arXiv:2010.07995}.
+\end{thebibliography}
+\end{document}

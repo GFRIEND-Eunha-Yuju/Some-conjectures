@@ -1,0 +1,15 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/DepthBridge/Identity.olean Q473/DepthBridge/Identity.lean
+Q473/DepthBridge/Identity.lean:30:17: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hunit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Q473/DepthBridge/Identity.lean:34:23: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, hunit, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

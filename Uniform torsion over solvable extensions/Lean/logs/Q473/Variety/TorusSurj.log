@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Variety/TorusSurj.olean Q473/Variety/TorusSurj.lean

@@ -1,0 +1,5 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Rank/QuotientBound.olean Q473/Rank/QuotientBound.lean
+Q473/Rank/QuotientBound.lean:38:2: warning: Try this: intro ℓ n a R M P _ _ _ _ _ q q' α hℓ hcancel hleft hright hcard hbound t k L I _ _ _ _ _ β f hf coords out
+  hcoords hact v hv hline
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`

@@ -1,0 +1,8 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/DepthBridge/Family.olean Q473/DepthBridge/Family.lean
+Q473/DepthBridge/Family.lean:42:0: warning: automatically included section variable(s) unused in theorem `Q473.DepthBridge.cornerWitnesses_of_tate_quotients`:
+  [∀ (i : Member g d), Module.Free ℤ (R i)]
+  [∀ (i : Member g d), Module.Finite ℤ (R i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : Member g d), Module.Free ℤ (R i)] [∀ (i : Member g d), Module.Finite ℤ (R i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

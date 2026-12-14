@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/DepthBridge/TrivialLevel.olean Q473/DepthBridge/TrivialLevel.lean

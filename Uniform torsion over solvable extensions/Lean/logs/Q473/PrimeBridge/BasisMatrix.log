@@ -1,0 +1,8 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/PrimeBridge/BasisMatrix.olean Q473/PrimeBridge/BasisMatrix.lean
+Q473/PrimeBridge/BasisMatrix.lean:18:0: warning: automatically included section variable(s) unused in theorem `Q473.PrimeBridge.basisMatrix_mulVec`:
+  [Fintype M]
+  [DecidableEq M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] [DecidableEq M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

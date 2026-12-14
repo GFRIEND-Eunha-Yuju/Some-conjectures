@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/CountBridge/QuotientRange.olean Q473/CountBridge/QuotientRange.lean

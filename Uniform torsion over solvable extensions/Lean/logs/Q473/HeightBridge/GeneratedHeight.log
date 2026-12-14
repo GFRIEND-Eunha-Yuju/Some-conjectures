@@ -1,0 +1,19 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/GeneratedHeight.olean Q473/HeightBridge/GeneratedHeight.lean
+Q473/HeightBridge/GeneratedHeight.lean:115:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q473/HeightBridge/GeneratedHeight.lean:118:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q473/HeightBridge/GeneratedHeight.lean:115:15: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q473/HeightBridge/GeneratedHeight.lean:115:19: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q473/HeightBridge/GeneratedHeight.lean:118:15: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q473/HeightBridge/GeneratedHeight.lean:118:19: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

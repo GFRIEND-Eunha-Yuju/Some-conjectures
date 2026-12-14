@@ -1,0 +1,48 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/HyperplaneCoordinateFrame.olean Q473/HeightBridge/HyperplaneCoordinateFrame.lean
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:17:0: warning: Definition `_private.Q473.HeightBridge.HyperplaneCoordinateFrame.0.Q473.Height.coordinateFrameAlgebra` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:33:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:32:0: warning: automatically included section variable(s) unused in theorem `Q473.Height.hyperplaneCoordinate_ne`:
+  [Fintype D]
+  [Nonempty D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] [Nonempty D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:42:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:39:0: warning: automatically included section variable(s) unused in theorem `Q473.Height.hyperplaneCoordinate_units`:
+  [Fintype D]
+  [Nonempty D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] [Nonempty D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:49:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Q473/HeightBridge/HyperplaneCoordinateFrame.lean:47:0: warning: automatically included section variable(s) unused in theorem `Q473.Height.hyperplaneCoordinate_equation`:
+  [Fintype D]
+  [Nonempty D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype D] [Nonempty D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

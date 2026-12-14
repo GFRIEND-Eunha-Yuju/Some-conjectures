@@ -1,0 +1,5 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Limit/PadicBlocks.olean Q473/Limit/PadicBlocks.lean
+Q473/Limit/PadicBlocks.lean:16:0: warning: Definition `Q473.Limit.padicBlockAction` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+Q473/Limit/PadicBlocks.lean:25:0: warning: Definition `Q473.Limit.residueBlockAction` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.

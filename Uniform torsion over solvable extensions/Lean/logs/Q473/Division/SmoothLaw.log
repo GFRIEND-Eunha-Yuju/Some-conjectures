@@ -1,0 +1,11 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Division/SmoothLaw.olean Q473/Division/SmoothLaw.lean
+Q473/Division/SmoothLaw.lean:41:0: warning: Definition `Q473.Division.CommutativeLaw.asGroupObject` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+Q473/Division/SmoothLaw.lean:47:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

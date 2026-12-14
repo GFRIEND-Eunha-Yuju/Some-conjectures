@@ -1,0 +1,8 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/CountBridge/SchemeHeightProj.olean Q473/CountBridge/SchemeHeightProj.lean
+Q473/CountBridge/SchemeHeightProj.lean:18:0: warning: automatically included section variable(s) unused in theorem `Q473.CountBridge.vanish_normalized`:
+  [GradedRing (quotientPieces I)]
+  [AlgebraicGeometry.IsIntegral Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [GradedRing (quotientPieces I)] [AlgebraicGeometry.IsIntegral Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

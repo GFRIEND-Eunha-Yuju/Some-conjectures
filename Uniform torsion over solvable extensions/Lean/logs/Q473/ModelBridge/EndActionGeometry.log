@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/ModelBridge/EndActionGeometry.olean Q473/ModelBridge/EndActionGeometry.lean

@@ -1,0 +1,7 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Polar/Gap.olean Q473/Polar/Gap.lean
+Q473/Polar/Gap.lean:75:0: warning: automatically included section variable(s) unused in theorem `Q473.Polar.norm_single_block_le`:
+  [FiniteDimensional ℚ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℚ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

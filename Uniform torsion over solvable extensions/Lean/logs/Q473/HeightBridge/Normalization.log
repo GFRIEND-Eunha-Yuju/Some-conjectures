@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/Normalization.olean Q473/HeightBridge/Normalization.lean

@@ -1,0 +1,7 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Variety/FieldStatements.olean Q473/Variety/FieldStatements.lean
+Q473/Variety/FieldStatements.lean:24:0: warning: automatically included section variable(s) unused in theorem `Q473.Variety.AbelianVariety.toGeometric_mem_torsionOver_iff`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

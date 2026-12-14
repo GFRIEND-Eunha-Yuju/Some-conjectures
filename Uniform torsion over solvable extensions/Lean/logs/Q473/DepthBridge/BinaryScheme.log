@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/DepthBridge/BinaryScheme.olean Q473/DepthBridge/BinaryScheme.lean

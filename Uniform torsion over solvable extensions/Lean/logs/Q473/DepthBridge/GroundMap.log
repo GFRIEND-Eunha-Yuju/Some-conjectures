@@ -1,0 +1,7 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/DepthBridge/GroundMap.olean Q473/DepthBridge/GroundMap.lean
+Q473/DepthBridge/GroundMap.lean:31:6: warning: Variable name `T` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

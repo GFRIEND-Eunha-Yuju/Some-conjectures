@@ -1,0 +1,7 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/Main/Points.olean Q473/Main/Points.lean
+Q473/Main/Points.lean:24:0: warning: automatically included section variable(s) unused in theorem `Q473.Main.derived_fixes_point`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

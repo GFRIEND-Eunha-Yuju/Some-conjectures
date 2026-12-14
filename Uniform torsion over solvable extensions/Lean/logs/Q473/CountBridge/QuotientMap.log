@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/CountBridge/QuotientMap.olean Q473/CountBridge/QuotientMap.lean

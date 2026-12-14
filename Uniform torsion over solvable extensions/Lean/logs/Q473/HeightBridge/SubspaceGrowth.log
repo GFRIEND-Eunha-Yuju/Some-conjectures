@@ -1,0 +1,1 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/SubspaceGrowth.olean Q473/HeightBridge/SubspaceGrowth.lean

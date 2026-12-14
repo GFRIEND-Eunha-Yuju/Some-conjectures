@@ -1,0 +1,5 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/Coordinates.olean Q473/HeightBridge/Coordinates.lean
+Q473/HeightBridge/Coordinates.lean:94:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲

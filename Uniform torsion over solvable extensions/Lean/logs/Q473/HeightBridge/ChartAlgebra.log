@@ -1,0 +1,13 @@
+$ lean -j 1 -o .lake/build/lib/lean/Q473/HeightBridge/ChartAlgebra.olean Q473/HeightBridge/ChartAlgebra.lean
+Q473/HeightBridge/ChartAlgebra.lean:94:0: warning: automatically included section variable(s) unused in theorem `Q473.Height.coordinatePolynomial_unit`:
+  [GradedRing (quotientPieces I)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [GradedRing (quotientPieces I)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q473/HeightBridge/ChartAlgebra.lean:107:0: warning: automatically included section variable(s) unused in theorem `Q473.Height.coordinate_self`:
+  [Algebra k ↑Γ(Proj (quotientPieces I), coordinateOpen I i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra k ↑Γ(Proj (quotientPieces I), coordinateOpen I i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
