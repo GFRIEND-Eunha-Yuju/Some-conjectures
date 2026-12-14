@@ -1,0 +1,22 @@
+[
+ "OAI.NumberTheory.EffectiveVojta.Extraction.ConstructorTree",
+ "OAI.NumberTheory.EffectiveVojta.Extraction.Dictionary",
+ "OAI.NumberTheory.EffectiveVojta.Jacobian.IntegerBound",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.FieldOperations",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.HeightSubfields",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.NumberField",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.NumberFieldTransfer",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.QuotationTransfer",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.SearchCorrectness",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.SearchCriterion",
+ "OAI.NumberTheory.EffectiveVojta.ManySortedModel.TupleTransfer",
+ "OAI.NumberTheory.EffectiveVojta.Transfer.JacobianTransfer",
+ "OAI.NumberTheory.EffectiveVojta.Transfer.NumberFieldJacobian",
+ "OAI.NumberTheory.EffectiveVojta.Transfer.StandardNumberField",
+ "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Basic",
+ "OAI.NumberTheory.Transcendence.Arith.AlgHeight.Operations",
+ "OAI.NumberTheory.Vojta.Geometry.ArithmeticJacobian.Ramification",
+ "OAI.NumberTheory.Vojta.Geometry.LogDifferential.Basic",
+ "OAI.NumberTheory.Vojta.Geometry.LogDifferential.FieldTower",
+ "OAI.NumberTheory.Vojta.Statements"
+]

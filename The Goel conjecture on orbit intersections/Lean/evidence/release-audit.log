@@ -1,0 +1,56 @@
+Q472Short.Complete.decideIntersection_iff (D : Q472.FieldModel.Input.Definition) {d s : ℕ}
+  (P : Q472.Abelian.FormulaInput.Input (Q472.FieldModel.Input.Scalars D) d s)
+  (fs gs : List (Q472.Abelian.FormulaInput.Piece (Q472.FieldModel.Input.Scalars D) (Fin d) d))
+  (p q : Q472.Abelian.FormulaInput.Point P) (h : Q472Short.ProjectiveData.Valid D P fs gs)
+  {G : CategoryTheory.Over (AlgebraicGeometry.Spec ↧(Q472.FieldModel.Input.Scalars D))} [CategoryTheory.GrpObj G]
+  [AlgebraicGeometry.IsProper G.hom] [AlgebraicGeometry.GeometricallyIntegral G.hom]
+  (M :
+    Q472.Abelian.FormulaInput.Meaning P (Q472.FieldModel.Input.Scalars D)
+      (Additive
+        (CategoryTheory.Over.mk
+            (CategoryTheory.CategoryStruct.id (AlgebraicGeometry.Spec ↧(Q472.FieldModel.Input.Scalars D))) ⟶
+          G)))
+  (F H : G ⟶ G)
+  (hf :
+    Q472.Abelian.FormulaInput.Represents M fs fun x =>
+      Additive.ofMul (CategoryTheory.CategoryStruct.comp (Additive.toMul x) F))
+  (hg :
+    Q472.Abelian.FormulaInput.Represents M gs fun x =>
+      Additive.ofMul (CategoryTheory.CategoryStruct.comp (Additive.toMul x) H)) :
+  Q472Short.Complete.decideIntersection D P fs gs p q h = true ↔
+    ∃ n m,
+      (fun x => CategoryTheory.CategoryStruct.comp x F)^[n] (Additive.toMul (Q472.Abelian.FormulaInput.decode M p)) =
+        (fun x => CategoryTheory.CategoryStruct.comp x H)^[m] (Additive.toMul (Q472.Abelian.FormulaInput.decode M q))
+Q472Short.Complete.witness_spec (D : Q472.FieldModel.Input.Definition) {d s : ℕ}
+  (P : Q472.Abelian.FormulaInput.Input (Q472.FieldModel.Input.Scalars D) d s)
+  (fs gs : List (Q472.Abelian.FormulaInput.Piece (Q472.FieldModel.Input.Scalars D) (Fin d) d))
+  (p q : Q472.Abelian.FormulaInput.Point P) (h : Q472Short.ProjectiveData.Valid D P fs gs)
+  {G : CategoryTheory.Over (AlgebraicGeometry.Spec ↧(Q472.FieldModel.Input.Scalars D))} [CategoryTheory.GrpObj G]
+  [AlgebraicGeometry.IsProper G.hom] [AlgebraicGeometry.GeometricallyIntegral G.hom]
+  (M :
+    Q472.Abelian.FormulaInput.Meaning P (Q472.FieldModel.Input.Scalars D)
+      (Additive
+        (CategoryTheory.Over.mk
+            (CategoryTheory.CategoryStruct.id (AlgebraicGeometry.Spec ↧(Q472.FieldModel.Input.Scalars D))) ⟶
+          G)))
+  (F H : G ⟶ G)
+  (hf :
+    Q472.Abelian.FormulaInput.Represents M fs fun x =>
+      Additive.ofMul (CategoryTheory.CategoryStruct.comp (Additive.toMul x) F))
+  (hg :
+    Q472.Abelian.FormulaInput.Represents M gs fun x =>
+      Additive.ofMul (CategoryTheory.CategoryStruct.comp (Additive.toMul x) H)) :
+  match Q472Short.Complete.witness D P fs gs p q h with
+  | none =>
+    ∀ (n m : ℕ),
+      (fun x => CategoryTheory.CategoryStruct.comp x F)^[n] (Additive.toMul (Q472.Abelian.FormulaInput.decode M p)) ≠
+        (fun x => CategoryTheory.CategoryStruct.comp x H)^[m] (Additive.toMul (Q472.Abelian.FormulaInput.decode M q))
+  | some (n, m) =>
+    (fun x => CategoryTheory.CategoryStruct.comp x F)^[n] (Additive.toMul (Q472.Abelian.FormulaInput.decode M p)) =
+      (fun x => CategoryTheory.CategoryStruct.comp x H)^[m] (Additive.toMul (Q472.Abelian.FormulaInput.decode M q))
+'Q472Short.Complete.generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472Short.Complete.decideIntersection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472Short.Complete.witness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472.Dispatch.matrixDecision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472.Sharpness.Unbounded.scalar_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472Short.ExactHeight.exact_height' depends on axioms: [propext, Classical.choice, Quot.sound]

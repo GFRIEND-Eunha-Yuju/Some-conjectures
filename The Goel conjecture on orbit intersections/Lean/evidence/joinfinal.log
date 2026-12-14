@@ -1,0 +1,11 @@
+ALL 5008 0 TORSION 811 0
+shared 57
+Q472Short.Complete.witness (D : Q472.FieldModel.Input.Definition) {d s : ℕ}
+  (P : Q472.Abelian.FormulaInput.Input (Q472.FieldModel.Input.Scalars D) d s)
+  (fs gs : List (Q472.Abelian.FormulaInput.Piece (Q472.FieldModel.Input.Scalars D) (Fin d) d))
+  (p q : Q472.Abelian.FormulaInput.Point P) (h : Q472Short.ProjectiveData.Valid D P fs gs) : Option (ℕ × ℕ)
+'Q472Short.Complete.generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472Short.Complete.witness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q472Short.Complete.decideIntersection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+verified 773eb1e51ec0e441f0250cf29a6a82e33452a12b9c28783740f03319aa989b8d b6bd6fb767bf3b5504b015f48d8d189f2cc915450b00a4dd4bcbd4b3cea366c9

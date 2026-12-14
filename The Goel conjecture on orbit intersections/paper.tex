@@ -1,0 +1,470 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\setlength{\emergencystretch}{2em}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\hypersetup{pdftitle={The Goel conjecture on orbit intersections},pdfauthor={Ziyu Neroli}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\result}[2]{\par\medskip\noindent\textbf{Theorem~\ref{#1}.}\ \textit{#2}\par\medskip}
+\newcommand{\orbitstatement}{Given an effectively presented abelian variety over a number field, two self-morphisms and two rational points, one can decide whether the two forward orbits intersect and, if so, compute a pair of meeting times.}
+\newcommand{\matrixstatement}{Given two square integer matrices of the same size and two integer column vectors of that size, one can decide whether a power of the first matrix applied to the first vector equals a power of the second applied to the second vector.}
+\title{The Goel conjecture on orbit intersections}
+\author{Ziyu Neroli\\[4pt]
+  \small Our Proof \& Imperial College London, United Kingdom}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove the orbit-intersection assertion of Goel's Conjecture~6.3 by giving an algorithm to decide whether two forward orbits on an abelian variety over a number field meet. The maps may be arbitrary morphisms and the two iteration times vary independently. Using the effective truncated Vojta inequality, we show that sufficiently late meetings of two exponentially growing matrix orbits force a matching of their generalised eigenspace components. Two linear functionals then remove the polynomial factors introduced by the Jordan blocks.
+We also give a counterexample to the additional scalar assertion when the height is the projective height of the terms and nondegeneracy excludes vanishing proper subsums.
+\end{abstract}
+\tableofcontents
+
+\section{Introduction}
+
+On an elliptic curve let $P$ be a point of infinite order. Translation by $P$ starting at the origin and doubling starting at $P$ meet precisely at
+\[
+             (n,m)=(2^m,m),\qquad m\geq 0.
+\]
+Even for these two maps, a search along finitely many arithmetic progressions in the plane can miss the shape of the set of meeting times. A different difficulty arises when both orbits grow exponentially. A single coordinate can then contain many exponential terms, each multiplied by a polynomial in its own time variable. We use all the coordinates at once.
+
+\subsection{The question}
+Throughout, $\N:=\{0,1,2,\ldots\}$. We work over a number field $K$ given by a defining polynomial and exact arithmetic. An effective presentation of an abelian variety consists of projective equations, its origin and the group operations on a finite cover, as in \cite[Definition~2.1]{Goel}. We take the maps and the points to be defined over $K$, with the maps given on finite affine covers. All algorithms are required to terminate on inputs satisfying these specifications.
+
+\begin{definition}
+For a self-map $f$ of a set and a point $P$, its forward orbit is
+$\mathcal O_f(P):=\{f^n(P):n\in\N\}$, where $f^0$ is the identity. For two such maps on the same set we call
+\[
+ I(f,g;P,Q):=\{(n,m)\in\N^2:f^n(P)=g^m(Q)\}
+\]
+the set of meeting times.
+\end{definition}
+
+Ghioca and Nguyen \cite[Theorems~1.4 and~1.6]{GN} described intersections of orbits on semiabelian varieties and affine spaces when no eigenvalue of the linear parts is a root of unity. In their analysis of Jordan blocks they compare the degrees of polynomial coefficients to force a constant ratio of two powers \cite[Propositions~3.3 and~3.4]{GN}. Their structural theorem leaves open how far one must search for isolated meetings.
+
+Goel \cite[Theorem~5.9(ii)]{Goel} gives algorithms for two augmented diagonalisable maps and for two maps with unipotent linear parts. His Conjecture~6.3 asks for a decision procedure allowing arbitrary Jordan blocks. In particular, an infinite-order algebraic unit can occur in a nontrivial block alongside a unipotent part. The first assertion of that conjecture is our main result. We discuss its additional assertion about scalar equations separately in Section~\ref{sec:scalar}.
+
+\subsection{Main results}
+
+\result{thm:matrix}{\matrixstatement}
+
+\result{thm:orbit}{\orbitstatement}
+
+Neither commutation nor invertibility is required. The input to the second theorem gives rise to a finite list of instances of the first. For example, consider
+\[
+ A:=\begin{pmatrix}2&2\\0&2\end{pmatrix},\qquad
+ B:=\begin{pmatrix}4&4\\0&4\end{pmatrix},\qquad
+ x:=\binom{0}{1},\qquad y:=\binom{1}{1}.
+\]
+Equality of the second coordinates forces $n=2m$. Comparing the first coordinates then gives $n=m+1$, so the unique meeting occurs at $(2,1)$. Figure~\ref{fig:meet} shows the two constraints. We return to their interpretation on an abelian variety after the proof of Theorem~\ref{thm:orbit}.
+
+\begin{figure}[ht]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(100,46)
+\put(10,5){\vector(1,0){75}}\put(87,4){$m$}
+\put(10,5){\vector(0,1){38}}\put(8,44){$n$}
+\put(10,5){\line(3,4){27}}\put(39,40){$n=2m$}
+\put(10,17){\line(3,2){36}}\put(48,31){$n=m+1$}
+\multiput(10,29)(2,0){9}{\line(1,0){1}}
+\multiput(28,5)(0,2){12}{\line(0,1){1}}
+\put(28,29){\circle*{1.7}}
+\put(6,1){$0$}\put(27,0){$1$}\put(45,0){$2$}
+\put(5,16){$1$}\put(5,28){$2$}
+\put(28,4){\line(0,1){2}}\put(46,4){\line(0,1){2}}
+\end{picture}
+\caption{The two coordinate conditions meet only at $m=1$, $n=2$.}
+\label{fig:meet}
+\end{figure}
+
+The key step is to match whole vector terms. We use the effective truncated Vojta inequality of OpenAI \cite[Theorem~A]{Vojta} in the form of a height bound for minimal vanishing sums. The stronger bounded-degree bound appears in \cite[Theorem~2]{Skolem}. We give the fixed-field argument, following the logarithmic Gauss map and contact calculations of that paper and comparing heights by elimination. The effective bound rules out two terms from the same orbit in a minimal vanishing sum once both times are large. A matched pair has the form
+\[
+                  \lambda^n P(n)=\mu^m Q(m).
+\]
+There are linear functionals $L,M$ with $L(P(T))=M(Q(T))=1$. Hence $L(Q(m))M(P(n))=1$. If either factor is nonconstant this confines the solutions to an effectively bounded strip. Otherwise the two powers have constant ratio. If either base has infinite order, the resulting equation in the two exponents has either no integer solution or a coset of a lattice of rank at most one as its solution set.
+
+\subsection{Lean formalisation}
+We formalised the decision procedure in Lean~4.34.1 with Mathlib. The \href{https://github.com/Nero-17/Some-conjectures/tree/main/The\%20Goel\%20conjecture\%20on\%20orbit\%20intersections/Lean}{Lean sources and verification records} include the kernel replay and the axiom report. The input consists of a defining polynomial for the number field, projective equations, the origin, charts for subtraction and the two maps, and coordinates for the two points. On a chart given by a homogeneous tuple, we use one branch for each output coordinate, testing that this coordinate is nonzero and retaining the entire tuple. If the chart has an additional nonvanishing condition, we multiply the test by its defining polynomial. The input specification requires these formulas to represent the indicated operations. The proof uses the Mordell--Weil theorem to establish termination without requiring a list of generators as input.
+
+In the namespace \texttt{Q472Short.Complete}, the theorem \texttt{decideIntersection\_iff} identifies a positive answer with the existence of two meeting times. The theorem \texttt{witness\_spec} verifies the returned pair and proves disjointness at all nonnegative times when no pair is returned. The proof of the matrix algorithm includes the construction of the height bounds and the finite searches. For the independent checks of the effective truncated Vojta inequality itself, see \cite{Sutherland}.
+
+\section{A height bound for vanishing sums}\label{sec:height}
+
+Let $F$ be a number field. We use the absolute logarithmic Weil height $h$, with maximum norms, and put $h(a):=h([1:a])$. For a point $z=[z_1:\cdots:z_s]$ over $F$ with all coordinates nonzero, put
+\[
+ R_F(z):=\frac1{[F:\Q]}\!
+ \sum_{\substack{\mathfrak p\ {\rm finite}\\
+      \ord_{\mathfrak p}z_i\ \text{not all equal}}}
+                  \log\#(\mathcal O_F/\mathfrak p).
+\]
+We call a vanishing sum minimal if no nonempty proper subsum vanishes.
+
+\begin{lemma}\label{lem:height}
+Given $F$ and $s\ge 2$, one can compute a positive integer $C$ such that every minimal vanishing sum $z_1+\cdots+z_s=0$ in $F^\times$ satisfies
+\[
+                        h(z)\le C(1+R_F(z)).
+\]
+\end{lemma}
+
+This is the fixed-field case of \cite[Theorem~2, (1.1)]{Skolem}. We include the argument to specify the effective input. For the geometry and contact calculation we follow \cite[Sections~2--3]{Skolem}. For the height comparison we use elimination over the Gauss image.
+
+\begin{proof}
+For a smooth projective integral variety $X/F$ with a reduced simple normal crossings divisor $D$, suppose $K_X+D$ is big. In the effective truncated Vojta inequality \cite[Theorem~A]{Vojta}, use this same bundle and height presentation as the error term, with coefficient $1/2$. Take relative degree one and count all finite places. The algorithm gives a proper closed exceptional set and an effective constant such that, outside this set and $D$, the $F$-points satisfy
+\begin{equation}\label{eq:vojta}
+              \tfrac12 h_{K_X+D}(x)\le N^{(1)}(D,x)+C_X.
+\end{equation}
+Here $C_X$ absorbs the normalised logarithmic discriminant of $F$. In the projective contact test, supply homogeneous equations cutting out the support of $D$ on $X$. At each finite place make the point and each equation separately primitive. Count the place once if all the equations vanish on reduction.
+
+\subsubsection*{The boundary on a resolution}
+Consider the open part of the hyperplane $\sum_i z_i=0$ where no coordinate or nonempty proper subsum vanishes. We argue by induction on the dimension of an irreducible closed subvariety $V$ of this open set. We may treat geometric components over finite extensions. At each step use a field of definition of the component and the chosen model containing the preceding field. We lift points only on an isomorphism open, so the relative degree remains one. Heights are unchanged and the normalised radical cannot increase, as the sum of the residue degrees above a prime is at most the relative degree. In dimension zero we can compute the points and bound their heights.
+
+Let $d:=\dim V>0$. Take a projective resolution $\pi:X\to\overline V$ on which the reduced inverse image $D$ of the coordinate hyperplanes has simple normal crossings. We mark only this boundary. In particular, exceptional divisors over the torus are omitted. Set $t_i:=z_i/z_s$ for $i<s$. Each $t_i$ is locally a unit times integral powers of the boundary parameters. Wedges of $d$ of the $dt_i/t_i$ are therefore sections of $K_X+D$. On the smooth isomorphism open these sections are the Pl\"ucker coordinates of the logarithmic Gauss map
+\[
+ x\longmapsto
+ \left\{\left(dt_i(v)/t_i(x)\right)_{i<s}:v\in T_xV\right\}
+                      \in {\rm Gr}(d,s-1).
+\]
+
+Suppose that its geometric generic fibre has positive dimension. In that fibre, inside the indicated open, take an integral curve and complete its normalisation to a smooth projective curve. Some $t_i$ varies on the curve. At a zero or pole $P$ of this function the vector $a:=(\ord_P t_i)_{i<s}$ is nonzero. Let $W$ be the $d$-plane represented by the generic point of the Gauss image. Along the curve the logarithmic tangent spaces of $V$ equal $W$ after base change. Each linear form killing $W$ gives a vanishing linear combination of the differentials $dt_i/t_i$ on the curve, taken relative to the algebraic closure of the function field of the image. Taking residues shows that this form kills $a$. The entries of $a$ are integers, so $a$ belongs to the generic plane already over the function field of the image.
+
+The derivation $\sum_{i<s}a_i t_i\partial_{t_i}$ therefore preserves the ideal of the closure of $V$ in the torus, since it takes every equation of $V$ to a function vanishing at the generic point. Put $a_s:=0$ and $t_s:=1$. Applying successive powers of the derivation to $\sum_i t_i$, starting at power zero, and inverting the Vandermonde matrix on the distinct weights gives $\sum_{i:\,a_i=b}t_i=0$ for every weight $b$. There are at least two weights. This contradicts minimality.
+
+Thus the Gauss map is generically finite. Choose $d$ algebraically independent ratios of wedge sections with a common denominator. The monomials of degree at most $k$ in these ratios, multiplied by the $k$th power of the denominator, give at least $\binom{k+d}{d}$ independent sections of $k(K_X+D)$. This proves bigness.
+
+\subsubsection*{Contact and heights}
+Take the graph of $\pi$ using any projective embedding of $X$ with coordinates $w_j$, and then the Segre embedding with coordinates $Z_{ji}:=w_jz_i$. The equations $\prod_i Z_{ji}=0$, one for each $j$, cut out $D$ set-theoretically. At a finite place separately primitive $w,z$ give primitive Segre coordinates. Some $w_j$ is a unit and all equations have coefficient one. Hence they all vanish on reduction exactly when one primitive $z_i$ does. This proves $N^{(1)}(D,x)=R_F(\pi(x))$.
+
+Write $\omega_i$ for the wedge sections. Choose a sufficiently high very ample twist $M$ that both $M$ and $M+K_X+D$ are globally generated. Take generators $u_j$ of $M$ and add all products $u_j\omega_i$ to a generating list for $M+K_X+D$. Present $h_{K_X+D}$ by the difference of the two projective heights, the latter minus the former. Wherever the wedge sections do not all vanish, the height of the enlarged list is at least the height of its sublist of products. The latter height is the sum of the heights of the factors. Hence
+\[
+                      h([\omega_i(x)]_i)\le h_{K_X+D}(x).
+\]
+
+Each $t_i$ is algebraic over the function field of the Gauss image. Clearing denominators and homogenising gives an equation for $t_i$ with coefficients homogeneous of one degree in the $\omega_j$ and leading coefficient not identically zero on the image. Off its zero set the local root bound gives
+\[
+ h(t_i(x))\le h([\text{coefficient values}])+\log 2
+                         \le c_i h([\omega_j(x)]_j)+c'_i.
+\]
+For the first inequality divide the maximum coefficient norm by the norm of the leading coefficient, multiplying by two at infinity. The leading coefficient cancels by the product formula. For the second take the degree of the forms and their joint coefficient height plus the logarithm of the maximum number of monomials in a form. Now use $h(z)\le\sum_{i<s}h(t_i)$ and \eqref{eq:vojta}.
+
+\subsubsection*{Effective descent}
+The omitted locus on $X$ is contained in a computable proper closed set. Its image under $\pi$ is closed of smaller dimension. Add the complement of the isomorphism open downstairs and apply induction to the components meeting the original open set. At each step the contact calculation uses the original coordinates. The recursion has finite branching and strictly decreasing dimension.
+
+Existence of resolution in characteristic zero \cite{Hironaka} suffices. Enumerate projective models over finite extensions, graphs and inverse formulas on dense opens. Check the inverse identities on a nonempty open downstairs and its entire inverse image. Check smoothness of the model. For each collection of $j$ distinct geometric boundary components, apply the Jacobian criterion to the sum of their ideals, without taking its radical, and require an empty or smooth intersection of codimension $j$. Differentials and local equations give the transition functions for the two bundles. Interleave searches over twist degrees and finite lists of sections, testing agreement on overlaps and absence of common zeroes. Serre's generation theorem ensures termination. The homogeneous relations can likewise be enumerated and checked in the function field, including the leading coefficient condition.
+
+For the solver of \cite{Vojta} use the identity modification and a nonempty affine patch off the boundary where a chosen coordinate in each list and the contact embedding is invertible. Express ratios in affine generators, adjoining inverses if needed. These give the patch equations and coordinate recipes in the input. Its output gives a polynomial nonvanishing condition on a patch and an integer bound. Taking rational upper bounds for the constants in this finite induction proves the assertion.
+\end{proof}
+
+\begin{corollary}\label{cor:terms}
+Fix a number field and finite lists of nonzero polynomials and bases over it. In a minimal vanishing sum of at most $s$ nonzero terms $p(k)\alpha^k$, where $0\le k\le N$, any two terms with respective bases and indices $\alpha,i$ and $\beta,j$ satisfy
+\[
+              h(\alpha^i/\beta^j)\le C(1+\log(N+2))
+\]
+with an effective constant depending only on the field, the lists and $s$.
+\end{corollary}
+\begin{proof}
+Outside the fixed primes where some base is not a unit, every prime counted by the radical is a nonunit place for a polynomial value. For $a\ne0$ the normalised sum of log norms over its nonunit places is at most $h(a)+h(a^{-1})=2h(a)$. Also $h(p(k))\le(\deg p)\log(N+2)+O_p(1)$ with effective constant. Apply Lemma~\ref{lem:height} and use the fact that the height of any coordinate ratio is at most the projective height. Removing the polynomial factors costs at most the sum of their heights.
+\end{proof}
+
+\section{Matrix orbits and their coordinates}\label{sec:matrix}
+
+Write $X(n):=A^nx$ and $Y(m):=B^my$ for two orbits in $\Z^r$. We first describe the changes of index used in the algorithm. A progression $n=b+dk$ replaces $(A,x)$ by $(A^d,A^bx)$. We record the change of variable, including any finite initial segment, to recover the original times.
+
+\subsection{Separating the roots}
+
+Separate the first $r$ iterates of each orbit. The remaining orbit lies in the stable image of the matrix, on which the matrix is invertible over $\Q$. Among the nonzero eigenvalues take the orders of all roots of unity and all quotients that are roots of unity. Split each tail into residue classes modulo a common multiple of these orders. These tests are effective, for a root of unity of order $k$ has degree $\varphi(k)$ and $k\leq 2\varphi(k)^2$. Recompute the primary decomposition for each new matrix and starting vector. From now on the only possible root of unity is $1$, and the quotient of distinct active roots on the same side has infinite order. We keep the original ambient coordinates throughout, since the two stable images may differ.
+
+\begin{definition}
+An eigenvalue is \emph{active} if the projection of the starting vector to its generalised eigenspace is nonzero. We call a tail polynomial if every active root is $1$, and exponential if some active root has infinite multiplicative order.
+\end{definition}
+
+\begin{lemma}\label{lem:read}
+Over a splitting field the tail has an effective expansion
+\[
+                     X(n)=\sum_\lambda\lambda^n P_\lambda(n)
+\]
+over the active roots, in which all the coefficient vectors of the $P_\lambda$ together are linearly independent. In particular, one can recover each $\lambda^n$ by a fixed linear functional of $X(n)$.
+\end{lemma}
+\begin{proof}
+Let $x_\lambda$ be the primary projection of $x$, and let $d_\lambda$ be the largest $j$ for which $(A-\lambda I)^jx_\lambda\ne0$. The binomial theorem gives
+\[
+ P_\lambda(T):=\sum_{j=0}^{d_\lambda}\binom{T}{j}
+                 \lambda^{-j}(A-\lambda I)^jx_\lambda.
+\]
+In a nonzero relation among the chain vectors, let $i$ be the least index with nonzero coefficient. Applying $(A-\lambda I)^{d_\lambda-i}$ kills all the later terms and leaves the $i$th term nonzero. This is impossible. The primary spaces form a direct sum, and the change from binomial coefficients to monomials is triangular with nonzero diagonal. We can therefore prescribe a functional to be one on the constant coefficient of $P_\lambda$ and zero on every other coefficient vector, and extend it to the ambient space.
+\end{proof}
+
+In particular, $P_\lambda(t)$ never vanishes as a vector. For a nonconstant polynomial orbit $P(n)$ we may take a rational linear functional $\ell$ which is one on the coefficient of $T$ and zero on all other coefficients. Then $\ell(P(T))=T$. We write the expansion of the other orbit as $Y(m)=\sum_\mu\mu^m Q_\mu(m)$.
+
+\begin{lemma}\label{lem:strip}
+One can decide whether either orbit contains a prescribed vector. Thus the meeting problem with one time restricted to a given finite set is decidable.
+\end{lemma}
+\begin{proof}
+Handle the initial points individually. For a constant tail compare the vector directly. For a nonconstant polynomial tail recover its only candidate index using $\ell$, and test integrality, nonnegativity and vector equality. For an exponential tail apply Lemma~\ref{lem:read} to an infinite-order root $\lambda$. If the functional takes value $a$ on the target, any hit requires $\lambda^n=a$. The value zero is impossible, and otherwise $nh(\lambda)=h(a)$. By Kronecker's theorem $h(\lambda)>0$. A positive rational lower bound is obtained by successively improving isolating approximations to the roots of the minimal polynomial in the formula for the height. Any rational upper bound for $h(a)$ now gives a finite search.
+\end{proof}
+
+\subsection{Two exponential tails}
+
+\begin{proposition}\label{prop:pair}
+Suppose both tails are exponential. There is a computable $N_0$ such that every meeting with $\max(n,m)>N_0$ admits a bijection from the active left roots to the active right roots satisfying
+\begin{equation}\label{eq:pair}
+                     \lambda^nP_\lambda(n)=\mu^m Q_\mu(m)
+\end{equation}
+for every matched pair $(\lambda,\mu)$.
+\end{proposition}
+\begin{proof}
+Choose an infinite-order left root. Apply its functional to $X(n)=Y(m)$. The height of the resulting sum on the right is at most the sum of the heights of its terms plus the logarithm of their number. Thus
+\[
+                    n h(\lambda)\le C(1+m+\log(m+2))
+\]
+with effective $C$. Interchanging the two sides gives the reverse estimate. In particular, for $N:=\max(n,m)$ sufficiently large we have $\min(n,m)\ge cN$ for an effective $c>0$.
+
+We wish to take minimal vanishing sums without making different choices in different coordinates. Let $F$ contain the roots and all coefficients. Choose $r$ elements $w_i$ linearly independent over $F$ in a finite extension $E$. For instance, take the first $r$ powers, starting with $1$, of a root of $T^r-p$ for a rational prime $p$ unramified in $F$. The polynomial is Eisenstein at any prime over $p$. The map
+\[
+                  F^r\longrightarrow E,\qquad
+                  v\longmapsto \sum_i w_i v_i
+\]
+is injective and $F$-linear. Consequently it preserves and reflects the vanishing of \emph{every} subsum of the vector terms.
+
+Apply this map to the difference $X(n)-Y(m)$. Partition the terms into minimal vanishing sums by successively removing an inclusion-minimal nonempty vanishing subsum. No term is zero. If two different left roots occurred in the same block, Corollary~\ref{cor:terms} over $E$ would give
+\[
+ cN h(\lambda/\lambda')\le n h(\lambda/\lambda')
+                  \le C'(1+\log(N+2)).
+\]
+The height on the left is positive. For $N\ge2$ the right side is at most $4C'\sqrt N$, so this gives an effective upper bound on $N$. The same argument applies to any two right roots. Take the maximum over all such pairs, all possible block sizes and the threshold for comparability of the indices. Beyond it every block contains precisely one term on either side. Injectivity gives \eqref{eq:pair}.
+\end{proof}
+
+\begin{lemma}\label{lem:dual}
+For each candidate pair one can compute a scalar $a$ and a threshold such that, when both indices exceed the threshold, \eqref{eq:pair} is equivalent to
+\begin{equation}\label{eq:ratio}
+                \lambda^n=a\mu^m,\qquad aP_\lambda(n)=Q_\mu(m).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use Lemma~\ref{lem:read} to choose functionals on the common vector space satisfying $L(P_\lambda(T))=M(Q_\mu(T))=1$. Set $a:=L(Q_\mu(0))$. Applying the two functionals to \eqref{eq:pair} gives
+\[
+ L(Q_\mu(m))=\lambda^n/\mu^m,\qquad
+ M(P_\lambda(n))=\mu^m/\lambda^n.
+\]
+Their product is one. A zero polynomial on either side is impossible at a solution. Fix a complex embedding. For a nonzero polynomial $\sum_{j=0}^d b_j T^j$ the modulus at real $t\ge1$ is at least $|b_d|t^d/2$ as soon as $t>2\sum_{j<d}|b_j/b_d|$. If one polynomial is nonconstant, the product of the two lower bounds exceeds one once both indices are sufficiently large. Otherwise both polynomials are constant, so the first equality gives the required ratio. Substitution gives the second condition. Conversely \eqref{eq:ratio} always implies \eqref{eq:pair}.
+\end{proof}
+
+\begin{proposition}\label{prop:exp}
+For two exponential tails the set of meeting times is effectively a finite union of points and arithmetic rays.
+\end{proposition}
+\begin{proof}
+Check the finite square of Proposition~\ref{prop:pair} and the finitely many rows and columns arising from Lemma~\ref{lem:dual}. Lemma~\ref{lem:strip} gives finite lists here since both tails are exponential. Enumerate the bijections of Proposition~\ref{prop:pair}. Reject any bijection for which even one computed ratio is zero, since both bases are nonzero. For each remaining bijection impose all the multiplicative equations in \eqref{eq:ratio} simultaneously.
+
+We recall how to compute the lattice of relations on a finite list of nonzero algebraic numbers. Factor their fractional ideals and take the integer kernel of the resulting valuation matrix. Its basis gives a list of units. For these units enumerate exact multiplicative relations in parallel with certificates for nonzero minors of their archimedean logarithm matrix, using interval arithmetic. By Dirichlet's unit theorem the logarithms lie in a lattice and the kernel on units is finite. Thus the real rank of the columns equals their free rank. Stop once the certified rank and the number of independent relations add up to the length of the unit list. Intersect the rational span of the relations with the integer lattice by Smith normal form. Each basis vector of this saturation maps to a root of unity. Compute a common multiple of their orders and test the finitely many residue classes modulo it to recover the exact relation lattice.
+
+Use this procedure on all bases and ratios. Each multiplicative constraint is membership of an affine integer vector in that lattice. Smith normal form gives either no solution or a coset of a subgroup of $\Z^2$. Its rank is at most one, since a rank-two subgroup would contain a nonzero horizontal vector, forcing every left root to have finite order. Test a singleton directly. In rank one, substituting an integral parametrisation makes nonnegativity a pair of linear inequalities in one integer. The remaining equations in \eqref{eq:ratio} are polynomial identities or restrict the parameter to a computable finite set of roots. In the identity case the inequalities give an interval or a ray of integers. Every solution found in this way is an actual meeting, even if it has already been counted in the initial search.
+\end{proof}
+
+\section{When one orbit is polynomial}\label{sec:mixed}
+
+The example of translation and doubling shows why we need a different argument here. We recover the time on the polynomial orbit from a point on the other orbit.
+
+\begin{lemma}\label{lem:univariate}
+The zero set on $\N$ of a sum $\sum_i p_i(k)\alpha_i^k$ with algebraic polynomial coefficients and nonzero algebraic bases is effectively a finite union of singletons and arithmetic progressions.
+\end{lemma}
+\begin{proof}
+As in \cite[Theorem~1]{Skolem}, split into residue classes to remove torsion quotients, combine equal bases and delete zero polynomials. An empty sum vanishes on the whole class. Check separately the finitely many zeros of the remaining coefficient polynomials. At every other zero there is a minimal vanishing subsum with two distinct bases. Corollary~\ref{cor:terms} gives $k h(\alpha_i/\alpha_j)\le C(1+\log(k+2))$ in the new index. This bounds $k$ effectively as in Proposition~\ref{prop:pair}.
+\end{proof}
+
+\begin{proposition}\label{prop:mixed}
+If at least one tail is polynomial, it is decidable whether the tails meet.
+\end{proposition}
+\begin{proof}
+Handle a constant tail by Lemma~\ref{lem:strip}. Let the left tail be a nonconstant polynomial $P$ and choose a rational linear functional $\ell$ with $\ell(P(T))=T$. The exact conditions on $m$ are
+\begin{equation}\label{eq:curve}
+           P(\ell(Y(m)))=Y(m),\qquad \ell(Y(m))\in\Z_{\ge0}.
+\end{equation}
+Indeed the only possible value of $n$ is $\ell(Y(m))$.
+
+If $Y$ is polynomial, test the integer roots of any nonzero coordinate of the difference in the first condition. If the difference vanishes identically, clear denominators in $\ell(Y(T))$ and split into residue classes modulo a common denominator to decide integrality. The leading term gives the eventual sign, with an effective threshold. Check the initial values separately.
+
+Suppose now that $Y$ is exponential. Expand each coordinate of the difference in \eqref{eq:curve} as a polynomial-exponential sum, and apply Lemma~\ref{lem:univariate}. Intersect the resulting finite unions by solving congruences with their lower endpoint constraints. Check isolated solutions directly. Consider a progression $m=b+dk$, $d>0$, on which the vector equality holds throughout. Set
+\[
+              t_k:=\ell(Y(b+dk)),\qquad R(T):=\ell(B^dP(T)).
+\]
+Since $Y(b+dk)=P(t_k)$, we have
+\[
+                 t_{k+1}=R(t_k),\qquad P(R(t_k))=B^dP(t_k).
+\]
+The values $t_k$ form an infinite set, for otherwise $Y$ would have finite image along this progression, contrary to the readout of an infinite-order root. Hence $P(R(T))=B^dP(T)$ as polynomials. The degree of the right side is at most $\deg P$, and $R$ cannot be constant. Thus $R$ is affine.
+
+Take a positive common denominator $D$ for $\ell$. The vector $Y(b+dk)$ modulo $D$ evolves by the fixed integral matrix $B^d$. Its values have computable preperiod and period and decide integrality of $t_k$. Check the preperiod and split each integral progression into two by parity. On each resulting ray the readouts are integers iterated by an affine map of positive slope, since the step is even. If the first value is nonnegative we are done. If the next value is no larger than the first, the sequence is nonincreasing. Otherwise every increase is at least one, so a nonnegative integer is eventually reached. This settles \eqref{eq:curve}.
+\end{proof}
+
+\subsection{An alternative using classical estimates}
+
+For Proposition~\ref{prop:mixed} alone, one can avoid the effective truncated Vojta inequality. We give this argument to isolate the use of the new arithmetic input.
+
+It remains to consider a nonconstant polynomial orbit $P$ and an exponential orbit $Y$. Apply the readout for each active root $\mu$ to $P$ to obtain a polynomial $p_\mu$. A meeting requires $p_\mu(n)=\mu^m$. A zero polynomial rules out any meeting. Since the matrix and starting vector are rational, the set of active roots is closed under conjugation over $\Q$. They are algebraic integers, and one has infinite order. Kronecker's theorem gives an active root of modulus greater than one. Using $|p_\mu(n)|\le C(1+n)^{\deg P}$ for that root, we obtain $n\ge c\rho^m$ at a meeting for effective $c>0$, $\rho>1$ and sufficiently large $m$.
+
+Suppose $\mu/\overline\mu$ has infinite order for some active root. If $a$ is the leading coefficient of $p_\mu$, comparison with its complex conjugate gives
+\[
+ \left|(\mu/\overline\mu)^m-a/\overline a\right|\le C'/n
+\]
+for large $n$. The constant follows by dividing by the leading term. Exact equality of the numbers inside the absolute value bounds $m$ by heights. Otherwise the lower bound for linear forms in logarithms \cite[Corollary~5.3]{Evertse}, applied to $(\mu/\overline\mu)^m\overline a/a-1$, gives a lower bound $c'(m+2)^{-C''}$ for the left side. Comparison with $C'c^{-1}\rho^{-m}$ bounds $m$ effectively. Indeed the ratio of successive terms of $(m+2)^{C''}\rho^{-m}$ is bounded above by a fixed number less than one beyond a computable index. Omit the base $1$ from the linear form if $a$ is real. Check the resulting finite set of indices $m$ by Lemma~\ref{lem:strip}.
+
+In the remaining case every active $\mu$ is real. Indeed, $\overline\mu$ is active, and two distinct active roots on the same side have quotient of infinite order. Splitting $m$ by parity gives positive real bases with real polynomial coefficients. After combining like terms every nonzero coordinate of the difference in \eqref{eq:curve} has an effective eventual sign. Divide by the largest base raised to the index and by the highest power of the index at that base. The remaining errors are bounded by negative powers of the index or by polynomials times decaying exponentials. For an error bounded by $C k^{-j}$ with $j>0$, take $k>(C/\varepsilon)^{1/j}$. For $C k^r\theta^k$ with $0<\theta<1$, the ratio $\theta(1+1/k)^r$ is eventually at most $(1+\theta)/2$, with an effective threshold. Choose the sum of the error bounds smaller than half the modulus of the leading coefficient. If all coordinates vanish identically, apply this sign test to the readout, allowing also the zero function, and test integrality modulo $D$ as above.
+
+\begin{theorem}\label{thm:matrix}
+\matrixstatement
+\end{theorem}
+\begin{proof}
+Split the orbits as in Section~\ref{sec:matrix} and check the initial segments against the entire opposite orbit by Lemma~\ref{lem:strip}. For each remaining pair of progressions apply Proposition~\ref{prop:exp} or Proposition~\ref{prop:mixed}. There are finitely many pairs, and each test terminates. In the affirmative case the recorded changes of variables recover the original times.
+\end{proof}
+
+\begin{example}
+For the matrices of Figure~\ref{fig:meet},
+$A^nx=2^n(n,1)^{\mathrm t}$ and $B^my=4^m(m+1,1)^{\mathrm t}$.
+The matched ratio is one. The exponent lattice is generated by $(2,1)$ and the residual equation on it is $2k=k+1$. Thus the only common vector is $(8,4)^{\mathrm t}$.
+\end{example}
+
+\section{The reduction on an abelian variety}\label{sec:abelian}
+
+Let $f,g$ be morphisms of an abelian variety over $K$ and $P,Q$ the respective starting points. By rigidity \cite[Chapter~I, Corollary~1.2]{Milne} the maps $f-f(0)$ and $g-g(0)$ are group endomorphisms. We need a common group in which to compare the two orbits. We also need its torsion, since equality after tensoring with $\Q$ need not be equality of points.
+
+\begin{lemma}\label{lem:common}
+One can compute a finite presentation of a subgroup of the rational points which contains both starting points and translation terms and is stable under both group endomorphisms. The actions of both morphisms on this presentation are computable.
+\end{lemma}
+\begin{proof}
+Apply all words of length at most $j$ in the two group endomorphisms to $P,Q,f(0),g(0)$, including the empty word. The groups generated by these lists form an increasing chain in the finitely generated group of rational points, by the Mordell--Weil theorem \cite[Chapter~I, Theorem~16.7]{Milne}. The chain stabilises. Enumerate depths and integer expressions in parallel until all the points at the next depth are expressed in terms of the current list. Equality of points is decidable. The expressions prove stability and specify the two actions on generators.
+
+We describe how to find all relations on a list of $s$ points. For any proposed independent sublist and prime $p$, test that there is no nonzero rational $p$-torsion point. For a sublist of length $r$, test for every nonzero coefficient vector in $\{0,\ldots,p-1\}^r$ that the corresponding sum does not belong to $p$ times the group of rational points. These are rational point tests on fibres of multiplication by $p$. The fibres are finite and \'etale in characteristic zero \cite[Chapter~I, Theorem~7.2]{Milne}. One can solve them on affine charts by zero-dimensional elimination and factorisation over $K$.
+
+A sublist passing the tests is independent. Indeed a nonzero relation could be divided by $p$ as long as all its coefficients were divisible by $p$, and reduction modulo $p$ would then contradict the second test. Conversely, for an independent sublist a full column minor in a free basis modulo torsion is nonzero. Every prime avoiding this minor and the torsion order works. Existence of the basis suffices for this argument.
+
+In parallel enumerate integer relations holding exactly on the list. Stop when the size of a certified independent sublist plus the number of linearly independent relations found is $s$. The two bounds then give the exact rank. Intersect the rational span of the relations with $\Z^s$ by Smith normal form. This saturation consists precisely of the vectors mapping to torsion points. Find the order of the image of each basis vector by testing successive multiples. For a positive common multiple $e$ of these orders (take $1$ for an empty list), test all residue classes of the saturation modulo $e$ times the saturation. Representatives of the classes mapping to zero, together with $e$ times the basis, generate the full kernel. Applying Smith normal form once more gives a presentation with free and torsion coordinates. The affine actions follow from the expressions on generators.
+\end{proof}
+
+\begin{theorem}\label{thm:orbit}
+\orbitstatement
+\end{theorem}
+\begin{proof}
+Use the subgroup $\Gamma$ of Lemma~\ref{lem:common}. Let $e$ be the exponent of its torsion subgroup, with $e:=1$ if it is trivial. Both affine maps induce maps on $\Gamma/e\Gamma$. Compute the two finite-state orbits up to their first repetitions. Partition each time set into isolated indices and progressions of constant state. Discard pairs of branches with different states.
+
+On a surviving pair, the points are equal precisely when their free coordinates agree. Indeed their difference belongs to $e\Gamma$, which has zero intersection with the torsion subgroup. Passing to the full finite quotient also accounts for the contribution of free coordinates to the torsion coordinate under iteration.
+
+On the free quotient represent each affine map $v\mapsto Av+c$ and each starting vector by
+\[
+                  \begin{pmatrix}A&c\\0&1\end{pmatrix},
+                  \qquad \binom v1 .
+\]
+Advance to the first time on the branch, then use the step power of the augmented matrix. A singleton is represented by step zero. Theorem~\ref{thm:matrix} decides each pair of branches. Return a meeting after converting its indices back and checking the two points, or return a negative answer when all the finitely many tests fail.
+\end{proof}
+
+\begin{example}
+On $E:y^2=x^3-2$ take $P:=(3,5)$. The tangent has slope $27/10$, so the first coordinate of $2P$ is $129/100$. The Nagell--Lutz theorem implies that $P$ has infinite order. On $E^2$ let
+\[
+ f(U,V):=(2U+2V,2V),\qquad g(U,V):=(4U+4V,4V).
+\]
+From $(0,P)$ and $(P,P)$ the respective iterates are
+$(n2^nP,2^nP)$ and $((m+1)4^mP,4^mP)$. In the torsion-free group generated by $(P,0),(0,P)$ the computation following Theorem~\ref{thm:matrix} applies. Both points reach $(8P,4P)$, respectively at times $2$ and $1$, and they never meet again.
+\end{example}
+
+\section{What a single coordinate can detect}\label{sec:scalar}
+
+The full vector in Proposition~\ref{prop:pair} was used twice. It provided a readout on each side, and the encoding preserved all vanishing subsums. We now give two consequences of losing this information.
+
+\begin{proposition}\label{prop:skolem}
+The integer Skolem problem reduces to the two-orbit intersection problem for group endomorphisms of powers of a fixed elliptic curve over $\Q$.
+\end{proposition}
+\begin{proof}
+By the companion matrix representation, an instance asks whether $\ell A^nx=0$ for some $n\in\N$, with integral matrix, row and column. Put
+\[
+ C:=A\oplus[2]\oplus[1],\qquad z:=(x,1,0),\qquad
+ T(v,s,t):=(v,s,t+\ell v).
+\]
+The shear $T$ is unimodular. Equality of $C^nz$ and $(TCT^{-1})^mTz$ reads
+\[
+                 (A^nx,2^n,0)=(A^mx,2^m,\ell A^mx).
+\]
+The middle coordinate forces $n=m$ and the last then gives exactly the required zero. Multiplying each integer coordinate by the infinite-order point in the preceding example embeds these lattices into powers of $E$, with the integer matrices acting by group endomorphisms.
+\end{proof}
+
+The second assertion of \cite[Conjecture~6.3]{Goel} asks for height bounds for non-degenerate scalar equations with algebraic unit bases. We take non-degeneracy here to mean that all terms are nonzero and that no nonempty proper subsum vanishes after moving them to one side, as in \cite[Theorem~4.2]{Goel}. The following example uses the permitted unit $1$.
+
+\begin{proposition}
+With this meaning of non-degeneracy, even a fixed three-term equation of the stated form can have positive integer solutions of unbounded projective term height.
+\end{proposition}
+\begin{proof}
+Put $u:=(3+\sqrt5)/2$. Its conjugate is $u^{-1}$, and both are roots of $T^2-3T+1$. Consider
+\[
+                     n\,1^n=m u^m+m u^{-m}.
+\]
+The sequence $S_m:=u^m+u^{-m}$ has $S_0=2$, $S_1=3$ and $S_{m+2}=3S_{m+1}-S_m$. Hence $n=mS_m$ is a positive integer for every positive integer $m$. A vanishing sum of three nonzero terms has no vanishing nonempty proper subsum. Yet
+\[
+            h([n:m u^m:m u^{-m}])\ge h(u^{2m})=m\log u.
+\]
+\end{proof}
+
+The equation even occurs in the first coordinate of two integral orbits with nontrivial Jordan blocks. Take $I+E_{12}$ acting on $(0,1,0,0)^{\mathrm t}$ and
+\[
+ \begin{pmatrix}C&C\\0&C\end{pmatrix}
+ \quad\text{acting on }(0,0,2,3)^{\mathrm t},
+ \qquad C:=\begin{pmatrix}0&1\\-1&3\end{pmatrix}.
+\]
+The upper right block of the $m$th power is $m C^m$, and $C^m(2,3)^{\mathrm t}=(S_m,S_{m+1})^{\mathrm t}$. The third coordinates are $0$ and $S_m$, so the full orbits are disjoint.
+
+\begin{thebibliography}{99}
+
+\bibitem{Evertse}
+J.-H.~Evertse, \emph{Linear forms in logarithms}, Chapter~5 of the
+\href{https://pub.math.leidenuniv.nl/~evertsejh/dio17-5.pdf}{Leiden lecture notes on Diophantine equations}, Corollary~5.3.
+
+\bibitem{Hironaka}
+H.~Hironaka, \emph{Resolution of singularities of an algebraic variety over a field of characteristic zero, I and II}, Ann. of Math. (2) \textbf{79} (1964), 109--203 and 205--326.
+
+\bibitem{Milne}
+J.~S.~Milne, \emph{Abelian Varieties}, version 2.00, 2008,
+\url{https://www.jmilne.org/math/CourseNotes/AV.pdf}.
+
+\bibitem{Goel}D.~Goel, \emph{The Dynamical Mordell--Lang Conjecture Is Decidable for
+Abelian Varieties and Curves Under Split Polynomials, and Undecidable
+for 9 Commuting Unipotent Maps}, preprint, December 2026,
+\href{https://hexagonmath.org/2612.00876v2}{Hexagon:2612.00876v2},
+author version 1.32, \href{https://doi.org/10.5281/zenodo.24991791}{doi:10.5281/zenodo.24991791}.
+
+\bibitem{GN}
+D.~Ghioca and K.~D.~Nguyen,
+\emph{The orbit intersection problem for linear spaces and semiabelian varieties},
+Math. Res. Lett. \textbf{24} (2017), no.~5, 1263--1283,
+\href{https://doi.org/10.4310/MRL.2017.v24.n5.a2}{doi:10.4310/MRL.2017.v24.n5.a2}.
+
+\bibitem{Skolem}
+Anon., \emph{Effective Skolem--Mahler--Lech, polynomial time in fixed
+order, and positivity for recurrences with simple dominant terms},
+preprint, December 2026, OurGoldbachProofs,
+\href{https://github.com/OurGoldbachProofs/general-skolem-decidability/blob/cb108ea1bd05e5d0bc59a58413bf486182ff970c/paper/main.pdf}{commit \texttt{cb108ea1bd05}}.
+
+\bibitem{Vojta}
+OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
+preprint, December 11, 2026, family~383, Theorem~A,
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{commit \texttt{0a7d702ba75d}}.
+
+\bibitem{Sutherland}
+A.~V.~Sutherland, \emph{Vojta's conjecture and strong Bombieri--Lang:
+verification status}, December 12, 2026,
+\url{https://math.mit.edu/~drew/vojta/}.
+
+\end{thebibliography}
+
+\end{document}
+
