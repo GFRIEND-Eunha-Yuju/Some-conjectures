@@ -1,0 +1,7 @@
+Q476/CurveParallelogram.lean:31:0: warning: automatically included section variable(s) unused in theorem `Q476.CurveParallelogram.nonneg`:
+  [DecidableEq K]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

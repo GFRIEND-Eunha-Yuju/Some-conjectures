@@ -1,0 +1,30 @@
+Q476/AlgoBranches.lean:30:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.onComponent_iff`:
+  [CharZero L]
+  [Encodable L]
+  [IsAlgClosed L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] [Encodable L] [IsAlgClosed L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/AlgoBranches.lean:70:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.ComponentLoci.openRelative`:
+  [DecidableEq K]
+  [CharZero L]
+  [Encodable L]
+  [IsAlgClosed L]
+  [T1Space (NormalPoint L d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [CharZero L] [Encodable L] [IsAlgClosed L] [T1Space (NormalPoint L d)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/AlgoBranches.lean:88:24: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Q476/AlgoBranches.lean:88:26: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

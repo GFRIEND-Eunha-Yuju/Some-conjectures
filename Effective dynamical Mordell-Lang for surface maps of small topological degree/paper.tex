@@ -1,0 +1,525 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,tikz}
+\usepackage[margin=30mm]{geometry}
+\usepackage[colorlinks=true,allcolors=blue!45!black,pdftitle={Effective dynamical Mordell-Lang for surface maps of small topological degree},pdfauthor={Ziyu Neroli}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\mainclaim}{Let $X$ be a smooth projective geometrically integral surface over a number field and let $f\colon X\dashrightarrow X$ be a dominant rational map of small topological degree. Given an algebraic point $P$ with a well-defined forward orbit and a closed subvariety $V\subseteq X$, one can compute
+\[
+  \{n\geq 0:f^n(P)\in V\}
+\]
+as a finite union of singletons and arithmetic progressions $a+b\mathbb Z_{\geq 0}$ with $a\geq0$ and $b>0$.}
+\title{Effective dynamical Mordell--Lang for surface maps of small topological degree}
+\author{Ziyu Neroli\\[4pt]\small Our Proof \& Imperial College London, United Kingdom}
+\date{}
+\raggedbottom
+\begin{document}
+\maketitle
+\begin{abstract}
+We compute all times at which an algebraic orbit meets a closed subvariety of a smooth projective surface over a number field, provided the first dynamical degree of the map exceeds its topological degree. A finite segment of height growth can rule out every later visit, even when the height recurrence fails on a curve. We prove that a search for such a segment, run alongside searches for repeated points and periodic curves, always terminates. We have formalised the theorem in Lean.
+\end{abstract}
+\tableofcontents
+
+\section{Introduction}
+Suppose that we have followed an orbit for a million steps since its last visit to a curve. When can we stop? Even if we know that the orbit meets the curve only finitely often, we still need a way to recognise the last visit. On a surface the difficulty is particularly visible when the estimate that forces the heights to grow can itself fail along a curve.
+
+\begin{definition}
+Let $X$ be a smooth projective geometrically integral surface over a number field $K$, and let $f\colon X\dashrightarrow X$ be dominant. The forward orbit of $P\in X(\overline K)$ is \emph{well defined} if, starting at $P$, each successive point lies in the maximal domain of definition of $f$. Its \emph{hitting set} for $V\subseteq X$ is the set of all $n\geq0$ for which the point obtained after $n$ steps belongs to $V$.
+\end{definition}
+We require every intermediate step to exist, even when a formula for a higher iterate simplifies at a point of indeterminacy.
+
+\begin{definition}
+Fix a projective embedding of $X$ with hyperplane class $H$. On the closed graph $\Gamma_n$ of $f^n$ let $d_n$ be the intersection number of the two pullbacks of $H$. The topological degree and first dynamical degree are respectively
+\[
+ \delta=[K(X):f^*K(X)],\qquad
+ \lambda_1(f)=\lim_{n\to\infty}d_n^{1/n}.
+\]
+We say that $f$ has \emph{small topological degree} if $\delta<\lambda_1(f)$.
+\end{definition}
+
+\medskip
+\noindent\textbf{Theorem~\ref{main}.} \emph{\mainclaim}
+\medskip
+
+For instance, $(x,y)\mapsto(y,y^2-x)$ takes $(0,2)$ to $(2,4)$ and then to $(4,14)$. The second coordinate subsequently increases strictly, so the hitting set for $y=14$ is $\{2\}$. The proof will replace this elementary monotonicity test by a comparison of heights at the ends of a short orbit segment.
+
+The input consists of exact number field data, equations, rational functions and coordinates. The hypotheses on the degrees and on the orbit are promises. In particular, the algorithm need not compute $\lambda_1$ in advance. We enlarge $K$ to contain the input data. We work over this enlarged field throughout.
+
+For surface automorphisms and affine plane maps, qualitative results include those of Xie \cite{XiePlane,XieSurface}. Xie and Yang \cite[Corollary 1.3(ii)]{XY} treat surjective endomorphisms with $\lambda_1>\lambda_2$. The effective problem for general \'etale endomorphisms appears in \cite[Conjecture 6.2(a)]{Goel}. Our theorem covers positive entropy surface automorphisms and allows indeterminacy. For example, $(x,y)\mapsto(y,p(y)-cx)$ with $c\ne0$ and $\deg p\geq2$ has generic degree one and its $n$th iterate has degree $(\deg p)^n$ by induction on the second coordinate. We may take projective closures to handle affine targets for this map.
+
+The three-term height inequality has precedents in Wang \cite[Lemma 5.1]{Wang} and Xie \cite[(7.7)]{Xie}. We make its exceptional locus and constant computable. The key step is to include that locus in the target and bound the height at a hypothetical first return in terms of the height a fixed number of steps earlier. This gives a stopping rule even though the sparsity argument establishing termination supplies no effective rate.
+
+After passing to a suitable iterate $g=f^k$, we include the target and the exceptional locus in a closed set $E$. Suppose a stretch of the orbit grows by a factor greater than $2\delta^k$ at each step. The recurrence continues this growth up to and including a putative first return to $E$. On the other hand, we can estimate the height at that return by working backwards from $E$. Figure~\ref{fig:return} shows where the estimates meet.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+\draw[blue!65!black,thick,->] (0,0) -- (10,0);
+\foreach \x/\i in {0/{t-L},2/{t-L+1},6/{t-2},8/{t-1},10/t}{
+\fill[blue!65!black] (\x,0) circle (2pt) node[below=5pt,black] {$x_{\i}$};}
+\node[fill=white] at (4,0) {$\cdots$};
+\draw[red!65!black,thick] (10,0) ellipse (.38 and .32);
+\node[red!65!black] at (10.7,.3) {$E$};
+\draw[->,thick,blue!65!black] (0,.32) to[bend left=19]
+node[midway,above] {$h_t>(2b)^L h_{t-L}$} (9.7,.38);
+\draw[->,thick,red!65!black] (9.95,-.75) to[bend left=17]
+node[midway,below] {$h_t\leq B h_{t-L}+C_0$} (0,-.75);
+\end{tikzpicture}
+\caption{A hypothetical first return at time $t$. The blue arrow follows height growth along the orbit. The red arrow traces a return back to its source. Membership in $E$ gives the upper bound by restricting to the inverse image of $E$ under $g^L$. We choose $L$ so that $(2b)^L>B$, where $b=\delta^k$.}
+\label{fig:return}
+\end{figure}
+
+\newpage
+\subsection{Lean formalisation}
+The \href{https://github.com/Nero-17/Some-conjectures/tree/main/Effective\%20dynamical\%20Mordell-Lang\%20for\%20surface\%20maps\%20of\%20small\%20topological\%20degree/Lean}{Lean sources and verification records} give the implementation in the namespace
+\texttt{Q476.Algo.LocalCharts}. The algorithm is \texttt{effectiveDML} and the correctness theorem is
+\texttt{effectiveDML\_correct}. The number field is given by a monic irreducible polynomial over $\mathbb Q$, with coordinates in the power basis of a root. The input for $X$ consists of homogeneous generators of its prime ideal, which remains prime over the algebraic closure. Starting with set-theoretic equations requires first computing the saturated radical ideal. The map is given by forms of the same degree, and the target by homogeneous equations. The existence of the orbit enters as a proposition. The program computes the points itself and returns pairs $(a,b)$ representing $a+b\mathbb Z_{\geq0}$, including $b=0$ for a singleton.
+
+The formal proof computes the maximal domain by searching for proportional coordinate tuples that generate the map locally. It uses the degree of the induced function field extension for $\delta$. For $d_n$ it uses the stable mixed difference of the bihomogeneous Hilbert function of $\Gamma_n$. Indeed the coefficient of $uv$ in its Hilbert polynomial is the intersection of the two hyperplane classes, and taking a first difference in each variable extracts precisely this coefficient.
+
+On a periodic curve the proof below passes to the normalisation. For a return map of degree at least two, Lean instead compares a rational coordinate with its pullback by the third iterate using a bivariate polynomial identity. It treats the three residue classes separately. The numerical tests use certified upper estimates for absolute logarithmic heights, with additive error at most four for a single algebraic number. The proof builds with Lean~4.36.0 and mathlib revision \texttt{fc4f59e577fe}. Kernel replay succeeded for all 715 modules. The main theorem depends only on \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+\section{Computable height inequalities}
+Use the absolute logarithmic projective height $h$ with local maximum norms. All comparisons below are exact. For coordinates over a number field $F$, the number $\exp([F:\mathbb Q]h(x))$ is the product of the maximum coordinate moduli over all embeddings, divided by the absolute norm of the fractional ideal generated by the coordinates. This is a computable positive real algebraic number. Our thresholds can all be taken to be logarithms of positive algebraic numbers.
+
+\begin{lemma}\label{certificate}
+Let $Z$ be a reduced closed subset of a product of projective spaces with coordinates $(x_1,\ldots,x_r,y)$. Let $c_i,e$ be positive integers. If a positive power of $\mathcal O_Z(c_1,\ldots,c_r,-e)$ has a nonzero section, we can compute a proper closed subset of $Z$ and a constant $M$ such that off this subset
+\[
+ e h(y)\leq\sum_i c_i h(x_i)+M.
+\]
+If some positive power is globally generated, we can compute a bound valid everywhere.
+\end{lemma}
+\begin{proof}
+For each positive integer $m$ solve the linear equations
+\[
+ F_j y_l^{m(e+1)}=F_l y_j^{m(e+1)}\quad\text{on }Z
+\]
+for vectors of multihomogeneous forms of degrees $(mc_1,\ldots,mc_r,m)$. In the first case stop at a vector nonzero somewhere and exclude its common zero set. In the second case stop when the vectors in a basis have no simultaneous common zero on $Z$.
+
+Indeed, multiplying a section of the $m$th power by each $y_j^{m(e+1)}$ gives sections of the $m$th power of the restriction of the very ample bundle of degrees $(c_1,\ldots,c_r,1)$. Serre vanishing for the ideal sheaf of $Z$ lifts all these sections to forms for large $m$. Taking multiples of the given power preserves nonvanishing on a reduced scheme, or global generation, respectively.
+
+Clear denominators in each vector, and bound the sum of absolute values of the coefficients of each form at every archimedean embedding by a common integer $A\geq1$. At finite places the coefficients are integral. Wherever the vector is nonzero its projective value is $[y_j^{m(e+1)}]_j$. Hence
+\[
+ m(e+1)h(y)\leq m\sum_i c_i h(x_i)+mh(y)+\log A.
+\]
+This proves the assertion with $M=(\log A)/m$. Compare the bihomogeneous argument in \cite[Lemma 6.1]{Hab}.
+\end{proof}
+
+\section{A height recurrence on the triple graph}
+\begin{lemma}\label{growth}
+One can find $k\geq1$, a proper closed set $E$ containing $V\ne X$, and $M\geq0$ such that, writing $g=f^k$ and $b=\delta^k$,
+\begin{equation}\label{rec}
+ h(g^2x)+b h(x)\geq (4b+2)h(gx)-M
+\end{equation}
+whenever the steps are defined and $x\notin E$.
+\end{lemma}
+\begin{proof}
+Search for $k$ such that, with $a=4b+2$,
+\[
+ d_{2k}-2a d_k+(b-a-1/2)H^2>0.
+\]
+This terminates since $(d_{2k}/d_k)^{1/k}\to\lambda_1(f)>\delta$ and $d_k\geq1$.
+On the closure of $(x,gx,g^2x)$ write $H_0,H_1,H_2$ for the hyperplane classes. The projection formula gives
+\[
+ H_i^2=b^i H^2,\qquad H_0H_1=d_k,\quad H_0H_2=d_{2k},\quad H_1H_2=b d_k.
+\]
+The last projection onto the graph of $g$ has degree $b$. For the very ample class $A=bH_0+H_1+H_2$ and a general divisor $D$ cut out by a middle hyperplane,
+\[
+ A^2/2-(a+1)A D=b[d_{2k}-2a d_k+(b-a-1/2)H^2]>0.
+\]
+A second middle hyperplane can avoid all associated points of $D$ by base point freeness. Multiplication by its $j$th power injects $\mathcal O_D(mA-jD)$ into $\mathcal O_D(mA)$. Successive restriction sequences therefore give
+\[
+ h^0(mA-m(a+1)D)\geq h^0(mA)-m(a+1)h^0(D,\mathcal O_D(mA)).
+\]
+By the Hilbert polynomials the right side has positive quadratic leading coefficient. This works on the possibly singular integral graph since $D$ is Cartier. Apply Lemma~\ref{certificate} to degrees $(b,-a,1)$, with the middle coordinate playing the role of $y$. Project the common zero set to the first factor and adjoin $V$. The projection is closed and has dimension at most one. This yields \eqref{rec} with a test only at the starting point.
+\end{proof}
+
+
+\section{Heights of orbit segments ending in the exceptional set}
+\label{sec:endpoint}
+
+Let $\Delta$ be the maximum of $1$ and the $H$-degrees of the
+irreducible curve components of $E_{\overline K}$. Choose a positive
+integer $L$ such that
+\begin{equation}\label{endpoint-slope}
+  (2b)^L>B,\qquad B=b^L\Delta+1.
+\end{equation}
+Such an $L$ exists since $2^L$ tends to infinity. We will compute a
+constant $C_0\geq 0$ such that
+\begin{equation}\label{endpoint}
+  g^L(x)\in E \quad\Longrightarrow\quad
+  h(g^L(x))\leq B h(x)+C_0
+\end{equation}
+on the open set $U$ where all $kL$ successive applications of $f$
+are defined.
+
+In $X\times X$ take the reduced closure of
+\[
+  \{(x,g^L(x)):x\in U,\ g^L(x)\in E\}.
+\]
+This set has dimension at most one by dominance. Each curve component
+of the closure meets the graph over $U$ in a dense open subset, so its
+first projection is a curve. Here the order of the two operations
+matters. Taking the inverse image of $E$ on the full graph of $g^L$
+could introduce curves contracted by the first projection.
+
+Suppose that the second projection maps a curve component onto a
+curve $C$. We claim that the degree of this map is at most $b^L$.
+Let $p$ be the second projection from the full graph closure of $g^L$.
+It is proper and generically finite of degree $b^L$. Since $X$ is
+smooth, $C$ is an effective Cartier divisor. Its pullback contains
+the component in question with positive multiplicity. The projection
+formula gives the equality of cycles
+\[
+  p_*[p^*C]=b^L[C],
+\]
+which proves the claim. One can also see the bound at the generic
+point of $C$. A positive-dimensional fibre there would force
+$p^{-1}(C)$ to have dimension at least two, whereas it is a proper
+closed subset of an integral surface. Thus $p$ is finite near that
+point. Over the discrete valuation ring of $X$ at this point the
+finite algebra is torsion-free, hence free of rank $b^L$. In the
+special fibre the residue field degrees, counted with their local
+lengths, therefore sum to $b^L$.
+
+On each curve component of the reduced closure the first hyperplane
+class has degree at least one. The second has degree at most
+$b^L\Delta$ by the claim, and degree zero when the second projection
+contracts the component. Hence $\mathcal O(B,-1)$ has degree at least
+$B-b^L\Delta=1$ on every curve component. By the ampleness criterion
+for curves, it is ample on the reduced closure. Isolated points impose
+no further condition. A positive power is globally generated, so
+Lemma~\ref{certificate} gives \eqref{endpoint}. For the empty closure
+we take $C_0=0$.
+
+\section{A finite test for permanent avoidance}
+\label{sec:avoidance}
+
+Fix $0\leq r<k$ and write
+\[
+  x_i=f^{ki+r}(P),\qquad h_i=h(x_i)\qquad(i\geq 0).
+\]
+Thus $x_{i+1}=g(x_i)$. Choose $T$ to be the logarithm of a positive
+integer with $T>\max\{M,C_0,1\}$. We look for an index $s\geq 0$
+such that
+\begin{equation}\label{growth-test}
+  \begin{aligned}
+    x_i\notin E,\quad h_i>T &\qquad (s\leq i\leq s+L),\\
+    h_{i+1}>2b h_i &\qquad (s\leq i<s+L).
+  \end{aligned}
+\end{equation}
+The test consists of finitely many exact comparisons for each $s$.
+
+If \eqref{growth-test} holds, then $x_i\notin E$ for every $i\geq s$.
+Indeed, suppose that the two lines of \eqref{growth-test} hold up
+to and including the point $x_{t-1}$, where $t\geq s+L+1$.
+Since $L\geq 1$, we have $t-2\geq s$. The condition $x_{t-2}\notin E$
+suffices to apply \eqref{rec}, giving
+\[
+  h_t\geq (4b+2)h_{t-1}-b h_{t-2}-M>2b h_{t-1}.
+\]
+The last inequality uses $b h_{t-2}<h_{t-1}/2$ and $M<h_{t-1}$.
+If $x_t\in E$, the last $L$ growth inequalities and
+\eqref{endpoint} give
+\[
+  (2b)^L h_{t-L}<h_t\leq B h_{t-L}+C_0.
+\]
+This is impossible since \eqref{endpoint-slope} gives $(2b)^L-B\geq1$ and
+$h_{t-L}>T>C_0$. This proves the assertion by induction. As $V\subseteq E$,
+it remains only to check $x_0,\ldots,x_{s-1}$ for membership in $V$.
+
+\section{Termination of the search}
+\label{sec:termination}
+
+For each residue $r$ we run the following three searches in parallel.
+\begin{enumerate}
+\item Compute successive points $x_i$ and check for repetitions.
+If $x_i=x_{i+j}$ for $j>0$, read off the hits in the initial segment
+of length $i$ and in the repeating block of length $j$.
+\item Test successive indices $s$ for \eqref{growth-test} and apply
+the preceding section on success.
+\item For each $x_i$ lying on a geometric curve component $C$ of $E$,
+search for $j\geq 1$ such that all $kj$ successive applications of $f$
+are defined at the generic point of $C$ and $g^j$ maps $C$ dominantly
+onto itself. On success we use the curve algorithm of Section~\ref{curves}.
+\end{enumerate}
+In the third search we can process pairs in increasing order of $i+j$,
+testing every component through $x_i$. Thus each fixed pair eventually
+receives a test if the searches continue.
+
+Suppose that the first and third searches never succeed. All the points
+$x_i$ are distinct and defined over a fixed number field, so Northcott's
+theorem gives $h_i\to\infty$. For a fixed geometric curve component $C$
+and a fixed $j\geq1$, only finitely many indices $i$ satisfy
+$x_i,x_{i+j}\in C$. Otherwise the starting points would be dense in
+$C$. On the open subset of $C$ where the $kj$ successive applications
+of $f$ are defined, the condition $g^j(x)\in C$ is closed. It would
+therefore hold on this entire open subset. The endpoints $x_{i+j}$
+are also pairwise distinct, so the image would be dense in $C$,
+and the third search would succeed.
+
+Let $d$ count all geometric irreducible components of $E$, including
+isolated points. For every fixed positive integer $m$, each component
+occurs at most once in any sufficiently late block of $m$ consecutive
+points. For curves this follows by excluding the finitely many pairs
+just considered with gaps $1\leq j<m$. For isolated points it follows
+from distinctness.
+
+Suppose now that the second search also fails. Take $i$ sufficiently
+large that all heights from $h_i$ onwards exceed $T$. If
+$x_i,\ldots,x_{i+L+1}$ all lie outside $E$ and $h_{i+1}\geq h_i/2$,
+then \eqref{rec} yields
+\[
+  h_{i+2}\geq (4b+2)h_{i+1}-b h_i-M
+  \geq (2b+2)h_{i+1}-M>(2b+1)h_{i+1}.
+\]
+The new pair again satisfies the hypothesis on heights. Repeating
+this argument gives all $L$ growth inequalities in
+\eqref{growth-test} with $s=i+1$. Consequently
+\[
+  \frac{h_{i+1}}{h_i}<\frac12
+  \quad\text{whenever }x_i,\ldots,x_{i+L+1}\notin E.
+\]
+
+There is also a constant $R\geq 1$ bounding $h_{i+1}/h_i$ for all
+sufficiently large $i$. Indeed, near any point of the regular locus
+of $g$ one can represent $g$ by homogeneous polynomials of the same
+degree with no common zero on that neighbourhood. To obtain such a
+tuple, take affine charts around the point and its image, clear
+denominators that are units at the point, and homogenise in the source
+chart. Finitely many neighbourhoods suffice by quasi-compactness.
+The polynomial height bound on each gives a common linear upper bound
+for $h(g(x))$ in terms of $h(x)$, and eventually $h_i>1$.
+
+Fix $m$ so large that $2^m>(2R)^{(L+2)d}$. In any sufficiently late
+block $i=n,\ldots,n+m-1$, at most $(L+2)d$ indices have some
+$x_{i+\ell}\in E$ with $0\leq\ell\leq L+1$. Indeed, for each fixed
+$\ell$ the shifted block has length $m$, so each component contributes
+at most one index. Multiplying the bounds for the $m$ ratios gives
+\[
+  \frac{h_{n+m}}{h_n}
+  =\prod_{i=n}^{n+m-1}\frac{h_{i+1}}{h_i}
+  \leq 2^{-m}(2R)^{(L+2)d}<1.
+\]
+Iterating along the indices $n,n+m,n+2m,\ldots$ contradicts
+$h_i\to\infty$. Thus at least one search succeeds. The constants
+$R$, $m$ and the starting index for this estimate enter only the
+proof of termination.
+
+\section{Return times on a periodic curve}\label{curves}
+
+Suppose that the search finds a curve component $C$ of $E$ containing
+$x_i$ and an integer $j\geq 1$ such that the first $kj$ steps of $f$
+are defined at the generic point of $C$ and $g^j$ maps $C$ dominantly
+onto itself. Let $\nu\colon\widetilde C\to C$ be the normalisation.
+The rational map $\nu^{-1}\circ g^j\circ\nu$ extends to a nonconstant
+morphism $u\colon\widetilde C\to\widetilde C$. For $0\leq\ell<j$,
+let $\pi_\ell\colon\widetilde C\to X$ be the extension of
+$g^\ell\circ\nu$. These extensions exist because $\widetilde C$ is a
+smooth curve and the targets are proper.
+
+Choose any $Q\in\nu^{-1}(x_i)$. We claim that
+\[
+  x_{i+jn+\ell}=\pi_\ell(u^n(Q))
+  \qquad(n\geq 0,\quad 0\leq\ell<j).
+\]
+On the inverse image under $\nu$ of the open set where all $kj$ steps
+are defined, $\nu\circ u$ and $g^j\circ\nu$ are morphisms to $X$.
+They agree on a dense open subset, hence everywhere on this inverse
+image by separatedness. Since every step along the given orbit is
+defined, induction gives $\nu(u^n(Q))=x_{i+jn}$. The same argument for
+the first $k\ell$ steps gives the claim, including when $x_{i+jn}$ is
+singular on $C$.
+
+We check the terms preceding $x_i$ directly. For each $\ell$, compute
+$\pi_\ell^{-1}(V)$. If it is all of $\widetilde C$, every index
+$i+jn+\ell$ with $n\geq 0$ contributes a hit. Otherwise its support is
+a finite set of algebraic points, and we must find all $n\geq 0$ for
+which $u^n(Q)$ belongs to this set. An empty set gives no hits.
+Throughout the search we check for repeated points in parallel.
+Whenever two terms agree, we read the answer from the initial segment
+and one period. Each orbit considered below lies in a fixed number
+field after adjoining the data for the chosen model, maps and initial
+point. Thus if its terms are distinct, their heights tend to infinity
+by Northcott's theorem.
+
+Fix a projective embedding of the smooth curve in use and write $h$
+for the associated projective height. For any self-morphism $v$ of
+degree at least two, the restriction of $\mathcal O(-3,2)$ to its
+graph has degree $(2\deg v-3)\deg\widetilde C>0$ in this embedding.
+It is ample, so a positive power is globally generated. Applying
+Lemma~\ref{certificate} with $y$ the source coordinate gives a
+computable $C_1\geq 0$ such that
+\begin{equation}\label{curveheight}
+  h(v(Z))\geq \tfrac32 h(Z)-C_1
+  \qquad (Z\in\widetilde C(\overline K)).
+\end{equation}
+If $\deg u\geq 2$, take $v:=u$. Once the height exceeds both $2C_1$
+and all target heights, it increases strictly at every subsequent step.
+The preceding terms therefore give all hits. Distinct terms eventually
+exceed this threshold, which proves termination in this case.
+
+It remains to treat automorphisms, since a degree-one self-morphism
+of a smooth projective curve is an isomorphism. The identity gives an
+immediate repetition. In genus at least two the automorphism group is
+finite, so a repetition always occurs. Indeed, the tricanonical
+embedding realises this group as the projective stabiliser of the
+curve. Its Lie algebra injects into the space of global vector fields,
+which vanishes because the tangent bundle has negative degree. The
+stabiliser is therefore zero-dimensional and of finite type.
+
+In genus zero choose a coordinate on $\mathbf P^1$ over a finite
+extension and transport the initial point and targets to this model.
+A nonidentity automorphism with one fixed point is conjugate to
+$z\mapsto z+1$. The point at infinity is fixed. For a finite initial
+point $z_0$, a finite target $z$ is hit exactly when $z-z_0$ is a
+nonnegative integer, in which case this integer is the hitting time.
+An automorphism with two fixed points is conjugate to $z\mapsto\alpha z$
+with $\alpha\ne 0$. The points $0$ and $\infty$ are fixed. For any
+other initial point $z_0$, the two degree-two morphisms
+\[
+    z\longmapsto z^2/z_0,\qquad z\longmapsto\alpha z^2/z_0
+\]
+send $\alpha^n z_0$ to $\alpha^{2n}z_0$ and $\alpha^{2n+1}z_0$,
+respectively.
+
+In genus one choose an origin over a finite extension. Composing $u$
+with translation by $-u(0)$ gives a group automorphism. In
+characteristic zero the geometric automorphism group fixing the origin
+has order $2$, $4$ or $6$. Thus the group automorphism part of $u^{12}$ is
+the identity, so $u^{12}$ is translation by $S:=u^{12}(0)$. Here we
+use the results on isogenies, multiplication and automorphisms in
+\cite{Sil}, III.4.8, III.6.4 and III.10.1.
+Split the orbit into the twelve residue classes modulo $12$. In each
+class, with initial point $Q_0$, the term of index $n$ is $Q_0+[n]S$.
+The two degree-four morphisms
+\[
+   Z\longmapsto [2]Z-Q_0,\qquad Z\longmapsto [2]Z-Q_0+S
+\]
+send this term to the terms of indices $2n$ and $2n+1$, respectively.
+
+For either pair of morphisms apply \eqref{curveheight} to both, using
+the larger of the two constants for $C_1$. Choose a threshold greater
+than $2C_1$ and every target height, for instance the logarithm of a
+sufficiently large integer. Search for $N\geq 1$ such that all terms
+with indices $N,\ldots,2N-1$ have height above this threshold.
+For $n\geq 2N$, the term of index $n$ is the image under one of the two
+morphisms of the term of index $\lfloor n/2\rfloor$, which lies between
+$N$ and $n-1$. Strong induction using \eqref{curveheight} now excludes
+every index $n\geq N$. If the terms are distinct, Northcott's theorem
+guarantees the existence of such an $N$. The calculation on the elliptic
+curve therefore requires no generators for its Mordell--Weil group.
+
+Undo the split modulo $12$ when applicable, then send $n$ to
+$i+jn+\ell$ and finally send each suborbit index $m$ to $km+r$.
+These affine maps have positive integral slopes, so they preserve the
+form of the answer as a finite union of singletons and infinite
+arithmetic progressions.
+
+\section{Effective algebraic operations}\label{effective}
+
+We give the finite tests required by the searches in the proof of
+Theorem~\ref{main}. We use exact arithmetic in number fields and their
+finite extensions. Algebraic numbers and finite lists of polynomials
+with algebraic coefficients can be enumerated. On affine charts,
+Gr\"obner bases, radicals, saturation and elimination compute reduced
+closures, intersections and closures of images. Quantifier elimination
+over algebraically closed fields decides inclusion and equality of
+constructible sets. In particular we can test whether a finite list of
+algebraic points exhausts a given zero-dimensional set.
+
+For a rational map from a smooth projective variety to a projective
+variety, first take the closure of its graph over the dense open set on which the input
+coordinates define a point. The first projection is proper and
+birational. Over the open set of zero-dimensional fibres it is
+quasi-finite, hence finite, and therefore an isomorphism by normality
+of the base. Conversely, over every open set on which the map is
+regular the closure agrees with the graph of that morphism. Thus the
+open set of zero-dimensional fibres is exactly the maximal domain of
+regularity. To compute it, work in a finite affine cover of the target.
+On each chart the degrees of the fibre equations give a uniform
+B\'ezout bound for the number of isolated points. A fibre is
+positive-dimensional precisely when some chart contains more distinct
+points than its bound, a condition decidable by quantifier elimination.
+The unique image point over the regular domain gives the value even
+when the original coordinate tuple vanishes. Successively requiring
+each image to belong to the next regular domain computes the open set
+where every prescribed step is defined. These tests also decide whether
+that open set meets a given integral curve and whether the closure of
+its image on the curve equals the curve itself.
+
+The leading terms of multigraded Hilbert polynomials give the
+intersection numbers used above. Equivalently, one can compute the
+lengths of proper intersections with general hyperplanes, using
+indeterminate coefficients. The length of the generic fibre of the
+second graph projection gives $\delta$. The same operation computes
+degrees of nonconstant morphisms of curves.
+
+For clarity, geometric components can also be found by enumeration.
+Enumerate points and closures of images of rational maps from
+irreducible affine hypersurfaces over $\overline K$. Absolute
+irreducibility is decidable by testing the coefficient equations for
+factorisations of all possible positive degrees. Every positive-dimensional
+integral variety over $\overline K$ is birational to such a hypersurface.
+Indeed, its function field is a finite separable extension of a purely
+transcendental field. A primitive element and its minimal polynomial,
+after clearing denominators and removing the content, give the required
+hypersurface. Thus a search through finite lists of these irreducible
+closed sets eventually finds a list whose union is the prescribed
+closed set. Removing duplicates and members contained in another member
+leaves exactly the geometric components.
+
+To construct the normalisation of $C$, enumerate smooth projective
+integral curves with a birational morphism to $C$. Smoothness is tested
+by the Jacobian criterion, and birationality by mutually inverse
+formulas on dense open sets. A nonconstant morphism of projective
+integral curves is finite, so any such smooth model gives the
+normalisation. The extensions defining $u$ and $\pi_\ell$ are obtained
+by graph closure. The Hilbert polynomial of the smooth curve gives its
+genus. In genera zero and one we can search for isomorphisms to
+$\mathbf P^1$ and to a smooth Weierstrass cubic, respectively, checking
+both compositions. Such models exist over finite extensions. We
+enumerate finite descriptions in order of length and interleave the
+computations so that every candidate receives a test.
+
+\section{Computing the hitting set}
+
+\begin{theorem}\label{main}
+\mainclaim
+\end{theorem}
+\begin{proof}
+If $V=X$ we return all nonnegative integers, and if $V$ is empty we return the empty list. Otherwise Lemma~\ref{growth} gives $k$, $E$ and the recurrence constant. Section~\ref{sec:endpoint} computes $L$ and the endpoint bound. For each $0\leq r<k$ run the three searches of Section~\ref{sec:termination} on $x_i=f^{ki+r}(P)$. At least one succeeds. A repeated point determines the entire tail, and the test in Section~\ref{sec:avoidance} leaves only a finite prefix to inspect. If a periodic curve is found, check the prefix before entering it and use Section~\ref{curves} for the tail. Section~\ref{effective} supplies the algebraic tests in these searches.
+
+For each singleton $a$ obtained in residue class $r$ return $ka+r$. For each progression with first term $a$ and difference $b$ return
+\[
+ (ka+r)+kb\mathbb Z_{\geq0}.
+\]
+Every nonnegative integer has a unique expression $ki+r$ with $0\leq r<k$. Thus the union of these finite lists gives exactly the required times.
+\end{proof}
+
+\begin{example}
+Consider again $f(x,y)=(y,y^2-x)$ on the affine chart of $\mathbf P^2$ over $\mathbb Q$. Its inverse on this chart is $(x,y)\mapsto(x^2-y,x)$, so $\delta=1$. The leading term of the second coordinate of $f^n$ is $y^{2^n}$, since the first coordinate at each positive step is the previous second coordinate. Homogenising introduces no common factor, so $d_n=2^n$ and $\lambda_1=2$.
+
+Write $f^n(0,2)=(y_{n-1},y_n)$ with $y_{-1}=0$ and $y_0=2$. Then $y_1=4$, $y_2=14$ and, whenever $y_n>y_{n-1}$ and $y_n\geq2$,
+\[
+ y_{n+1}=y_n^2-y_{n-1}>y_n(y_n-1)\geq y_n.
+\]
+The orbit stays in the affine chart and meets the projective line $Y=14Z$ exactly at time $2$. The pair $(2,0)$ represents the answer.
+\end{example}
+
+\begin{thebibliography}{9}
+\bibitem{Goel} D. Goel, The dynamical Mordell--Lang conjecture is decidable for abelian varieties and curves under split polynomials, and undecidable for 9 commuting unipotent maps, \href{https://hexagonmath.org/pdf/2612.00876v2}{Hexagon 2612.00876v2}.
+\bibitem{Hab} P. Habegger, Effective height upper bounds on algebraic tori, \href{https://arxiv.org/abs/1201.3255}{arXiv:1201.3255}.
+\bibitem{Sil} J. H. Silverman, \emph{The Arithmetic of Elliptic Curves}, second edition, Springer, 2009.
+\bibitem{Wang} L. Wang, Periodic points and arithmetic degrees of certain rational self-maps, \href{https://arxiv.org/abs/2201.12750v4}{arXiv:2201.12750v4}.
+\bibitem{XiePlane} J. Xie, Dynamical Mordell--Lang conjecture for birational polynomial morphisms on $\mathbb A^2$, \href{https://arxiv.org/abs/1303.3631}{arXiv:1303.3631}.
+\bibitem{XieSurface} J. Xie, Remarks on algebraic dynamics in positive characteristic, \href{https://arxiv.org/abs/2107.03559}{arXiv:2107.03559}.
+\bibitem{Xie} J. Xie, Algebraic dynamics and recursive inequalities, \href{https://arxiv.org/abs/2402.12678v2}{arXiv:2402.12678v2}.
+\bibitem{XY} J. Xie and S. Yang, Height arguments toward the dynamical Mordell--Lang problem in arbitrary characteristic, \href{https://arxiv.org/abs/2504.01563}{arXiv:2504.01563}.
+\end{thebibliography}
+\end{document}
+

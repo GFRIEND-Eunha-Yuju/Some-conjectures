@@ -1,0 +1,21 @@
+Q476/AlgoJetCoeff.lean:50:8: warning: This simp argument is unused:
+  exponent_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Q476/AlgoJetCoeff.lean:56:8: warning: This simp argument is unused:
+  exponent_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Q476/AlgoJetCoeff.lean:62:8: warning: This simp argument is unused:
+  exponent_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finsupp.single_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

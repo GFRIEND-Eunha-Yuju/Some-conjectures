@@ -1,0 +1,17 @@
+Q476/CurveTail.lean:17:0: warning: automatically included section variable(s) unused in theorem `Q476.CurveTail.guarded_iff`:
+  [DecidableEq L]
+  [CharZero L]
+  [Encodable L]
+  [IsAlgClosed L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [CharZero L] [Encodable L] [IsAlgClosed L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/CurveTail.lean:33:0: warning: automatically included section variable(s) unused in theorem `Q476.CurveTail.at_index`:
+  [CharZero L]
+  [Encodable L]
+  [IsAlgClosed L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] [Encodable L] [IsAlgClosed L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

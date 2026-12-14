@@ -1,0 +1,6 @@
+Q476/CurveGenusZeroRR.lean:41:0: warning: automatically included section variable(s) unused in theorem `Q476.CurveGenusZeroRR.pole_divisor_of_jump`:
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

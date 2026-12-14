@@ -1,0 +1,15 @@
+Q476/GeomCurveProjection.lean:69:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Q476/GeomCurveProjection.lean:93:0: warning: automatically included section variable(s) unused in theorem `Q476.GeomCurveProjection.lmul_base_change`:
+  [Module.Free R A]
+  [Module.Finite R A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Module.Free R A] [Module.Finite R A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

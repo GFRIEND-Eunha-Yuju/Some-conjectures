@@ -1,0 +1,13 @@
+Q476/GeomKernel.lean:18:0: warning: automatically included section variable(s) unused in theorem `Q476.GeomKernel.finrank_quotient_product`:
+  [FiniteDimensional K V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional K V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeomKernel.lean:29:32: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [quotient]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

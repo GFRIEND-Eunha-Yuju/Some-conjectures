@@ -1,0 +1,7 @@
+Q476/CurveAutomorphism.lean:44:0: warning: automatically included section variable(s) unused in theorem `Q476.CurveAutomorphism.finite_pullback`:
+  [IsCurveOver L F]
+  [IsAlgClosed L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCurveOver L F] [IsAlgClosed L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

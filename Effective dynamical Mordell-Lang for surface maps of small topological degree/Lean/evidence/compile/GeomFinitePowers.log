@@ -1,0 +1,6 @@
+Q476/GeomFinitePowers.lean:12:4: warning: Unused tactic linter: `infer_instance` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q476/GeomFinitePowers.lean:20:4: warning: Unused tactic linter: `infer_instance` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

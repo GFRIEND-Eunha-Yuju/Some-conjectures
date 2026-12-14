@@ -1,0 +1,13 @@
+Q476/CurveBivariateHeight.lean:32:8: warning: automatically included section variable(s) unused in theorem `_private.Q476.CurveBivariateHeight.0.Q476.CurveBivariateHeight.powers_ne`:
+  [AdmissibleAbsValues K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AdmissibleAbsValues K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/CurveBivariateHeight.lean:44:12: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

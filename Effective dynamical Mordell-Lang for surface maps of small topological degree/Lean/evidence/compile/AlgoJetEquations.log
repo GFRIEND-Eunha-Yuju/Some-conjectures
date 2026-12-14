@@ -1,0 +1,16 @@
+Q476/AlgoJetEquations.lean:78:38: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [equation, PolyExpr.toMv, map_sub, map_mul, map_neg, map_one, neg_one_mul, from_left,
+    jetCoeff_aeval, sumFin_aeval, term_aeval, ← sub_eq_add_neg, sub_eq_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Q476/AlgoJetEquations.lean:78:56: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [equation, PolyExpr.toMv, map_add, map_sub, map_neg, map_one, neg_one_mul, from_left,
+    jetCoeff_aeval, sumFin_aeval, term_aeval, ← sub_eq_add_neg, sub_eq_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

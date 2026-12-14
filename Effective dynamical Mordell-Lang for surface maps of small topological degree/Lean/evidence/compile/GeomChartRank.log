@@ -1,0 +1,9 @@
+Q476/GeomChartRank.lean:120:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q476/GeomChartRank.lean:120:29: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q476/GeomChartRank.lean:120:33: warning: Unused tactic linter: `simp only [mul_assoc]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

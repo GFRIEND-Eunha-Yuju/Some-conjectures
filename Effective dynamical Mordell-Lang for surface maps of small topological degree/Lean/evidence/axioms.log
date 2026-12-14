@@ -1,0 +1,547 @@
+Q476.Growth.FiniteProjective.solve_correct.{u_1, u_2, u_3, u_4} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K]
+  {d : ℕ} {L : Type u_2} [Field L] [DecidableEq L] [CharZero L] [Encodable L] [IsAlgClosed L] {s : ℕ}
+  [TopologicalSpace (Q476.Algo.NormalPoint L d)] [T1Space (Q476.Algo.NormalPoint L d)] {φ : K →+* L}
+  {components : Fin s → Q476.Algo.DNF (Fin d) L} (a : Q476.Growth.FiniteProjective K d) (degree : Q476.Algo.DegreeInput)
+  (associated : a.b = degree.δ ^ ↑degree.step) (g : Q476.Algo.ComponentLoci φ a.charts (↑degree.step) components)
+  (certificate : degree.kernelGap a.b → a.input.Certificates (↑degree.step) g)
+  (f : Q476.Algo.NormalPoint K d → Option (Q476.Algo.NormalPoint K d)) (defined : Q476.Algo.OrbitDefined f a.P)
+  (atlas : Q476.Algo.AtlasOnOrbit a.input.atlas.coords a.input.atlas.decode a.charts f a.P)
+  (models : a.input.Models ⋯ (↑degree.step) (Q476.Algo.componentTests φ a.charts (↑degree.step) components))
+  (equations : List (MvPolynomial (Fin d) K)) (eqs : List.map Q476.Algo.PolyExpr.toMv a.target = equations) (n : ℕ) :
+  Q476.Algo.Covers (models.solve ⋯) n ↔
+    ∃ Q, Q476.Algo.partialIterate f n a.P = some Q ∧ ∀ p ∈ equations, (MvPolynomial.eval ↑Q) p = 0
+'Q476.Growth.FiniteProjective.solve_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Growth.number_field_codes_exist.{u_1} (K : Type u_1) [Field K] [NumberField K] :
+  Nonempty (Q476.Growth.NumberFieldCodes K)
+'Q476.Growth.number_field_codes_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.ProjectiveInput.solve_arithmetic.{u_1, u_2, u_3, u_4} {K : Type u_1} {L : Type u_2} [Field K] [NumberField K]
+  [DecidableEq K] [Field L] [DecidableEq L] [CharZero L] [Encodable L] [IsAlgClosed L] {d s : ℕ}
+  [TopologicalSpace (Q476.Algo.NormalPoint L d)] [T1Space (Q476.Algo.NormalPoint L d)] {φ : K →+* L}
+  {components : Fin s → Q476.Algo.DNF (Fin d) L} (a : Q476.Algo.ProjectiveInput K d) (degree : Q476.Algo.DegreeInput)
+  (associated : a.b = degree.δ ^ ↑degree.step) (g : Q476.Algo.ComponentLoci φ a.charts (↑degree.step) components)
+  (certificate : degree.kernelGap a.b → a.Certificates (↑degree.step) g)
+  (f : Q476.Algo.NormalPoint K d → Option (Q476.Algo.NormalPoint K d)) (defined : Q476.Algo.OrbitDefined f a.P)
+  (atlas : Q476.Algo.AtlasOnOrbit a.atlas.coords a.atlas.decode a.charts f a.P)
+  (models : a.Models ⋯ (↑degree.step) (Q476.Algo.componentTests φ a.charts (↑degree.step) components))
+  (equations : List (MvPolynomial (Fin d) K)) (eqs : List.map Q476.Algo.PolyExpr.toMv a.target = equations) (n : ℕ) :
+  Q476.Algo.Covers (models.solve ⋯) n ↔
+    ∃ Q, Q476.Algo.partialIterate f n a.P = some Q ∧ ∀ p ∈ equations, (MvPolynomial.eval ↑Q) p = 0
+'Q476.Algo.ProjectiveInput.solve_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.solveSurface_correct.{u_1} {X : Type u_1} [DecidableEq X] (k : ℕ) (x : ℕ → X) (hit : X → Bool)
+  (tests : Fin k → Q476.Algo.ResidueTests)
+  (valid : ∀ (r : Fin k), Nonempty (Q476.Algo.ResidueEvidence (fun m => x (k * m + ↑r)) hit (tests r))) (hk : 0 < k)
+  (step : ∀ (i j : ℕ), x i = x j → x (i + 1) = x (j + 1)) (n : ℕ) :
+  Q476.Algo.Covers (Q476.Algo.solveSurface k x hit tests valid) n ↔ hit (x n) = true
+'Q476.Algo.solveSurface_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.zeroSystem_iff.{u_1} {K : Type u_1} [Field K] [DecidableEq K] [CharZero K] [Encodable K] {n : ℕ}
+  [IsAlgClosed K] (F : List (Q476.Algo.PolyExpr (Fin n) K)) :
+  Q476.Algo.zeroSystem F = true ↔ ∃ x, ∀ p ∈ F, p.value x = 0
+'Q476.Algo.zeroSystem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GeomSurfaceCertificate.geometric_certificate.{u_1, u_2, u_3, u_4, u_5} {K : Type u_1} {X : Type u_2} {Z : Type u_3}
+  {J : Type u_4} [Field K] [Fintype J] [TopologicalSpace X] [Nonempty X] [TopologicalSpace Z] (ι : X → Z)
+  (x : Z → Fin 2 → J → K) (y : Z → J → K) (j₀ : J) (pivot : ∀ (u : X), y (ι u) j₀ ≠ 0)
+  (order : MonomialOrder ((_ : Fin 2) × J ⊕ J)) (irreducible : IsPreirreducible Set.univ)
+  (closed :
+    ∀ (p : MvPolynomial ((_ : Fin 2) × J ⊕ J) K),
+      IsClosed {u | (MvPolynomial.eval fun i => Q476.GeomSurfaceCertificate.coordinates (x ∘ ι) (y ∘ ι) i u) p = 0})
+  (surface : Algebra.trdeg K ↥(Q476.GeomChartField.B (Q476.GeomSurfaceCertificate.coordinates (x ∘ ι) (y ∘ ι))) = 2)
+  (b S d₁ d₂ : ℕ) (hb : 1 ≤ b)
+  (search :
+    Fintype.card J * ((4 * b + 2 + 1) * (4 * b + 2 + 1 + 2) * S + 4 * (4 * b + 2 + 1) * d₁) <
+      (2 * b + 1) * S + 4 * d₁ + 2 * d₂)
+  (projections : Q476.GeomFaces.ProjectionBounds (Q476.GeomSurfaceCertificate.dimensions (x ∘ ι) (y ∘ ι)) b S d₁ d₂)
+  (projective_closed :
+    ∀ (m : ℕ) (r : MvPolynomial ((_ : Fin 2) × J ⊕ J) K),
+      Q476.GeomGraded.HasDegrees r (fun i => m * ![b, 1] i) (m + m * (4 * b + 2 + 1)) →
+        IsClosed {z | (MvPolynomial.eval (Q476.GeomLocal.coordinates (x z) (y z))) r = 0}) :
+  ∃ m p,
+    0 < m ∧
+      (∀ (j : J), Q476.GeomLocal.HasDegrees (p j) m ![b, 1]) ∧
+        (∃ u, Q476.GeomKernelHeight.vector p (x (ι u)) (y (ι u)) j₀ ≠ 0) ∧
+          ∀ z ∈ closure (Set.range ι),
+            ∀ (i j : J),
+              Q476.GeomKernelHeight.vector p (x z) (y z) i * y z j ^ (m * (4 * b + 2 + 1)) =
+                Q476.GeomKernelHeight.vector p (x z) (y z) j * y z i ^ (m * (4 * b + 2 + 1))
+'Q476.GeomSurfaceCertificate.geometric_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.effectiveDML {n d : ℕ} (p : Fin (n + 1) → ℚ)
+  (hirr : Irreducible (Polynomial.X ^ (n + 1) - ∑ i, Polynomial.C (p i) * Polynomial.X ^ ↑i))
+  (E : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (F : Fin d → Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)) (P : Fin d → Fin (n + 1) → ℚ) (hne : P ≠ 0)
+  (target : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (h : Q476.Algo.LocalCharts.InputValid E F) (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr))
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) ⧸
+          Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (smooth : Q476.Algo.LocalCharts.SmoothSurface E) (dominant : Q476.Algo.LocalCharts.Dominant E F)
+  (gap : Q476.Algo.LocalCharts.RawDegreeGap E F) (target_homogeneous : ∀ q ∈ target, ∃ m, q.toMv.IsHomogeneous m)
+  (legal : ∃ x, Q476.Algo.LocalCharts.Trajectory E F (Q476.Growth.StructureTable.initialPoint ⋯ P hne) x) : List (ℕ × ℕ)
+'Q476.Algo.LocalCharts.effectiveDML' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.GeometricSearch.solve_iff.{u_1} {K : Type u_1} [Field K] [DecidableEq K] [CharZero K] [Encodable K] {n : ℕ}
+  (F : List (Q476.Algo.PolyExpr (Fin n) K)) :
+  Q476.Algo.GeometricSearch.solve F = true ↔ Q476.Algo.GeometricSearch.Geometric F
+'Q476.Algo.GeometricSearch.solve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.GeometricSearch.sat_iff.{u_1, u_2} {K : Type u_1} {L : Type u_2} [Field K] [Field L] [Algebra K L]
+  [IsAlgClosed L] {σ : Type} [DecidableEq σ] [DecidableEq K] [CharZero K] [Encodable K] (F : Q476.Algo.DNF σ K) :
+  Q476.Algo.GeometricSearch.sat F = true ↔ ∃ x, ∃ c ∈ F, Q476.Algo.GeometricSearch.HoldsOver c x
+'Q476.Algo.GeometricSearch.sat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GeomSelected.geometric_certificate_at_step.{u_1, u_2, u_3, u_4, u_5, u_6} {L : Type u_1} {E : Type u_2}
+  {X : Type u_3} {Z : Type u_4} {J : Type u_5} [Field L] [Field E] [Algebra L E] [Fintype J] [TopologicalSpace X]
+  [Nonempty X] [TopologicalSpace Z] (s : Q476.Algo.DegreeInput) (hJ : s.J = Fintype.card J) (ι : X → Z)
+  (x : Z → Fin 2 → J → L) (y : Z → J → L) (j₀ : J) (pivot : ∀ (u : X), y (ι u) j₀ ≠ 0)
+  (order : MonomialOrder ((_ : Fin 2) × J ⊕ J)) (irreducible : IsPreirreducible Set.univ)
+  (closed :
+    ∀ (p : MvPolynomial ((_ : Fin 2) × J ⊕ J) L),
+      IsClosed {u | (MvPolynomial.eval fun i => Q476.GeomSurfaceCertificate.coordinates (x ∘ ι) (y ∘ ι) i u) p = 0})
+  (surface : Algebra.trdeg L ↥(Q476.GeomChartField.B (Q476.GeomSurfaceCertificate.coordinates (x ∘ ι) (y ∘ ι))) = 2)
+  (R : Subalgebra L (X → L)) (a : (_ : Fin 2) × J ⊕ J → ↥R)
+  (ha : ∀ (i : (_ : Fin 2) × J ⊕ J), ↑(a i) = Q476.GeomSurfaceCertificate.coordinates (x ∘ ι) (y ∘ ι) i)
+  (η : ↥R →ₐ[L] E) (hη : Function.Injective ⇑η) (φ : E →ₐ[L] E) (f : J → E)
+  (h0 : ∀ (j : J), η (a (Sum.inl ⟨0, j⟩)) = f j) (h1 : ∀ (j : J), η (a (Sum.inr j)) = (φ ^ ↑s.step) (f j))
+  (h2 : ∀ (j : J), η (a (Sum.inl ⟨1, j⟩)) = (φ ^ ↑s.step) ((φ ^ ↑s.step) (f j))) (A : Submodule L E)
+  (hA : A = Submodule.span L (Set.range f)) (one : 1 ∈ A) (generates : Q476.GeomProjection.functionField A = ⊤)
+  (degrees : Q476.GeomSelected.DegreeData s A φ) (b : ℕ) (associated : b = s.δ ^ ↑s.step)
+  (projective_closed :
+    ∀ (m : ℕ) (r : MvPolynomial ((_ : Fin 2) × J ⊕ J) L),
+      Q476.GeomGraded.HasDegrees r (fun i => m * ![b, 1] i) (m + m * (4 * b + 2 + 1)) →
+        IsClosed {z | (MvPolynomial.eval (Q476.GeomLocal.coordinates (x z) (y z))) r = 0}) :
+  ∃ m p,
+    0 < m ∧
+      (∀ (j : J), Q476.GeomLocal.HasDegrees (p j) m ![b, 1]) ∧
+        (∃ u, Q476.GeomKernelHeight.vector p (x (ι u)) (y (ι u)) j₀ ≠ 0) ∧
+          ∀ z ∈ closure (Set.range ι),
+            ∀ (i j : J),
+              Q476.GeomKernelHeight.vector p (x z) (y z) i * y z j ^ (m * (4 * b + 2 + 1)) =
+                Q476.GeomKernelHeight.vector p (x z) (y z) j * y z i ^ (m * (4 * b + 2 + 1))
+'Q476.GeomSelected.geometric_certificate_at_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GeomArithmeticBridge.certificates.{u_1, u_2, u_3, u_4} {K : Type u_1} {L : Type u_2} [Field K] [NumberField K]
+  [Field L] {d : ℕ} {T : Type u_3} {U : Type u_4} [Finite T] [Finite U] [DecidableEq K] [DecidableEq L] [CharZero L]
+  [Encodable L] [IsAlgClosed L] [TopologicalSpace (Q476.Algo.NormalPoint L d)] [T1Space (Q476.Algo.NormalPoint L d)]
+  (φ : K →+* L) (k b degree m l : ℕ) (hm : 0 < m) (hl : 0 < l) (P : T → Q476.GeomArithmeticBridge.Vector L d 2)
+  (Q : U → Q476.GeomArithmeticBridge.Vector L d 1)
+  (hP : ∀ (t : T) (j : Fin d), Q476.GeomLocal.HasDegrees (P t j) m ![b, 1])
+  (hQ : ∀ (t : U) (j : Fin d), Q476.GeomLocal.HasDegrees (Q t j) l ![b ^ (degree + 1) * degree + 1])
+  (isolated : Set ((Fin d → L) × (Fin d → L))) (finite : isolated.Finite) :
+  ∃ A B,
+    1 ≤ A ∧
+      1 ≤ B ∧
+        ∀ (a : Q476.Algo.ProjectiveInput K d),
+          a.b = b →
+            a.degree = degree →
+              A ≤ a.tripleCoeff →
+                B ≤ a.pairCoeff →
+                  ∀ {s : ℕ} {components : Fin s → Q476.Algo.DNF (Fin d) L}
+                    (g : Q476.Algo.ComponentLoci φ a.charts k components),
+                    Q476.Algo.mapNormal φ a.P ∈ g.surface →
+                      (∀ (p q : Q476.Algo.NormalPoint K d),
+                          Q476.Algo.mapNormal φ p ∈ g.surface →
+                            Q476.Algo.projectiveStep a.charts p = some q → Q476.Algo.mapNormal φ q ∈ g.surface) →
+                        (∀ (p : Q476.Algo.NormalPoint K d),
+                            Q476.Algo.mapNormal φ p ∈ g.surface →
+                              a.atlas.numerical.exceptional p = true →
+                                ∃ c, (components c).Holds ↑(Q476.Algo.mapNormal φ p)) →
+                          (∀ (p q r : Q476.Algo.NormalPoint K d),
+                              Q476.Algo.mapNormal φ p ∈ g.surface →
+                                Q476.Algo.partialIterate (Q476.Algo.projectiveStep a.charts) k p = some q →
+                                  Q476.Algo.partialIterate (Q476.Algo.projectiveStep a.charts) k q = some r →
+                                    ¬a.atlas.numerical.exceptional p = true →
+                                      Q476.GeomArithmeticBridge.Detects φ P (m * (4 * b + 2 + 1)) ![↑p, ↑r] ↑q) →
+                            (∀ (p q : Q476.Algo.NormalPoint K d),
+                                Q476.Algo.mapNormal φ p ∈ g.surface →
+                                  Q476.Algo.partialIterate (Q476.Algo.projectiveStep a.charts) (k * (degree + 1)) p =
+                                      some q →
+                                    a.atlas.numerical.exceptional q = true →
+                                      (⇑φ ∘ ↑p, ⇑φ ∘ ↑q) ∉ isolated →
+                                        Q476.GeomArithmeticBridge.Detects φ Q (l * (1 + 1)) ![↑p] ↑q) →
+                              a.Certificates k g
+'Q476.GeomArithmeticBridge.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.ProjectiveInput.solveClosure_correct.{u_1, u_2, u_3} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K]
+  [Encodable K] {d s : ℕ} (a : Q476.Algo.ProjectiveInput K d) (degree : Q476.Algo.DegreeInput)
+  (associated : a.b = degree.δ ^ ↑degree.step) (components : Fin s → Q476.Algo.DNF (Fin d) (Q476.Algo.Closure.F K))
+  (loci :
+    Q476.Algo.ProjectiveLoci (List.map (Q476.Algo.mapChart (algebraMap K (Q476.Algo.Closure.F K))) a.charts) components)
+  (certificate :
+    degree.kernelGap a.b →
+      a.Certificates (↑degree.step)
+        (Q476.Algo.buildComponentLoci (algebraMap K (Q476.Algo.Closure.F K)) a.charts (↑degree.step) components loci))
+  (f : Q476.Algo.NormalPoint K d → Option (Q476.Algo.NormalPoint K d)) (defined : Q476.Algo.OrbitDefined f a.P)
+  (atlas : Q476.Algo.AtlasOnOrbit a.atlas.coords a.atlas.decode a.charts f a.P)
+  (models :
+    a.Models ⋯ (↑degree.step)
+      (Q476.Algo.componentTests (algebraMap K (Q476.Algo.Closure.F K)) a.charts (↑degree.step) components))
+  (equations : List (MvPolynomial (Fin d) K)) (eqs : List.map Q476.Algo.PolyExpr.toMv a.target = equations) (n : ℕ) :
+  Q476.Algo.Covers (a.solveClosure degree associated components loci certificate f defined atlas models) n ↔
+    ∃ Q, Q476.Algo.partialIterate f n a.P = some Q ∧ ∀ p ∈ equations, (MvPolynomial.eval ↑Q) p = 0
+'Q476.Algo.ProjectiveInput.solveClosure_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.uniform_denominator.{u_1, u_2} {K : Type u_1} [Field K] (L : Type u_2) [Field L] [Algebra K L]
+  {d : ℕ} (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K) :
+  ∃ N,
+    ∀ (x : Fin d → L) (j : Fin d),
+      Q476.Algo.LocalCharts.Jet E F N x j →
+        ∃ v,
+          (MvPolynomial.aeval x) v ≠ 0 ∧
+            ∀ (i : Fin d), v * (F i).toMv ∈ Ideal.span (insert (F j).toMv (Q476.Algo.PolyExpr.toMv '' {q | q ∈ E}))
+'Q476.Algo.LocalCharts.uniform_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.rationalStep_iff.{u_1} {K : Type u_1} [Field K] [DecidableEq K] [CharZero K] [Encodable K] {d : ℕ}
+  (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) (p q : Q476.Algo.NormalPoint K d) :
+  Q476.Algo.LocalCharts.rationalStep E F h p = some q ↔
+    ∃ v,
+      (∀ (P : MvPolynomial (Fin d) K), v ((Q476.Algo.LocalCharts.coordinateMap E) P) = (MvPolynomial.eval ↑p) P) ∧
+        Q476.Algo.LocalCharts.Represents (Q476.Algo.LocalCharts.classes (Q476.Algo.LocalCharts.coordinateMap E) F) v q
+'Q476.Algo.LocalCharts.rationalStep_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.Instance.branchCertificates.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K]
+  {d : ℕ} (a : Q476.Algo.Instance K d) (p : Q476.Algo.Proposal K d) (N : ℕ)
+  (bound : Q476.Algo.HasCurveBound (a.exceptionalOver p) N) (agree : a.chartAgreement) (stable : a.chartStability)
+  (hp : a.accept p = true) (start : a.surface.Holds ↑a.P) :
+  (a.accepted p hp).input.Certificates p.step (a.branchData p N bound agree stable)
+'Q476.Algo.Instance.branchCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Growth.powerFieldData {n : ℕ} (p : Fin (n + 1) → ℚ)
+  (hirr : Irreducible (Polynomial.X ^ (n + 1) - ∑ i, Polynomial.C (p i) * Polynomial.X ^ ↑i)) :
+  Q476.Growth.FieldData (Q476.Growth.PowerField p hirr)
+'Q476.Growth.powerFieldData' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GeometricInterpolation.finite_pairs.{u_1, u_2} {K : Type u_1} {L : Type u_2} [Field K] [Field L] [Algebra K L]
+  {d : ℕ} [Algebra.IsAlgebraic K L] (B : ℕ) (S : Set (Q476.Algo.NormalPoint L d × Q476.Algo.NormalPoint L d))
+  (hs : S.Finite) :
+  ∃ N,
+    ∀ m ≥ N,
+      ∃ n P,
+        (∀ (i : Fin n) (j : Fin d), Q476.GeomLocal.HasDegrees (P i j) m ![B]) ∧
+          ∀ (p q : Q476.Algo.NormalPoint L d),
+            (p, q) ∈ S →
+              ∃ i, Q476.Algo.VectorCert.WorksMv (fun j => (MvPolynomial.map (algebraMap K L)) (P i j)) ![↑p] (↑q) m 1
+'Q476.GeometricInterpolation.finite_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.proper_dimension.{u_1} {X : Type u_1} [TopologicalSpace X] [IrreducibleSpace X]
+  (dim : topologicalKrullDim X ≤ 2) (S : Set X) (closed : IsClosed S) (proper : S ≠ Set.univ) :
+  topologicalKrullDim ↑S ≤ 1
+'Q476.Algo.proper_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.Instance.solve_selected.{u_1, u_2} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K]
+  {d : ℕ} (a : Q476.Algo.Instance K d) (possible : ∃ p, a.accept p = true) (N : ℕ)
+  (bound : Q476.Algo.HasCurveBound (a.exceptionalOver ↑(a.select possible)) N) (agree : a.chartAgreement)
+  (stable : a.chartStability) (start : a.surface.Holds ↑a.P)
+  (f : Q476.Algo.NormalPoint K d → Option (Q476.Algo.NormalPoint K d)) (defined : Q476.Algo.OrbitDefined f a.P)
+  (atlas : Q476.Algo.AtlasOnOrbit Subtype.val Q476.Algo.decode a.charts f a.P)
+  (checked :
+    (a.accepted ↑(a.select possible) ⋯).input.Checked ⋯ (↑(a.select possible)).step
+      (Q476.Algo.componentTests (algebraMap K (Q476.Algo.Closure.F K)) a.charts (↑(a.select possible)).step
+        (a.geometricBranches (↑(a.select possible)) N))) :
+  { answer //
+    ∀ (n : ℕ),
+      Q476.Algo.Covers answer n ↔
+        ∃ Q,
+          Q476.Algo.partialIterate f n a.P = some Q ∧
+            ∀ p ∈ List.map Q476.Algo.PolyExpr.toMv a.target, (MvPolynomial.eval ↑Q) p = 0 }
+'Q476.Algo.Instance.solve_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.Instance.possible_of_families.{u_1, u_2, u_3, u_4} {K : Type u_1} {L : Type u_2} {ι : Type u_3} {κ : Type u_4}
+  [Field K] [NumberField K] [DecidableEq K] [Encodable K] [Field L] [DecidableEq L] [Algebra K L] [IsAlgClosed L]
+  {d : ℕ} (a : Q476.Algo.Instance K d) (step b degree triplePower pairPower : ℕ)
+  (projected : List (List (Q476.Algo.PolyExpr (Fin d) K)))
+  (P : ι → Fin d → MvPolynomial (Q476.Algo.VectorCert.Vars 2 d) K)
+  (Q : κ → Fin d → MvPolynomial (Q476.Algo.VectorCert.Vars 1 d) K) (stepPos : 0 < step) (bPos : 1 ≤ b)
+  (mPos : 0 < triplePower) (lPos : 0 < pairPower) (homogeneous : ∀ f ∈ projected, ∀ p ∈ f, ∃ n, p.toMv.IsHomogeneous n)
+  (hdP : ∀ (i : ι) (j : Fin d), Q476.GeomLocal.HasDegrees (P i j) triplePower ![b, 1])
+  (hdQ : ∀ (i : κ) (j : Fin d), Q476.GeomLocal.HasDegrees (Q i j) pairPower ![b ^ (degree + 1) * degree + 1])
+  (proper :
+    ∃ x,
+      (Q476.Algo.DNF.baseChange (algebraMap K L) a.surface).Holds ↑x ∧
+        ¬(Q476.Algo.DNF.baseChange (algebraMap K L) (Q476.Algo.exceptionFormula a.target projected)).Holds ↑x)
+  (triple :
+    ∀ (x y z : Q476.Algo.NormalPoint L d),
+      (Q476.Algo.DNF.baseChange (algebraMap K L) a.surface).Holds ↑x →
+        Q476.Algo.partialIterate (Q476.Algo.projectiveStep (List.map (Q476.Algo.mapChart (algebraMap K L)) a.charts))
+              step x =
+            some y →
+          Q476.Algo.partialIterate (Q476.Algo.projectiveStep (List.map (Q476.Algo.mapChart (algebraMap K L)) a.charts))
+                step y =
+              some z →
+            ¬(Q476.Algo.DNF.baseChange (algebraMap K L) (Q476.Algo.exceptionFormula a.target projected)).Holds ↑x →
+              ∃ i,
+                Q476.Algo.VectorCert.WorksMv (fun j => (MvPolynomial.map (algebraMap K L)) (P i j)) ![↑x, ↑z] (↑y)
+                  triplePower (4 * b + 2))
+  (pair :
+    ∀ (x y : Q476.Algo.NormalPoint L d),
+      (Q476.Algo.DNF.baseChange (algebraMap K L) a.surface).Holds ↑x →
+        Q476.Algo.partialIterate (Q476.Algo.projectiveStep (List.map (Q476.Algo.mapChart (algebraMap K L)) a.charts))
+              (step * (degree + 1)) x =
+            some y →
+          (Q476.Algo.DNF.baseChange (algebraMap K L) (Q476.Algo.exceptionFormula a.target projected)).Holds ↑y →
+            ∃ i,
+              Q476.Algo.VectorCert.WorksMv (fun j => (MvPolynomial.map (algebraMap K L)) (Q i j)) ![↑x] (↑y) pairPower
+                1)
+  [Finite ι] [Finite κ] : ∃ p, a.accept p = true
+'Q476.Algo.Instance.possible_of_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.atlas_halts.{u_1} {K : Type u_1} [Field K] [DecidableEq K] [CharZero K] [Encodable K] {d : ℕ}
+  (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) :
+  ∃ n, Q476.Algo.LocalCharts.accepts E F (Q476.Algo.LocalCharts.checkCover E F) n = true
+'Q476.Algo.LocalCharts.atlas_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.solveRational.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K] {d : ℕ}
+  (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) (table : Q476.Growth.RationalTable K) (P : Q476.Algo.NormalPoint K d)
+  (target : List (Q476.Algo.PolyExpr (Fin d) K)) (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (legal : Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) P)
+  (possible :
+    (Q476.Algo.LocalCharts.rationalInstance E F h table P target).ProperTarget →
+      ∃ p, (Q476.Algo.LocalCharts.rationalInstance E F h table P target).accept p = true)
+  (N : (Q476.Algo.LocalCharts.rationalInstance E F h table P target).ProperTarget → ℕ)
+  (bound :
+    ∀ (hp : (Q476.Algo.LocalCharts.rationalInstance E F h table P target).ProperTarget),
+      Q476.Algo.HasCurveBound
+        ((Q476.Algo.LocalCharts.rationalInstance E F h table P target).exceptionalOver
+          ↑((Q476.Algo.LocalCharts.rationalInstance E F h table P target).select ⋯))
+        (N hp))
+  (v : Q476.CurveBranchSearch.Verifier (Q476.Algo.Closure.F K) d)
+  (complete :
+    ∀ (hp : (Q476.Algo.LocalCharts.rationalInstance E F h table P target).ProperTarget),
+      (Q476.Algo.LocalCharts.rationalInstance E F h table P target).CompleteOnBranches v
+        (↑((Q476.Algo.LocalCharts.rationalInstance E F h table P target).select ⋯)) (N hp)) :
+  { answer //
+    ∀ (n : ℕ),
+      Q476.Algo.Covers answer n ↔
+        ∃ Q,
+          Q476.Algo.partialIterate (Q476.Algo.LocalCharts.rationalStep E F h) n P = some Q ∧
+            ∀ p ∈ List.map Q476.Algo.PolyExpr.toMv target, (MvPolynomial.eval ↑Q) p = 0 }
+'Q476.Algo.LocalCharts.solveRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.cone_surface.{u_1} {L : Type u_1} [Field L] {d : ℕ} [IsAlgClosed L] (S : Set (Q476.Algo.NormalPoint L d))
+  (I : Ideal (MvPolynomial (Fin d) L)) (hp : I.IsPrime)
+  (hg : Ideal.IsHomogeneous (MvPolynomial.homogeneousSubmodule (Fin d) L) I)
+  (hd : Algebra.trdeg L (MvPolynomial (Fin d) L ⧸ I) = 3)
+  (eq : ∀ (x : Q476.Algo.NormalPoint L d), x ∈ S ↔ ↑x ∈ MvPolynomial.zeroLocus L I) :
+  IsClosed S ∧ IrreducibleSpace ↑S ∧ topologicalKrullDim ↑S ≤ 2
+'Q476.Algo.cone_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.solveEquations.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K]
+  {d : ℕ} (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) (table : Q476.Growth.RationalTable K) (P : Q476.Algo.NormalPoint K d)
+  (target : List (Q476.Algo.PolyExpr (Fin d) K)) (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F K)
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F K) ⧸ Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (target_homogeneous : ∀ q ∈ target, ∃ n, q.toMv.IsHomogeneous n)
+  (legal : Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) P)
+  (possible :
+    (Q476.Algo.LocalCharts.rationalInstance E F h table P target).ProperTarget →
+      ∃ p, (Q476.Algo.LocalCharts.rationalInstance E F h table P target).accept p = true)
+  (v : Q476.CurveBranchSearch.Verifier (Q476.Algo.Closure.F K) d) (complete : Q476.Algo.CompleteOnCurves v) :
+  { answer //
+    ∀ (n : ℕ),
+      Q476.Algo.Covers answer n ↔
+        ∃ Q,
+          Q476.Algo.partialIterate (Q476.Algo.LocalCharts.rationalStep E F h) n P = some Q ∧
+            ∀ p ∈ List.map Q476.Algo.PolyExpr.toMv target, (MvPolynomial.eval ↑Q) p = 0 }
+'Q476.Algo.LocalCharts.solveEquations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.Instance.curveBound_spec.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K] {d : ℕ}
+  (a : Q476.Algo.Instance K d) (p : Q476.Algo.Proposal K d) (ha : a.GeometricInput) (hp : a.accept p = true) :
+  Q476.Algo.HasCurveBound (a.exceptionalOver p) (a.curveBound p ha hp)
+'Q476.Algo.Instance.curveBound_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.Instance.dynamics_of_cone.{u} {K : Type u} [Field K] [NumberField K] [DecidableEq K] [Encodable K] {d : ℕ}
+  (a : Q476.Algo.Instance K d) (geom : a.GeometricInput) (agree : a.chartAgreement) (stable : a.chartStability)
+  (dom : a.Dominant) (I : Ideal (MvPolynomial (Fin d) (Q476.Algo.Closure.F K))) [I.IsPrime]
+  (hom : Ideal.IsHomogeneous (MvPolynomial.homogeneousSubmodule (Fin d) (Q476.Algo.Closure.F K)) I)
+  (dim : Algebra.trdeg (Q476.Algo.Closure.F K) (MvPolynomial (Fin d) (Q476.Algo.Closure.F K) ⧸ I) = 3)
+  (locus :
+    ∀ (x : Q476.Algo.NormalPoint (Q476.Algo.Closure.F K) d),
+      x ∈ Q476.Algo.geometricSurface (algebraMap K (Q476.Algo.Closure.F K)) a.surface ↔
+        ↑x ∈ MvPolynomial.zeroLocus (Q476.Algo.Closure.F K) I)
+  (small : a.SmallTopologicalDegree I) : Nonempty a.Dynamics
+'Q476.Algo.Instance.dynamics_of_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.solveDynamics {n d : ℕ} (p : Fin (n + 1) → ℚ)
+  (hirr : Irreducible (Polynomial.X ^ (n + 1) - ∑ i, Polynomial.C (p i) * Polynomial.X ^ ↑i))
+  (E : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (F : Fin d → Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)) (h : Q476.Algo.LocalCharts.InputValid E F)
+  (P : Fin d → Fin (n + 1) → ℚ) (hne : P ≠ 0)
+  (target : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F) (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr))
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) ⧸
+          Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (target_homogeneous : ∀ q ∈ target, ∃ m, q.toMv.IsHomogeneous m)
+  (legal :
+    Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) (Q476.Growth.StructureTable.initialPoint ⋯ P hne))
+  (dyn : (Q476.Algo.LocalCharts.powerInstance p hirr E F h P hne target).HasCoveredDynamics)
+  (v : Q476.CurveBranchSearch.Verifier (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) d)
+  (complete : Q476.Algo.CompleteOnCurves v) :
+  { answer //
+    ∀ (m : ℕ),
+      Q476.Algo.Covers answer m ↔
+        ∃ Q,
+          Q476.Algo.partialIterate (Q476.Algo.LocalCharts.rationalStep E F h) m
+                (Q476.Growth.StructureTable.initialPoint ⋯ P hne) =
+              some Q ∧
+            ∀ q ∈ List.map Q476.Algo.PolyExpr.toMv target, (MvPolynomial.eval ↑Q) q = 0 }
+'Q476.Algo.LocalCharts.solveDynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GenericDegrees.degrees.{u_1, u_2} {L : Type u_1} {E : Type u_2} [Field L] [DecidableEq L] [Field E] [Algebra L E]
+  {d t : ℕ} {charts : List (Fin d → Q476.Algo.PolyExpr (Fin d) L)} {components : Fin t → Q476.Algo.DNF (Fin d) L}
+  (g : Q476.Algo.ProjectiveLoci charts components) (hirr : IsIrreducible g.surface)
+  (hdom : g.surface ⊆ closure (Q476.Algo.definedValue charts '' (g.surface ∩ Q476.Algo.atlasDomain charts))) (j : Fin d)
+  (least : IsLeast {i | ∃ z ∈ g.surface, ↑z i ≠ 0} j) (f : Fin d → E) (source : Q476.GeomGenericSource.Generic g j f)
+  (generates : IntermediateField.adjoin L (Set.range f) = ⊤) (dim : Algebra.trdeg L E = 2) (φ : E →ₐ[L] E)
+  (c : Fin d → Q476.Algo.PolyExpr (Fin d) L) (hc : c ∈ charts) (r : E) (hr : r ≠ 0)
+  (action : ∀ (i : Fin d), (MvPolynomial.aeval f) (c i).toMv = r * φ (f i))
+  (growth : Q476.Algo.MixedGrowth (Submodule.span L (Set.range f)) φ) :
+  ∃ s,
+    s.J = d ∧ s.δ = Module.finrank (↥φ.fieldRange) E ∧ Q476.GeomSelected.DegreeData s (Submodule.span L (Set.range f)) φ
+'Q476.GenericDegrees.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GenericPositive.has_mixed.{u_1, u_2} {L : Type u_1} {E : Type u_2} [Field L] [Field E] [Algebra L E]
+  (A : Submodule L E) [FiniteDimensional L ↥A] (one : 1 ∈ A) (gen : Q476.GeomProjection.functionField A = ⊤)
+  (dim : Algebra.trdeg L E = 2) (φ : E →ₐ[L] E) (k : ℕ)
+  (poly : Q476.GenericQuadratic.PolynomialLaw (Q476.Algo.mixedHilbert A φ k)) :
+  ∃ D,
+    1 ≤ D ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        Q476.Algo.mixedHilbert A φ k (n + 1) (n + 1) + Q476.Algo.mixedHilbert A φ k n n =
+          Q476.Algo.mixedHilbert A φ k (n + 1) n + Q476.Algo.mixedHilbert A φ k n (n + 1) + D
+'Q476.GenericPositive.has_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.graphDegree_spec.{u_1, u_2} {L : Type u_1} {E : Type u_2} [Field L] [Field E] [Algebra L E]
+  (A : Submodule L E) [FiniteDimensional L ↥A] (one : 1 ∈ A) (gen : Q476.GeomProjection.functionField A = ⊤)
+  (dim : Algebra.trdeg L E = 2) (φ : E →ₐ[L] E) (k : ℕ)
+  (poly : Q476.GenericQuadratic.PolynomialLaw (Q476.Algo.mixedHilbert A φ k)) :
+  1 ≤ Q476.Algo.graphDegree A φ k ∧
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      Q476.Algo.mixedHilbert A φ k (n + 1) (n + 1) + Q476.Algo.mixedHilbert A φ k n n =
+        Q476.Algo.mixedHilbert A φ k (n + 1) n + Q476.Algo.mixedHilbert A φ k n (n + 1) + Q476.Algo.graphDegree A φ k
+'Q476.Algo.graphDegree_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.dynamics_of_gap.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K]
+  {d : ℕ} (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  [prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime] (h : Q476.Algo.LocalCharts.InputValid E F)
+  (table : Q476.Growth.RationalTable K) (P : Q476.Algo.NormalPoint K d) (target : List (Q476.Algo.PolyExpr (Fin d) K))
+  (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F K)
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F K) ⧸ Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (target_homogeneous : ∀ q ∈ target, ∃ m, q.toMv.IsHomogeneous m) (dominant : Q476.Algo.LocalCharts.Dominant E F)
+  (gap : Q476.Algo.LocalCharts.RawDegreeGap E F) :
+  Nonempty (Q476.Algo.LocalCharts.rationalInstance E F h table P target).Dynamics
+'Q476.Algo.LocalCharts.dynamics_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GeomSmoothTransfer.local_valuation.{u} {L : Type u} [Field L] {d : ℕ} [CharZero L]
+  (S : Set (Q476.Algo.NormalPoint L d)) (smooth : Q476.GeomSmoothTransfer.Smooth S) :
+  Q476.GeomLocalValuation.Condition S
+'Q476.GeomSmoothTransfer.local_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.GeomDynamicsCover.graph_cover_local.{u} {K : Type u} [Field K] [NumberField K] [DecidableEq K] [Encodable K]
+  {d : ℕ} (a : Q476.Algo.Instance K d) (geom : a.GeometricInput) (agree : a.chartAgreement) (stable : a.chartStability)
+  (localVal : Q476.GeomLocalValuation.Condition (Q476.GeomCoverCore.surface a)) (w : a.Dynamics) :
+  Q476.GeomReturnLocus.GraphCover a (↑w.sequence.step) (w.sequence.δ ^ ↑w.sequence.step)
+'Q476.GeomDynamicsCover.graph_cover_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.CurveUnified.complete.{u} {L : Type u} [Field L] [DecidableEq L] [CharZero L] [Encodable L] [IsAlgClosed L]
+  [Algebra ℚ L] [Algebra.IsAlgebraic ℚ L] {d : ℕ} (code : L → ℕ) (error : WeierstrassCurve L → ℕ)
+  (accurate : Q476.CurveEllipticEscape.Accurate code error) (expanding : Q476.CurveBranchSearch.Verifier L d)
+  (proper : Q476.CurveUnified.OnProperEmbeddings expanding) :
+  Q476.Algo.CompleteOnCurves (Q476.CurveUnified.verifier code error accurate expanding)
+'Q476.CurveUnified.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.solveEquations_from_cone.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K]
+  [Encodable K] {d : ℕ} (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) (table : Q476.Growth.RationalTable K) (P : Q476.Algo.NormalPoint K d)
+  (target : List (Q476.Algo.PolyExpr (Fin d) K)) (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F K)
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F K) ⧸ Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (target_homogeneous : ∀ q ∈ target, ∃ n, q.toMv.IsHomogeneous n)
+  (legal : Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) P)
+  (dominant : Q476.Algo.LocalCharts.Dominant E F) (small : Q476.Algo.LocalCharts.SmallTopologicalDegree E F)
+  (covered :
+    ∀ (w : (Q476.Algo.LocalCharts.rationalInstance E F h table P target).Dynamics),
+      Q476.GeomReturnLocus.GraphCover (Q476.Algo.LocalCharts.rationalInstance E F h table P target) (↑w.sequence.step)
+        (w.sequence.δ ^ ↑w.sequence.step))
+  (v : Q476.CurveBranchSearch.Verifier (Q476.Algo.Closure.F K) d) (complete : Q476.Algo.CompleteOnCurves v) :
+  { answer //
+    ∀ (n : ℕ),
+      Q476.Algo.Covers answer n ↔
+        ∃ Q,
+          Q476.Algo.partialIterate (Q476.Algo.LocalCharts.rationalStep E F h) n P = some Q ∧
+            ∀ q ∈ List.map Q476.Algo.PolyExpr.toMv target, (MvPolynomial.eval ↑Q) q = 0 }
+'Q476.Algo.LocalCharts.solveEquations_from_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.solveSmooth.{u_1} {K : Type u_1} [Field K] [NumberField K] [DecidableEq K] [Encodable K] {d : ℕ}
+  (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) (table : Q476.Growth.RationalTable K) (P : Q476.Algo.NormalPoint K d)
+  (target : List (Q476.Algo.PolyExpr (Fin d) K)) (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F K)
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F K) ⧸ Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (smooth : Q476.Algo.LocalCharts.SmoothSurface E) (dominant : Q476.Algo.LocalCharts.Dominant E F)
+  (gap : Q476.Algo.LocalCharts.RawDegreeGap E F) (target_homogeneous : ∀ q ∈ target, ∃ n, q.toMv.IsHomogeneous n)
+  (legal : Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) P)
+  (v : Q476.CurveBranchSearch.Verifier (Q476.Algo.Closure.F K) d) (complete : Q476.Algo.CompleteOnCurves v) :
+  { answer //
+    ∀ (n : ℕ),
+      Q476.Algo.Covers answer n ↔
+        ∃ Q,
+          Q476.Algo.partialIterate (Q476.Algo.LocalCharts.rationalStep E F h) n P = some Q ∧
+            ∀ q ∈ List.map Q476.Algo.PolyExpr.toMv target, (MvPolynomial.eval ↑Q) q = 0 }
+'Q476.Algo.LocalCharts.solveSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.solvePowerSmooth {n d : ℕ} (p : Fin (n + 1) → ℚ)
+  (hirr : Irreducible (Polynomial.X ^ (n + 1) - ∑ i, Polynomial.C (p i) * Polynomial.X ^ ↑i))
+  (E : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (F : Fin d → Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)) (h : Q476.Algo.LocalCharts.InputValid E F)
+  (P : Fin d → Fin (n + 1) → ℚ) (hne : P ≠ 0)
+  (target : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F) (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr))
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) ⧸
+          Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (smooth : Q476.Algo.LocalCharts.SmoothSurface E) (dominant : Q476.Algo.LocalCharts.Dominant E F)
+  (gap : Q476.Algo.LocalCharts.RawDegreeGap E F) (target_homogeneous : ∀ q ∈ target, ∃ m, q.toMv.IsHomogeneous m)
+  (legal :
+    Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) (Q476.Growth.StructureTable.initialPoint ⋯ P hne))
+  (code : Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr) → ℕ)
+  (error : WeierstrassCurve (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) → ℕ)
+  (accurate : Q476.CurveEllipticEscape.Accurate code error)
+  (expanding : Q476.CurveBranchSearch.Verifier (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) d)
+  (proper : Q476.CurveUnified.OnProperEmbeddings expanding) :
+  { answer //
+    ∀ (m : ℕ),
+      Q476.Algo.Covers answer m ↔
+        ∃ Q,
+          Q476.Algo.partialIterate (Q476.Algo.LocalCharts.rationalStep E F h) m
+                (Q476.Growth.StructureTable.initialPoint ⋯ P hne) =
+              some Q ∧
+            ∀ q ∈ List.map Q476.Algo.PolyExpr.toMv target, (MvPolynomial.eval ↑Q) q = 0 }
+'Q476.Algo.LocalCharts.solvePowerSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.effectiveDML_correct {n d : ℕ} (p : Fin (n + 1) → ℚ)
+  (hirr : Irreducible (Polynomial.X ^ (n + 1) - ∑ i, Polynomial.C (p i) * Polynomial.X ^ ↑i))
+  (E : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (F : Fin d → Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)) (P : Fin d → Fin (n + 1) → ℚ) (hne : P ≠ 0)
+  (target : List (Q476.Algo.PolyExpr (Fin d) (Q476.Growth.PowerField p hirr)))
+  (h : Q476.Algo.LocalCharts.InputValid E F) (selfMap : Q476.Algo.LocalCharts.PreservesSurface E F)
+  (prime : (Q476.Algo.LocalCharts.geometricIdeal E).IsPrime)
+  (dimension :
+    Algebra.trdeg (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr))
+        (MvPolynomial (Fin d) (Q476.Algo.Closure.F (Q476.Growth.PowerField p hirr)) ⧸
+          Q476.Algo.LocalCharts.geometricIdeal E) =
+      3)
+  (smooth : Q476.Algo.LocalCharts.SmoothSurface E) (dominant : Q476.Algo.LocalCharts.Dominant E F)
+  (gap : Q476.Algo.LocalCharts.RawDegreeGap E F) (target_homogeneous : ∀ q ∈ target, ∃ m, q.toMv.IsHomogeneous m)
+  (legal : ∃ x, Q476.Algo.LocalCharts.Trajectory E F (Q476.Growth.StructureTable.initialPoint ⋯ P hne) x)
+  (x : ℕ → Q476.Algo.NormalPoint (Q476.Growth.PowerField p hirr) d)
+  (hx : Q476.Algo.LocalCharts.Trajectory E F (Q476.Growth.StructureTable.initialPoint ⋯ P hne) x) (m : ℕ) :
+  (∃
+      a ∈
+        Q476.Algo.LocalCharts.effectiveDML p hirr E F P hne target h selfMap prime dimension smooth dominant gap
+          target_homogeneous legal,
+      ∃ t, m = a.1 + a.2 * t) ↔
+    ∀ q ∈ target, (MvPolynomial.eval ↑(x m)) q.toMv = 0
+'Q476.Algo.LocalCharts.effectiveDML_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.Absolute.accurate.{u_1} {L : Type u_1} [Field L] [CharZero L] [Algebra ℚ L] [DecidableEq L]
+  [Algebra.IsAlgebraic ℚ L] (E : IntermediateField ℚ L) (finite : FiniteDimensional ℚ ↥E) (x : ↥E) :
+  Height.logHeight₁ x / ↑(Height.totalWeight ↥E) ≤ ↑(Q476.Algo.Absolute.code ↑x) ∧
+    ↑(Q476.Algo.Absolute.code ↑x) ≤ Height.logHeight₁ x / ↑(Height.totalWeight ↥E) + 4
+'Q476.Algo.Absolute.accurate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.CurveTotal.complete.{u_1} {L : Type u_1} [Field L] [DecidableEq L] [CharZero L] [Encodable L] [IsAlgClosed L]
+  [Algebra ℚ L] [Algebra.IsAlgebraic ℚ L] {d : ℕ} : Q476.Algo.CompleteOnCurves Q476.CurveTotal.verifier
+'Q476.CurveTotal.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q476.Algo.LocalCharts.trajectory_iff.{u_1} {K : Type u_1} [Field K] [DecidableEq K] [CharZero K] [Encodable K] {d : ℕ}
+  (E : List (Q476.Algo.PolyExpr (Fin d) K)) (F : Fin d → Q476.Algo.PolyExpr (Fin d) K)
+  (h : Q476.Algo.LocalCharts.InputValid E F) (P : Q476.Algo.NormalPoint K d) :
+  (∃ x, Q476.Algo.LocalCharts.Trajectory E F P x) ↔ Q476.Algo.OrbitDefined (Q476.Algo.LocalCharts.rationalStep E F h) P
+'Q476.Algo.LocalCharts.trajectory_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

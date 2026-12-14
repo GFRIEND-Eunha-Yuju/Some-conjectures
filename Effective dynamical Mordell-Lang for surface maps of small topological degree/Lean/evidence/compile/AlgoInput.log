@@ -1,0 +1,4 @@
+Q476/AlgoInput.lean:63:4: warning: Unused tactic linter: `change
+  partialIterate (atlasStep coords decode charts) (n + 1) P = partialIterate f (n + 1) P` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

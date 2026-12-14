@@ -1,0 +1,16 @@
+Q476/AlgoAccepted.lean:31:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.Instance.homogeneousTest_iff`:
+  [NumberField K]
+  [Encodable K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [Encodable K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/AlgoAccepted.lean:90:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.Instance.accepted_certificates`:
+  [CharZero L]
+  [Encodable L]
+  [IsAlgClosed L]
+  [T1Space (NormalPoint L d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] [Encodable L] [IsAlgClosed L] [T1Space (NormalPoint L d)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

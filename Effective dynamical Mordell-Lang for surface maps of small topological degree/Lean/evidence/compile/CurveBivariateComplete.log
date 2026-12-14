@@ -1,0 +1,3 @@
+Q476/CurveBivariateComplete.lean:24:2: warning: Try this: intro C H charts j r surface g F field alg curve ess a E σ proper gen coords pull notWhole x inj first run
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`

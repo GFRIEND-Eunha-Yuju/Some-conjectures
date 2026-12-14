@@ -1,0 +1,9 @@
+Q476/GeomArithmeticBridge.lean:38:0: warning: automatically included section variable(s) unused in theorem `Q476.GeomArithmeticBridge.certificates`:
+  [CharZero L]
+  [Encodable L]
+  [IsAlgClosed L]
+  [T1Space (NormalPoint L d)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] [Encodable L] [IsAlgClosed L] [T1Space (NormalPoint L d)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

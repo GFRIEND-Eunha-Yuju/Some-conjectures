@@ -1,0 +1,27 @@
+Q476/GeomFiniteWitness.lean:21:0: warning: automatically included section variable(s) unused in theorem `Q476.GeomPointwise.Witness.mono`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeomFiniteWitness.lean:35:8: warning: automatically included section variable(s) unused in theorem `_private.Q476.GeomFiniteWitness.0.Q476.GeomFiniteWitness.support_scale`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeomFiniteWitness.lean:100:8: warning: automatically included section variable(s) unused in theorem `_private.Q476.GeomFiniteWitness.0.Q476.GeomFiniteWitness.eval_pair`:
+  [NumberField K]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeomFiniteWitness.lean:140:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

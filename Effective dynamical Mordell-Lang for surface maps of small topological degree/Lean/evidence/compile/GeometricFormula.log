@@ -1,0 +1,32 @@
+Q476/GeometricFormula.lean:17:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Q476/GeometricFormula.lean:31:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at he
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Q476/GeometricFormula.lean:34:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.GeometricSearch.eval_reindex`:
+  [IsAlgClosed L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeometricFormula.lean:38:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.GeometricSearch.eval_agree`:
+  [IsAlgClosed L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeometricFormula.lean:82:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.GeometricSearch.nonvanishing`:
+  [IsAlgClosed L]
+  [DecidableEq σ]
+  [DecidableEq K]
+  [CharZero K]
+  [Encodable K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed L] [DecidableEq σ] [DecidableEq K] [CharZero K] [Encodable K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

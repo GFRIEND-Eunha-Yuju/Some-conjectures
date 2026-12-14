@@ -1,0 +1,20 @@
+Q476/GeomMonomials.lean:69:0: warning: automatically included section variable(s) unused in theorem `Q476.GeomMonomials.actual_product`:
+  [(i : Fin 2) → Fintype (D i)]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : Fin 2) → Fintype (D i)] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeomMonomials.lean:77:0: warning: automatically included section variable(s) unused in theorem `Q476.GeomMonomials.vector_add`:
+  [(i : Fin 2) → Fintype (D i)]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : Fin 2) → Fintype (D i)] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/GeomMonomials.lean:93:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Q476/GeomMonomials.lean:93:45: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

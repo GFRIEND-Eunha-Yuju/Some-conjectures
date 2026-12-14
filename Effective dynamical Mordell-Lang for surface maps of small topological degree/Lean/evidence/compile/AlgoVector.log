@@ -1,0 +1,13 @@
+Q476/AlgoVector.lean:69:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.VectorCert.validate_iff`:
+  [Field K]
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q476/AlgoVector.lean:81:0: warning: automatically included section variable(s) unused in theorem `Q476.Algo.VectorCert.witness_of_works`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

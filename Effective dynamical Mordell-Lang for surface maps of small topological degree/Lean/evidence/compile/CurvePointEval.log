@@ -1,0 +1,13 @@
+Q476/CurvePointEval.lean:174:21: warning: `finrank_eq_one_iff_of_nonzero'` has been deprecated: Use `finrank_eq_one_iff_of_ne_zero'` instead
+
+Hint: Replace the deprecated name:
+  finrank_eq_one_iff_of_no̵n̵e̲_̲zero'
+Q476/CurvePointEval.lean:160:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q476/CurvePointEval.lean:160:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q476/CurvePointEval.lean:160:8: warning: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
