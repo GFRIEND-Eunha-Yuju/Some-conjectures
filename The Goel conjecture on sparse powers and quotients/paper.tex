@@ -1,0 +1,1070 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\setlength{\emergencystretch}{2em}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
+\hypersetup{pdftitle={The Goel conjecture on sparse powers and quotients},pdfauthor={Ziyu Neroli}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\result}[2]{\par\medskip\noindent\textbf{Theorem~\ref{#1}.}\ \textit{#2}\par\medskip}
+\newcommand{\powerstatement}{Given a simple recurrence $a$ over $K$ and an integer $d\ge2$, one can compute a step $W\ge1$ and a bound $N$ with the following alternative on each progression $Wm+r$. Either the algorithm constructs a simple recurrence $b_r$ over $K$ satisfying
+\[
+                   a(Wm+r)=b_r(m)^d\qquad(m\in\N),
+\]
+or it lists all the power hits on that progression, each at an index $n\le N$.}
+\newcommand{\quotientstatement}{Given recurrences $F,G$ over $K$ and a finite set $S$ of finite places, one can compute a step $W\ge1$ and determine exactly which progressions admit a multiplier identity. On each such progression the algorithm constructs the quotient recurrence for every nonzero collected coefficient of the denominator as multiplier, with coefficient degree bounded by that of $F$. It computes a bound for all quotient hits on the other progressions and lists them all.}
+\newcommand{\simplestatement}{Given a recurrence $F$, a simple recurrence $G$ over $K$ and a finite set $S$ of finite places, one can compute the set of all quotient hits as a finite set and finitely many arithmetic progressions.}
+
+\title{The Goel conjecture on sparse powers and quotients}
+\author{Ziyu Neroli\\[4pt]
+  \small Our Proof \& Imperial College London, United Kingdom}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Goel's Question~6.1(1) for sparse powers and quotients without a dominant root. For a simple recurrence over a number field we compute all indices at which its value is a prescribed power. For quotients we use the denominator coefficients collected on each progression to find multiplier identities and list all $S$-integral hits outside these progressions. For simple denominators we determine the full set of $S$-integral hits. The proof uses two applications of the effective truncated Vojta inequality to find prime divisors of order one.
+\end{abstract}
+\tableofcontents
+
+\section{Introduction}
+
+Consider the following quotient at the indices where it is defined.
+\[
+                   \frac{1}{1+(n-1)(-1)^n}.
+\]
+At the even indices $n=2m>0$ this is $1/(2m)$. If $2$ is the only
+allowed denominator prime, the indices $2,4,8,16,\ldots$ all qualify.
+Multiplying by $m$ makes the quotient constant on this progression.
+Yet neither coefficient $1$ nor $n-1$ of the original denominator
+works, even if raised to an arbitrary positive power.
+The two characteristic roots have equal absolute value at every place.
+
+This example illustrates a choice one has to make in answering
+Goel's Question~6.1(1) \cite[p.~25]{Goel}. Can one make the sparse
+Pisot and Hadamard quotient theorems effective when there is no place
+with a strictly dominant root? We take effectivity to mean that a
+single algorithm terminates on every valid input and computes the
+cutoffs and the lists in the respective theorems. For the quotient
+problem we take the coefficients after collecting equal roots on each
+progression. The example above explains the role of this operation.
+
+\subsection{Background}
+
+Zannier \cite{Z00} proved Pisot's $d$th root conjecture for a recurrence
+whose terms are all $d$th powers. The sparse problem asks what can be
+deduced from an infinite set of such indices, and how far one has to
+search for isolated indices. Corvaja and Zannier proved a progression
+result for power sums with positive integer bases
+\cite[Corollary~1]{CZ98}. For the number field version with a dominant
+root see \cite[Theorem~G]{Z05}.
+
+For quotients, Corvaja and Zannier \cite[Theorem~2 and Corollary~1]{CZ02}
+obtained the polynomial multiplier from infinitely many integral values
+when the characteristic roots generate a torsion-free group.
+Their result allows the greatest common divisor of the denominator
+coefficients as multiplier. Using the announced effective Subspace Theorem,
+Goel \cite[Theorems~1.2 and~1.4]{Goel}
+obtained effective cutoffs in the presence of a strictly dominant root.
+Dominance gives a distinguished term at a fixed place. We instead
+separate the irreducible factors by primes which may vary with the index.
+
+\subsection{The two problems}
+
+Throughout, $\N:=\{0,1,2,\ldots\}$ and $K$ is a number field.
+
+\begin{definition}\label{def:sequence}
+A recurrence over $K$ is a sequence given by
+\[
+                 F(n):=\sum_i A_i(n)\alpha_i^n
+\]
+with polynomials $A_i\in K[t]$ and distinct bases $\alpha_i\in K^\times$.
+We discard zero coefficients and allow the empty sum.
+The coefficient degree is the maximum of the $\deg A_i$, taken
+to be zero for the empty sum. The recurrence is simple if all its
+coefficients are constant.
+\end{definition}
+
+\begin{definition}
+A power hit for $a$ and $d$ is an index $n\in\N$ at which
+$a(n)=y^d$ for some $y\in K$, including $y=0$.
+For a finite set $S$ of finite places of $K$, let $\mathcal O_{K,S}$
+be the ring of elements integral at every finite place outside $S$.
+A quotient hit for $F,G,S$ is an index $n\in\N$ at which
+$G(n)\ne0$ and $F(n)/G(n)\in\mathcal O_{K,S}$.
+\end{definition}
+
+Write each progression as $n=Wm+r$ with $m\in\N$ and $0\le r<W$.
+Collect terms with the same base in $G(Wm+r)$. Thus for each base
+$\beta$ its collected coefficient is the sum of
+$\alpha_i^r A_i(Wt+r)$ over the terms of $G$ with $\alpha_i^W=\beta$.
+
+\begin{definition}\label{def:multiplier}
+A progression admits a multiplier identity if $G(Wm+r)$ is not
+identically zero and there are a nonzero polynomial $Q\in K[t]$
+and a recurrence $H$ over $K$ satisfying
+\[
+             Q(m)F(Wm+r)=G(Wm+r)H(m)\qquad(m\in\N).
+\]
+We call $H$ the quotient recurrence for the multiplier $Q$.
+\end{definition}
+
+\subsection{Main results}
+\result{thm:power}{\powerstatement}
+\result{thm:quotient}{\quotientstatement}
+\result{thm:simple}{\simplestatement}
+
+A multiplier identity determines the quotient wherever the multiplier
+and denominator are nonzero. The quotient can still have denominators
+outside $S$. For the opening example, $m=3$ gives $1/6$ and $m=4$
+gives $1/8$. Figure~\ref{fig:hits} shows the first eight tests.
+For a simple denominator the collected coefficients are constants and
+the multiplier can be taken to be $1$.
+
+\begin{figure}[ht]
+\centering
+\setlength{\unitlength}{1mm}
+\begin{picture}(119,22)
+\put(2,15){\makebox(18,4)[r]{$m$}}
+\put(2,2){\makebox(18,4)[r]{$G(2m)$}}
+
+\multiput(28.55,10.5)(12,0){7}{\line(1,0){8.9}}
+\put(51,10.5){\makebox(0,0){$\bigcirc$}}
+\put(75,10.5){\makebox(0,0){$\bigcirc$}}
+\put(87,10.5){\makebox(0,0){$\bigcirc$}}
+\put(99,10.5){\makebox(0,0){$\bigcirc$}}
+{\color{blue!55!black}
+\put(27,10.5){\makebox(0,0){$\bigstar$}}
+\put(39,10.5){\makebox(0,0){$\bigstar$}}
+\put(63,10.5){\makebox(0,0){$\bigstar$}}
+\put(111,10.5){\makebox(0,0){$\bigstar$}}}
+\put(27,17){\makebox(0,0){$1$}}\put(39,17){\makebox(0,0){$2$}}
+\put(51,17){\makebox(0,0){$3$}}\put(63,17){\makebox(0,0){$4$}}
+\put(75,17){\makebox(0,0){$5$}}\put(87,17){\makebox(0,0){$6$}}
+\put(99,17){\makebox(0,0){$7$}}\put(111,17){\makebox(0,0){$8$}}
+\put(27,4){\makebox(0,0){$2$}}\put(39,4){\makebox(0,0){$4$}}
+\put(51,4){\makebox(0,0){$6$}}\put(63,4){\makebox(0,0){$8$}}
+\put(75,4){\makebox(0,0){$10$}}\put(87,4){\makebox(0,0){$12$}}
+\put(99,4){\makebox(0,0){$14$}}\put(111,4){\makebox(0,0){$16$}}
+\end{picture}
+\caption{The stars mark the indices with $1/G(2m)\in\Z[1/2]$. The same multiplier $m$ works at all eight points.}
+\label{fig:hits}
+\end{figure}
+
+We put the index itself into the torus, alongside the exponential
+coordinates. A prime dividing just one factor to order one reads off
+the multiplicity of that factor in a power or a quotient.
+To find such primes we compare two truncated counts on the same
+resolved graph. The boundary count controls the exceptional divisors, leaving coefficient one on the count for the factors. To make the resulting bounds
+effective we must also bound the visits of the orbit to exceptional
+subvarieties. We use the logarithmic Gauss map, as in the effective
+Skolem argument of \cite[Lemma~2.1 and Sections~3--5]{Skolem}, and apply the
+effective truncated Vojta inequality \cite[Theorem~A]{Vojta} on
+successively smaller subvarieties.
+
+\subsection{Lean formalisation}
+We formalised the three algorithms and the counterexample in
+Lean~4.34.1 with Mathlib at \texttt{d13f23b723b8}.
+The theorem \texttt{Q474.Counter.goel\_original\_answers} gives
+partial recursive functions which halt on every valid input.
+The proof uses the formalised effective Vojta solver of
+\cite{Vojta}, whose verification is described in \cite{Sutherland}. The counterexample is proved separately in
+\texttt{Q474.Counter.multiplier\_counterexample}.
+The additional result on varying exponents in Section~\ref{sec:variable}
+is formalised as \texttt{variable\_recurrence\_algorithm}.
+The kernel replay covers 731 modules, including 721 with unchanged
+dependency and object hashes from earlier replays. The axiom check
+of the 3,344 theorem declarations uses only \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}.
+The \href{https://github.com/Nero-17/Some-conjectures/tree/main/The\%20Goel\%20conjecture\%20on\%20sparse\%20powers\%20and\%20quotients/Lean}{Lean sources and verification records}
+give the input encodings and the precise output specifications.
+
+\section{Effective input and heights}\label{sec:heights}
+
+We present a number field by the minimal polynomial of an integral
+primitive element and give its elements in the power basis.
+In the quotient algorithms $S$ is encoded by the prime ideal support of
+a nonzero algebraic integer. Every finite set admits such a presentation.
+Indeed, a positive power of the product of its prime ideals is principal
+by finiteness of the class group. Given the ideals, one may enumerate
+nonzero algebraic integers and check their prime ideal factorisations
+until the support agrees. For $S=\varnothing$ take $1$.
+
+For a number field $k$ we use absolute values extending the usual
+ones on $\Q$, with $|p|_p=p^{-1}$. For a place $v$ over $v_0$ write
+\[
+ w_v:=\frac{[k_v:\Q_{v_0}]}{[k:\Q]},\qquad
+ \omega_{\mathfrak p}:=\frac{\log\#(\mathcal O_k/\mathfrak p)}{[k:\Q]},
+ \qquad d(k):=\frac{\log|\operatorname{disc}k|}{[k:\Q]}.
+\]
+The absolute logarithmic height is
+$h([z_0:\cdots:z_j]):=\sum_v w_v\log\max_i |z_i|_v$.
+For a scalar we put $h(z):=h([1:z])$.
+For a reduced divisor $\Delta$ on a projective variety with a chosen
+model and a finite set $T$ containing the infinite places, let
+$N_T^{(1)}(\Delta,y)$ be the sum of $\omega_{\mathfrak p}$ over
+finite places outside $T$ where the reduction of $y$ meets $\Delta$.
+Each such prime is counted once.
+
+Here is the form of \cite[Theorem~A]{Vojta} used below.
+Let $Y/k$ be smooth, projective and integral, let $\Delta$ be a reduced
+effective divisor with geometric normal crossings, and let $L$ be a
+big line bundle. Given the models, height presentations, $T$ and a
+positive rational $\varepsilon$, the algorithm produces a proper
+closed subset $Z\supseteq\operatorname{Supp}\Delta$ and a constant $C$
+such that for all $y\in Y(k)\setminus Z$,
+\begin{equation}\label{eq:vojta}
+ h_{K_Y+\Delta}(y)\le N_T^{(1)}(\Delta,y)+\varepsilon h_L(y)+d(k)+C.
+\end{equation}
+We use relative degree one throughout.
+
+We specify the presentations because the cancellations below use exact
+equalities of heights. A line bundle is presented as the difference of
+two globally generated bundles with chosen generating families.
+Its height is the difference of the two projective heights. Tensor
+products of the families give exact sums of heights, since a local
+maximum over pairwise products is a product of maxima.
+
+For an effective divisor $E$, choose a sufficiently positive bundle
+$L$ such that $L$ and $L-E$ are globally generated.
+Multiply a generating family for $L-E$ by the canonical section of $E$
+and append the resulting sections to a generating family for $L$.
+Off $E$ the appended coordinates represent the point for $L-E$.
+Their inclusion in the larger family gives $h_L-h_{L-E}\ge0$ there.
+
+All geometric searches below use finite equations over $k$.
+We use polynomial ideal membership, factorisation and projective
+elimination. For resolutions and generating families one may enumerate
+projective equations, affine charts, morphisms, sections and inverse
+maps on dense opens. Check the transition identities and generation
+on the charts by clearing denominators and testing that the relevant
+common zero sets are empty. Smoothness and normal crossings are tested
+by the ranks of the corresponding Jacobians on a cover. The orders
+along prime divisors can be found by testing successive divisibilities
+in the local ring at the generic point. Characteristic-zero resolution
+and global generation after a sufficiently ample twist supply the
+required witnesses. The searches may run in parallel over all candidates,
+so that existence together with these tests guarantees termination.
+
+\section{Effective avoidance on a mixed orbit}\label{sec:avoid}
+
+Let $k$ be a number field, let $g_1,\ldots,g_s\in k^\times$ be
+multiplicatively independent, and put
+\[
+  P_m:=(m,g_1^m,\ldots,g_s^m)\in\mathbb G_m^{s+1}(k)
+  \qquad(m\ge 1).
+\]
+Write $g^u:=\prod_{j=1}^s g_j^{u_j}$ for $u\in\Z^s$.
+
+\begin{lemma}\label{lem:avoid}
+Given equations for a proper closed subset of $\mathbb G_m^{s+1}$ over $k$,
+one can compute an integer beyond which all $P_m$ avoid that subset.
+\end{lemma}
+
+\begin{proof}
+We argue by induction on dimension, treating the irreducible components
+over $k$ separately. Let $V$ be a nonempty component.
+
+\smallskip
+\noindent\emph{The character quotient.}
+Choose Laurent generators of the ideal $I(V)$. For each generator retain
+all its nonempty subsums in $I(V)$ that are minimal under inclusion of
+their supports, keeping the original coefficients. These are found by
+ideal membership tests. Each generator is a sum of such subsums, since
+subtracting one leaves a subsum in the ideal with smaller support.
+Take the saturation in $\mathbb Z^{s+1}$ of the lattice generated by the
+differences of exponents within each retained subsum. Choose a basis
+of this saturated lattice and complete it to an integral basis of
+$\mathbb Z^{s+1}$. The first $r$ characters, where $r$ is the rank of the
+lattice, give a split projection $q$ onto $\mathbb G_m^r$. Dividing each
+retained subsum by one of its monomials gives equations in these characters
+alone. Hence in the new coordinates $V=W\times\mathbb G_m^{s+1-r}$,
+where $W\subsetneq\mathbb G_m^r$ is integral. In particular $r\ge 1$.
+
+Write $y_1,\ldots,y_r$ for the quotient coordinates. At the generic
+point of $W$ the logarithmic tangent space consists of the vectors
+\[
+ \bigl(\delta(y_i)/y_i\bigr)_{i=1}^r,\qquad
+ \delta\in\operatorname{Der}_k(k(W),k(W)).
+\]
+It contains no nonzero $v\in\mathbb Z^r$. Indeed, such a vector would make
+$\sum_i v_i y_i\partial/\partial y_i$ preserve $I(W)$, by differentiating
+the defining equations at that point. On a Laurent monomial of exponent
+$e$ this operator acts by the scalar $v\cdot e$. For each divided
+subsum, polynomial interpolation in the operator isolates the terms
+of any one weight, whose sum therefore lies in $I(W)$.
+Pulling back and restoring the monomial shows by
+minimality that each subsum has only one weight. Its exponent differences
+are then orthogonal to $v$. Together these differences span $\mathbb Q^r$
+in the chosen basis, so $v=0$.
+
+Every quotient coordinate at $P_m$ has the form $m^b(g^u)^m$, where
+$b\in\mathbb Z$, $u\in\mathbb Z^s$.
+If all $u$ vanish, saturation gives $r=1$ and the coordinate is
+$m^{\pm1}$. The finite set $W$ then gives the answer by univariate
+factorization. Otherwise fix a coordinate with $u\ne 0$. In the embedding
+$[1:y_1:\cdots:y_r]$ we have
+\[
+ h(qP_m)\ge h\bigl(m^b(g^u)^m\bigr)
+ \ge m h(g^u)-|b|\log m .
+\]
+Here $h(g^u)>0$ by Kronecker's theorem, since $g^u$ has infinite order.
+If $\dim W=0$, the heights of its finitely many geometric points
+give a computable upper bound at every hit.
+
+\smallskip
+\noindent\emph{The logarithmic Gauss map.}
+Suppose now that $\dim W>0$. Take a projective resolution
+$\pi:X\to\overline W$ of the projective closure for which
+$D:=(\pi^{-1}(\overline W\setminus W))_{\mathrm{red}}$ is a normal
+crossings divisor. Exceptional divisors mapping into the interior of
+$W$ are left unmarked. We claim that $K_X+D$ is big.
+The zeros and poles of each $y_i$ lie on $D$, so locally in normal
+crossings coordinates $y_i$ is a unit times a product of integral powers
+of the boundary parameters. Hence $d\log y_i$ lies in
+$\Omega_X^1(\log D)$. The exterior products of $\dim W$ such forms
+are sections of $K_X+D$. On a dense smooth open subset of $W$ they
+give the Pl\"ucker coordinates of the logarithmic tangent space.
+
+To prove generic finiteness of this map, let $F\subseteq k(W)$ be the field
+generated over $k$ by the ratios of these coordinates to a fixed nonzero
+one. Such a coordinate exists because the $y_i$ generate $k(W)$ over $k$.
+The generic logarithmic tangent space is defined over $F$.
+If $k(W)/F$ has positive transcendence degree, choose a transcendence
+basis from the $y_i$, write $t=y_j$ for one member, and adjoin the others
+to $F$ to form $L$. Then $k(W)$ is finite separable over $L(t)$.
+Every linear form $(c_i)\in F^r$ annihilating the tangent space gives
+$\sum_i c_i\,d\log y_i=0$ in $\Omega^1_{k(W)/k}$, hence also over $L$.
+Taking the trace down to $L(t)$ gives
+\[
+   \sum_i c_i\,d\log\operatorname{N}_{k(W)/L(t)}(y_i)=0 ,
+\]
+as is seen by summing the logarithmic differentials over the embeddings.
+The residue at $t=0$ shows that all these linear forms annihilate the
+integer vector with entries
+$\operatorname{ord}_{t=0}\operatorname{N}_{k(W)/L(t)}(y_i)$.
+Since the annihilating forms over $F$ cut out the tangent space,
+this vector belongs to it. Its $j$th entry is $[k(W):L(t)]\ne 0$,
+contrary to the property of the character quotient proved above.
+Thus the sections give a generically finite rational map. In particular,
+$\dim W$ of the ratios are algebraically independent. Their monomials
+of degree at most $n$, multiplied by the $n$th power of the common
+denominator section, give at least $\binom{n+\dim W}{\dim W}$ independent
+sections of $n(K_X+D)$. This proves bigness.
+
+\smallskip
+\noindent\emph{Height bound and descent.}
+Let $H:=\pi^*\mathcal O_{\overline W}(1)$. Search for $a\ge2$ such that
+$(a-1)(K_X+D)-H$ has a nonzero section. Bigness ensures termination,
+and $A:=a(K_X+D)-H$ is then big as well. Using tensor products of
+generating families, choose the presentation
+\[
+ h_A=a h_{K_X+D}-h_H,\qquad h_H(x)=h(\pi(x)).
+\]
+Include in $T$ the places where any $g_i$ fails to be a unit and the
+bad places for the models. Enlarge $T$ so that $D$ maps into the union
+of the coordinate hyperplanes on every remaining fibre. This is effective
+by clearing denominators in the ideal memberships expressing the vanishing
+of the product of the homogeneous coordinates on $D$.
+With $\varepsilon=1/a$ in \eqref{eq:vojta}, the logarithmic canonical
+heights cancel. Off the resulting proper closed exceptional set and $D$,
+\[
+ h(\pi(x))\le a\bigl(N_T^{(1)}(D,x)+d(k)+C\bigr)
+ \qquad (x\in X(k)).
+\]
+If $\pi(x)=qP_m$ and a place outside $T$ does not divide $m$, all
+coordinates of $[1:qP_m]$ are units there. Thus
+$N_T^{(1)}(D,x)\le\log m$ by the norm of the ideal $(m)$.
+
+On the open subset of $W$ where $\pi$ is an isomorphism, remove the
+image of the exceptional set in \eqref{eq:vojta}. The remaining open
+subset is dense, since $\pi$ is projective and birational. It is
+computable by finding an inverse on a dense open and using projective
+elimination. Every $qP_m$ there lifts over $k$, so the preceding bounds
+give
+\[
+ m h(g^u)\le (a+|b|)\log m+a\bigl(d(k)+C\bigr).
+\]
+For any inequality $\rho m\le \beta\log m+c$ with $\rho>0$ and
+$\beta,c\ge0$, choose integers $b_1\ge\beta/\rho$ and $b_2\ge c/\rho$
+by rational bounds, using interval refinement for a positive lower
+bound on $h(g^u)$. Since $\log m\le 2\sqrt m$, the inequality fails for
+\begin{equation}\label{eq:cutoff}
+                         m>\max\{(4b_1)^2,2b_2\}.
+\end{equation}
+This also handles the zero-dimensional case above.
+The inverse image in $V$ of the discarded closed subset of $W$ is
+proper, since $q$ restricts to a product projection. Apply the induction
+to that inverse image and take the maximum of the finitely many bounds.
+\end{proof}
+
+\section{Isolated prime divisors}\label{sec:count}
+
+We count the primes dividing at least one member of a family, each prime
+once. Comparing this count with the sum of the heights of the individual
+supports controls both repeated factors and common divisors at the same
+index.
+
+Keep the notation of Section~\ref{sec:avoid} and let \(f_1,\ldots,f_r\)
+be pairwise nonassociate prime elements of
+\(k[t^{\pm1},x_1^{\pm1},\ldots,x_s^{\pm1}]\).
+The family may include polynomials in \(t\) alone.
+
+\begin{lemma}\label{lem:isolation}
+For any finite set of places \(T\) one can compute an integer \(B\)
+with the following property. For every \(m>B\) and every \(i\) for which
+\(f_i\) has two terms with distinct \(x\)-exponents, there is a prime
+\(\mathfrak p\notin T\) such that
+\begin{equation}\label{eq:isolated}
+  \mathfrak p\nmid m,\qquad
+  \operatorname{ord}_{\mathfrak p} f_i(P_m)=1,\qquad
+  \operatorname{ord}_{\mathfrak p} f_j(P_m)=0\quad(j\ne i).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For each \(i\), let \(\phi_i\)
+be the projective map whose coordinates are the monomials \(t^a x^u\)
+in the support of \(f_i\), with their coefficients omitted. We first
+compare the sum of the heights of these maps with a single truncated
+count.
+
+\smallskip
+\noindent\emph{Two divisors on the graph.}
+Embed the torus in \(\mathbb P^{s+1}\) by
+\([1:t:x_1:\cdots:x_s]\). Take the closure of the graph of all
+\(\phi_i\) together and resolve it projectively, with a log resolution
+of the inverse image of the coordinate boundary and the closures of
+the hypersurfaces \(f_i=0\). Denote the resulting smooth projective
+variety by \(Y\), the projection to \(\mathbb P^{s+1}\) by \(\pi\),
+and the extensions of the maps by \(\Phi_i\). We may keep unchanged
+the open subset of the torus obtained by removing the singular loci
+and pairwise intersections of these hypersurfaces. Its complement in
+the torus has codimension at least two, since \(k\) has characteristic
+zero and the \(f_i\) are pairwise nonassociate primes.
+
+Let \(A\) be the reduced inverse image of the coordinate boundary and
+let \(D\) be the reduced inverse image of its union with the closures
+of all \(f_i=0\). Both divisors have normal crossings. In particular,
+\(D\) includes the exceptional components above intersections and
+singular points. Let \(H_i\) be the divisor cut out via \(\Phi_i\)
+by the linear form with the coefficients of \(f_i\).
+We claim that for some computable integer \(\ell\ge0\) the divisor
+\begin{equation}\label{eq:graph-effective}
+   \ell(K_Y+A)+(K_Y+D)-\sum_i H_i
+\end{equation}
+is effective, where we take \(K_Y\) to be the divisor of the form
+\[
+   \Omega:=\frac{dt}{t}\wedge
+          \frac{dx_1}{x_1}\wedge\cdots\wedge\frac{dx_s}{x_s}.
+\]
+The form is a regular section of \(K_Y+A\), since all coordinates are
+units off \(A\) and locally are units times products of integral powers
+of its defining parameters. Thus \(K_Y+A\) is effective. It suffices to
+check \(\sum_i H_i\le D-A\) at prime divisors where this section has
+order zero.
+
+Over the torus, order zero means that the Jacobian of \(\pi\) is a
+unit at the generic point of the divisor. Hence \(\pi\) is \'etale there
+and the image has codimension one. At that point the product of the
+\(f_i\) is reduced, and the equations of \(H_i\) agree with the \(f_i\)
+up to units. This gives the required inequality.
+
+Now let \(E\) be a component of \(A\) at which the logarithmic section
+has order zero. At its generic point \(d\log t,d\log x_1,\ldots,d\log x_s\)
+form a basis of \(\Omega_Y^1(\log A)\). The dual derivations preserve the
+maximal ideal of the local ring, since for a uniformiser \(z\) they pair
+integrally with \(dz/z\). On the function field they act on each
+Laurent monomial by its respective integer exponents.
+
+Divide all coordinates of \(\Phi_i\) by a monomial of minimum order
+along \(E\). The resulting equation of \(H_i\) is regular and has a
+nonzero constant term. If it lay in the maximal ideal, so would its
+constant term. Indeed, for each nonconstant monomial choose a dual
+derivation \(\delta\) with nonzero eigenvalue \(a\) on that monomial
+and apply \(1-\delta/a\). The product of these operators kills every
+nonconstant term and fixes the constant term. This contradiction shows
+that \(H_i\) does not contain \(E\).
+At the finitely many components where \(K_Y+A\) has
+positive coefficient we can increase \(\ell\) until
+\eqref{eq:graph-effective} is effective. All the orders can be computed
+on the resolved graph.
+
+\smallskip
+\noindent\emph{The two truncated counts.}
+Use a nonnegative height off the support of the effective divisor
+\eqref{eq:graph-effective}. Choose a presentation for \(K_Y+A\) and
+use the divisor identity to present \(K_Y+D\) by tensor products and
+differences, with the coordinate heights for the \(H_i\). The resulting
+heights satisfy
+\[
+   \sum_i h(\Phi_i(y))\le \ell h_{K_Y+A}(y)+h_{K_Y+D}(y)
+\]
+off that support. In both applications of \eqref{eq:vojta} use the
+same line bundle \(\pi^*\mathcal O(1)\), which is big by birationality,
+with its coordinate height and the same positive rational
+\(\varepsilon\). At the lift \(y_m\) of \(P_m\) this height satisfies
+\[
+   h_{\pi^*\mathcal O(1)}(y_m)
+      = h([1:m:g_1^m:\cdots:g_s^m])
+      \le \log m+m\sum_j h(g_j).
+\]
+Lemma~\ref{lem:avoid} gives a computable
+bound beyond which the lift exists uniquely, every \(f_i(P_m)\) is
+nonzero and all the required inequalities apply. Indeed, the images
+under \(\pi\) of the proper closed exceptional sets and of the support
+of \eqref{eq:graph-effective} are proper and closed by projectivity
+and dimension. We also exclude the complement of the open set on
+which the graph projection is an isomorphism.
+
+Enlarge \(T\) to include all infinite places, the nonunit places of
+the \(g_j\) and the nonzero coefficients, and the bad places of the
+models. We may exclude all places above the rational primes below the
+finite members of \(T\) by taking the product of those primes.
+Clearing denominators in the equations of the morphisms and
+the support inclusions makes this enlargement effective. Each place
+removed after an application of \eqref{eq:vojta} costs at most its
+weight in the corresponding constant. Let \(R_m\) be the sum of
+\(\omega_{\mathfrak p}\) over \(\mathfrak p\notin T\) with
+\(\mathfrak p\nmid m\) where some \(f_i(P_m)\) has positive order.
+At every \(\mathfrak p\notin T\) away from \(m\) the reduction of
+\(P_m\) is in the torus. The lift avoids \(A\) upon reduction, and
+contact with \(D\) requires a zero of some \(f_i\) there. The primes
+dividing \(m\) have total weight at most \(\log m\). Thus
+\[
+   N_T^{(1)}(A,y_m)\le\log m,\qquad
+   N_T^{(1)}(D,y_m)\le R_m+\log m.
+\]
+Multiplying the first height inequality by \(\ell\) and adding the
+second gives
+\begin{align*}
+   \sum_i h(\phi_i(P_m))
+   &\le R_m+(\ell+1)\bigl(\log m+d(k)\bigr)+\ell C_1+C_2\\
+   &\quad+(\ell+1)\varepsilon
+        \biggl(\log m+m\sum_j h(g_j)\biggr).
+\end{align*}
+In particular the coefficient of \(R_m\) is one.
+
+\smallskip
+\noindent\emph{Separating the factors.}
+Fix a positive rational \(\eta\) and choose \(\varepsilon\) above so
+that \((\ell+1)\varepsilon(1+\sum_j h(g_j))\le\eta\).
+For each \(i,v\) take \(B_{i,v}\) to be the maximum of \(1\) and
+the absolute values of the coefficients of \(f_i\), multiplied at
+infinite places by the number of terms of \(f_i\). Put
+\[
+   \lambda_{i,v}(m):=w_v\log
+   \frac{B_{i,v}\max_{(a,u)\in\operatorname{supp} f_i}
+                     |m^a(g^u)^m|_v}{|f_i(P_m)|_v}.
+\]
+These quantities are nonnegative by the triangle inequalities.
+Their sum over \(v\) equals \(h(\phi_i(P_m))+\sum_v w_v\log B_{i,v}\)
+by the product formula. At each \(\mathfrak p\notin T\) away from \(m\)
+they equal \(\omega_{\mathfrak p}\operatorname{ord}_{\mathfrak p} f_i(P_m)\).
+Consequently there are computable nonnegative constants \(b,c\) with
+\begin{equation}\label{eq:count-excess}
+   0\le\sum_{i,v}\lambda_{i,v}(m)-R_m
+      \le \eta m+b\log m+c .
+\end{equation}
+Here \(b=(\ell+1)(1+\varepsilon)\) suffices, and \(c\) absorbs the
+discriminant, the two constants with their displayed multipliers and
+the coefficient terms.
+
+At a prime counted in \(R_m\) with total order \(q\ge2\), the sum
+of the local contributions is \(q\omega_{\mathfrak p}\), at most
+twice its contribution \((q-1)\omega_{\mathfrak p}\) to the excess
+in \eqref{eq:count-excess}. At an uncounted place the entire local
+sum contributes to the excess. A counted prime of total order one
+satisfies \eqref{eq:isolated} for exactly one factor. For each \(i\) the total
+weight of the primes satisfying \eqref{eq:isolated} is therefore at least
+\[
+    h(\phi_i(P_m))-2(\eta m+b\log m+c).
+\]
+For two terms \(t^a x^u,t^{a'}x^{u'}\) with \(u\ne u'\), their
+coordinate ratio gives
+\[
+   h(\phi_i(P_m))\ge m h(g^{u-u'})-|a-a'|\log m .
+\]
+We have \(h(g^{u-u'})>0\) since \(g^{u-u'}\) is not a root
+of unity. Choose one such pair for each eligible \(i\) and take
+\(\eta\) smaller than one quarter of each of the resulting positive
+heights. Formula~\eqref{eq:cutoff} now gives a common effective bound
+beyond which every required weight is positive.
+\end{proof}
+
+\begin{lemma}\label{lem:local}
+Let \(J\) be a
+nonzero Laurent polynomial in \(t,x_1,\ldots,x_s\) over \(k\).
+One can compute \(B\) such that for every \(m>B\) and every finite
+place \(v\) of \(k\),
+\[
+  |J(P_m)|_v\le1\quad\Longrightarrow\quad
+  |g^u|_v\le1\quad\text{for all }(a,u)\in\operatorname{supp}J .
+\]
+\end{lemma}
+
+\begin{proof}
+Only the finitely many places at which a \(g_j\) is a nonunit need
+be examined. Fix such a place \(v\) and a term \(t^a x^u\) of \(J\)
+with \(|g^u|_v>1\). Factor
+\[
+    J=c_0t^{a_0}x^{u_0}\prod_i f_i^{e_i}
+\]
+over \(k\) with the distinct prime factors as in
+Lemma~\ref{lem:isolation}. Include \(v\) in \(T\). Since its entire
+contribution occurs in \eqref{eq:count-excess}, each
+\(\lambda_{i,v}(m)\) is at most \(\eta m+b\log m+c\).
+Choose one term from each copy of every \(f_i\) whose product with
+the unit monomial gives the exponents \((a,u)\). Such a choice exists
+because the coefficient of this term in \(J\) is nonzero. Using the
+chosen terms in the local maxima and adding the logarithmic estimates gives
+\begin{align*}
+   w_v\log |J(P_m)|_v
+   &\ge w_v\bigl(m\log|g^u|_v-|a|\log m+\log|c_0|_v\bigr)\\
+   &\quad-\Bigl(\sum_i e_i\Bigr)(\eta m+b\log m+c),
+\end{align*}
+where \(|\log|m|_v|\le\log m\). For an empty product the inequality
+follows directly from the monomial. Choose \(\eta>0\) rational with
+\(\eta\sum_i e_i<w_v\log|g^u|_v\). The right side is positive beyond
+a computable bound by \eqref{eq:cutoff}. Taking the maximum over the
+finite list of places and terms proves the assertion.
+\end{proof}
+
+\section{Power hits}\label{sec:power}
+
+\subsection{Passing to a free group of bases}
+
+Reduction modulo $6\mathcal O_K$ is injective on the roots of unity
+in $K$. Otherwise its kernel would contain an element $\zeta$ of prime
+order $p$. Reducing $1+\zeta+\cdots+\zeta^{p-1}=0$ would give
+$p\in6\mathcal O_K$, which is impossible since $\mathcal O_K\cap\Q=\Z$.
+As the residue ring has $6^{[K:\Q]}$ elements, $(6^{[K:\Q]})!$
+kills the torsion of $K^\times$.
+
+Let $W$ be a positive multiple of this factorial. The group generated by the
+$W$th powers of the bases is torsion-free. Indeed, a torsion element
+of this group has the form $b^W$ for a torsion element $b\in K^\times$,
+so it is $1$. We can compute a free basis $g_1,\ldots,g_s$ of the group,
+the exponents expressing the given powers in that basis, and a $W$th
+root in $K$ of each $g_j$.
+
+We recall the basis search of \cite[Section~8.1]{Skolem}. Enumerate lists of products of the given powers
+with integer exponents, together with expressions of the given powers
+in the proposed basis. Check these expressions by exact arithmetic.
+To certify independence, use the matrix of logarithms of absolute
+values at the infinite places and at the finite places where some
+original base is a nonunit. Test for a nonzero minor of full column
+rank by interval arithmetic. Run all tests in parallel. For a free
+basis such a minor exists, since the logarithms of the corresponding
+group of units outside this finite set form a lattice, with torsion as
+kernel. The empty basis covers the trivial group. Keeping the products
+that define the basis yields the required $W$th roots, by replacing
+each $\alpha_i^W$ with $\alpha_i$.
+
+\subsection{The factorisation test}
+
+\begin{theorem}\label{thm:power}
+\powerstatement
+\end{theorem}
+
+\begin{proof}
+Take $W:=d(6^{[K:\Q]})!$ and form the basis just described.
+For each $0\le r<W$, collect the terms of $a(Wm+r)$ to get
+\[
+ a(Wm+r)=A_r(g_1^m,\ldots,g_s^m),\qquad
+ A_r\in K[x_1^{\pm1},\ldots,x_s^{\pm1}].
+\]
+Indeed, the term $c_i\alpha_i^n$ contributes $c_i\alpha_i^r x^u$
+when $\alpha_i^W=g^u$. If $A_r=0$, return the zero recurrence.
+Otherwise factor over $K$,
+\[
+                    A_r=c x^u\prod_i f_i^{e_i},
+\]
+where $c\in K^\times$ and the $f_i$ are pairwise nonassociate
+irreducibles. Each $f_i$ has at least two monomials and remains prime
+after adjoining $t$ and $t^{-1}$. Choose $b\in K^\times$ with
+$b^W=g^u$, using the computed lifts.
+
+Apply Lemma~\ref{lem:isolation} with the nonunit places of $c$ and $b$
+excluded. Beyond its bound, for each $i$ there is a prime at which
+the order of $a(Wm+r)$ equals $e_i$. In particular all the factors
+are then nonzero. If $d$ fails to divide some $e_i$, this excludes
+every power hit beyond the bound.
+
+If $d$ divides every $e_i$, then for every $m\in\N$,
+\[
+ a(Wm+r)=c\left(b^{(W/d)m}
+          \prod_i f_i(g_1^m,\ldots,g_s^m)^{e_i/d}\right)^d.
+\]
+Test $X^d-c$ for a root in $K$. If a root exists, multiply the
+parenthesised expression by that root and expand. This gives the
+required simple recurrence over $K$, with the identity valid also
+where the product is zero. If there is no root, the test rules out
+every hit beyond the preceding bound, since the parenthesised
+expression is nonzero there. This argument includes the empty product.
+
+For each progression with finitely many hits write $B_r$ for the resulting upper
+bound on $m$. Take $N$ to be the maximum of $0$ and all $WB_r+r$
+from these cases. In each of them test every $0\le m\le B_r$ by
+factoring $X^d-a(Wm+r)$ over $K$. This gives the promised lists.
+\end{proof}
+
+The test for all terms to be powers stops at $N+W$. Each progression
+contains an index in $(N,N+W]$, so a hit at every index through $N+W$
+forces every progression to carry a root recurrence.
+
+\begin{example}
+For $a(n):=2^n+2(-2)^n$ and $d=2$ over $\Q$, the even and odd
+terms are $3\cdot4^m$ and $-2\cdot4^m$. The constant test gives
+no rational square root in either case. Replacing the coefficient
+$2$ of $(-2)^n$ by $3$ makes the even terms $4\cdot4^m$, with
+root $2\cdot 2^m$, while the odd terms are $-4\cdot4^m$.
+Thus the set of square hits changes from the empty set to all even
+indices. The computation groups the progressions of the theorem by
+parity.
+\end{example}
+
+\newpage
+\section{Quotients on arithmetic progressions}\label{sec:quotient}
+
+\subsection{The multiplier and the exceptional indices}
+
+\begin{theorem}\label{thm:quotient}
+\quotientstatement
+\end{theorem}
+
+\begin{proof}
+Take $W:=(6^{[K:\mathbb Q]})!$ and choose a free basis
+$g_1,\ldots,g_s$ of the group generated by the $W$th powers of the
+characteristic roots of both $F$ and $G$.  Fix $0\le r<W$.  A term
+$A(n)\alpha^n$ contributes
+\[
+    \alpha^r A(Wt+r)x^u,\qquad \alpha^W=g^u,
+\]
+to the corresponding element of
+$K[t,x_1^{\pm1},\ldots,x_s^{\pm1}]$.  Collect equal powers of $x$
+and discard zero coefficients.  Write $F_r,G_r$ for the two resulting
+polynomials, so that
+\[
+   F(Wm+r)=F_r(P_m),\qquad G(Wm+r)=G_r(P_m).
+\]
+These evaluations make sense also at $m=0$, since $t$ has only
+nonnegative exponents.  The degrees in $t$ cannot increase in this
+operation.
+
+\smallskip
+\noindent\emph{The divisibility test.}
+If $G_r=0$, the progression contains no hits.  Otherwise write
+\[
+   G_r=\sum_u Q_u(t)x^u=C_r(t)G_r^*,\qquad
+   C_r:=\gcd_{u:Q_u\ne0} Q_u
+\]
+with $C_r$ monic.  Test whether $G_r^*$ divides $F_r$ in the displayed
+Laurent polynomial ring.  This is ordinary polynomial divisibility
+after clearing negative powers and removing all powers of the $x_i$
+from the divisor, since the $x_i$ are units in the Laurent ring.
+On success, for each $Q_u\ne0$ form
+\[
+   H_{r,Q_u}(m):=
+   \left(\frac{Q_u}{C_r}\frac{F_r}{G_r^*}\right)(P_m).
+\]
+The two divisions are exact.  Expansion in powers of $x$ gives a
+recurrence over $K$ with nonzero bases, and
+\[
+   Q_u(m)F(Wm+r)=G(Wm+r)H_{r,Q_u}(m)
+   \qquad(m\ge0).
+\]
+When $F_r=0$ use the empty sum.  Otherwise additivity of degree in $t$
+over the domain $K[x_1^{\pm1},\ldots,x_s^{\pm1}]$ gives
+\[
+   \deg_t\left(\frac{Q_u}{C_r}\frac{F_r}{G_r^*}\right)
+     =\deg_t F_r+\deg Q_u-\deg_t G_r
+     \le \deg_t F_r.
+\]
+This bounds the degree of every coefficient by the maximum for the
+original numerator.
+
+We show that even an identity on a tail with some nonzero polynomial
+multiplier forces this test to succeed.  First, a sum
+$\sum_b A_b(m)b^m$ with distinct nonzero bases that vanishes for all
+sufficiently large $m$ has every $A_b=0$.  Indeed, fix a base $b$
+with $A_b\ne0$.  For each other nonzero term with base $c$, apply
+$(E-c)^{\deg A_c+1}$, where $E$ is the forward shift.  This kills that
+term.  On the polynomial multiplying $b^m$, the operator $E-c$ acts by
+$A(t)\mapsto bA(t+1)-cA(t)$, which preserves degree and multiplies the
+leading coefficient by $b-c$.  The surviving nonzero polynomial would
+vanish on a tail, a contradiction.  In particular, evaluation at the
+$P_m$ on any tail is injective on our Laurent ring, since distinct
+$x$-exponents yield distinct bases.
+
+Suppose $q(m)F(Wm+r)=G(Wm+r)H(m)$ on a tail, where
+$0\ne q\in K[t]$.  Group the bases of $H$ by cosets of
+$\langle g_1,\ldots,g_s\rangle$ in $K^\times$.  Multiplication by
+$G(Wm+r)$ preserves these cosets.  The preceding independence shows
+that the product from each coset other than the group itself vanishes
+on the tail.  Dividing out the $m$th power of a coset representative
+identifies that product with the evaluation of $G_r$ times a Laurent
+polynomial.  Injectivity and $G_r\ne0$ force this polynomial to vanish.
+The remaining coset gives $G_r\mid qF_r$ and determines $H$ uniquely
+for fixed $q$.  No irreducible factor of $q$ divides $G_r^*$, since
+such a factor would divide every coefficient of $G_r^*$ in $K[t]$.
+Unique factorisation now gives $G_r^*\mid F_r$.
+
+\smallskip
+\noindent\emph{The finite lists.}
+Suppose the test fails.  Then $F_r\ne0$, and some irreducible factor
+of $G_r^*$ has multiplicities $a$ in $F_r$ and $b$ in $G_r$ with
+$a<b$.  This factor has at least two distinct $x$-exponents, since
+a factor supported on just one would be a polynomial in $t$ times a
+unit and would contradict primitivity.  It therefore remains prime
+with the same multiplicities when we invert $t$.
+
+In $K[t^{\pm1},x_1^{\pm1},\ldots,x_s^{\pm1}]$ take one representative
+of each prime factor of $F_rG_r$ up to associates, including the
+nonunit factors depending only on $t$.  Enlarge $T$ to contain $S$
+and all places where a scalar in the two factorisations or some $g_i$
+fails to be a unit.  By Lemma~\ref{lem:avoid} we may take $m$ beyond
+an effective bound so that all these factors have nonzero values.
+Lemma~\ref{lem:isolation} then gives, for every $m$ beyond a further
+effective bound, a prime $\mathfrak p$ outside $T$ and not dividing $m$
+at which the selected factor has order one and all other factors have
+order zero.  All monomial units evaluate to units there.  Hence
+\[
+   \operatorname{ord}_{\mathfrak p}
+      \left(\frac{F(Wm+r)}{G(Wm+r)}\right)=a-b<0.
+\]
+Thus the quotient fails to be $S$-integral.
+
+Lemma~\ref{lem:avoid} also gives a bound beyond which each nonzero
+$G_r$ has nonzero value.  Take $M\ge1$ at least as large as all these
+starting indices and those from the failed tests.  For each progression
+with $G_r=0$ return the empty list.  On every progression where the
+test failed, inspect $0\le m<M$ and list exactly the $m$ for which
+$G(Wm+r)\ne0$ and the quotient lies in $\mathcal O_{K,S}$.
+These lists account for every hit outside the progressions carrying
+identities.  In the original index all listed hits satisfy $n<WM$.
+
+\end{proof}
+
+\subsection{Simple denominators}
+
+\begin{theorem}\label{thm:simple}
+\simplestatement
+\end{theorem}
+
+\begin{proof}
+Apply Theorem~\ref{thm:quotient} and keep the step $W$, the bound $M$
+and the notation of its proof.
+Since $G$ is simple, each nonzero $G_r$ has $C_r=1$.  On a successful
+progression take $H(m):=(F_r/G_r)(P_m)$, so the multiplier is $1$.
+If $F$ is also simple, the degree bound makes $H$ simple.
+For $m\ge M$ the hit condition is exactly $H(m)\in\mathcal O_{K,S}$.
+If $H=0$ this holds throughout the tail.  Otherwise write
+\[
+    H(m)=\sum_{j=1}^k A_j(m)\beta_j^m
+\]
+with distinct bases and nonzero polynomials.
+
+Factor the denominator ideals of the $\beta_j$.  If some finite place
+$v\notin S$ has $|\beta_j|_v>1$ for at least one $j$, the corresponding
+$x$-exponent occurs in the support of $F_r/G_r$ because $A_j\ne0$.
+Lemma~\ref{lem:local} now gives $|H(m)|_v>1$ from an effective index
+onwards.  This progression has no hits beyond that index.
+
+Otherwise all $\beta_j$ are $S$-integral.  Choose a positive integer
+$D$ clearing the denominators of all coefficients of the $A_j$.
+In the finite ring $\mathcal O_{K,S}/D\mathcal O_{K,S}$ start at
+$(0,1,\ldots,1)$ and follow the state
+\[
+    (m,\beta_1^m,\ldots,\beta_k^m)
+    \longmapsto (m+1,\beta_1^{m+1},\ldots,\beta_k^{m+1}).
+\]
+This ring is computed from $\mathcal O_K/D\mathcal O_K$ by retaining
+the prime power factors outside $S$.  The state determines the residue
+of $\sum_j (DA_j)(m)\beta_j^m$, which vanishes exactly when
+$H(m)\in\mathcal O_{K,S}$.  The first repeated state gives a starting
+index and a positive period, even when some bases are nonunits.
+
+Take a common starting index $M'\ge M$ for all these tails and a
+common positive period $p$ in $m$, using period one for constant
+answers.  Then $Wp$ is a period for the hit condition at every
+$n\ge WM'$.  Test the original quotient at every $0\le n<WM'$ and
+through one full period beginning at $WM'$, always excluding zeros
+of $G$.  Return the early hits and the residues modulo $Wp$ of the
+hits in that period.  All tests use the original set $S$.
+\end{proof}
+
+\subsection{Why the coefficients have to be collected}
+
+The multiplier in \cite[Theorem~1.4(1), (3)]{Goel} comes from the
+strictly dominant term of the denominator.  Without strict dominance,
+every original coefficient may fail on the same progression.
+
+Over $\mathbb Q$, allow denominators supported at $2$ and put
+\[
+   F(n):=1,\qquad G(n):=1+(n-1)(-1)^n.
+\]
+\begin{proposition}\label{prop:original-multiplier}
+There are infinitely many even $n$ with $G(n)\ne0$ and
+$F(n)/G(n)\in\mathbb Z[1/2]$.
+For either original coefficient $Q(X)\in\{1,X-1\}$ and every integer
+$M\ge1$, no recurrence $H$ over $\mathbb Q$ with nonzero characteristic
+roots satisfies
+\[
+   Q(2m)^M F(2m)=G(2m)H(m)
+\]
+for all sufficiently large $m$.
+\end{proposition}
+
+\begin{proof}
+The roots $1$ and $-1$ have equal absolute value at every place.
+On the even progression of step $|\mu(\Q)|=2$, $G(2m)=2m$,
+so every $n=2^j$ with $j\ge1$ gives the quotient $2^{-j}$.
+If the displayed identity held on a tail,
+the difference of its two sides would be an eventually zero exponential
+polynomial with nonzero bases.  Each nonzero term $P(m)b^m$ is annihilated
+by $(E-b)^{\deg P+1}$, where $E$ is the forward shift.  The product of
+these operators has nonzero constant term, so the recurrence can be run
+backwards to $m=0$.  This gives $Q(0)^M=0$, whereas $Q(0)=\pm1$.
+After collecting the two terms of $G(2m)$, the sole coefficient is $2m$.
+Its monic associate $m$ gives
+\[
+   m F(2m)=G(2m)\cdot\tfrac12\qquad(m\ge0).\qedhere
+\]
+\end{proof}
+
+\section{Perfect powers with varying exponent}\label{sec:variable}
+
+The exponent in the power problem of Question~6.1(1) is fixed.
+For an irreducible integer recurrence one can go further. The key is
+to find a prime that divides the term exactly once. A single such
+prime rules out every exponent at once.
+
+\begin{corollary}\label{cor:variable}
+Let $(u_n)_{n\ge0}$ be a nonzero sequence of rational integers
+satisfying a linear recurrence with irreducible characteristic
+polynomial over $\Q$ of degree $k\ge2$. Suppose that the quotient
+of any two distinct roots is not a root of unity. From the polynomial
+and the first $k$ terms one can compute an integer $B$ such that
+for every $n\ge B$ some rational prime divides $u_n$ exactly once.
+One can therefore list all indices $n$ for which $u_n=b^d$ with
+$b\in\Z$ and $d\ge2$.
+\end{corollary}
+
+\begin{proof}
+In the splitting field write
+\[
+                    u_n=\sum_{i=1}^k c_i\alpha_i^n .
+\]
+The roots are distinct and nonzero. The first $k$ equations determine
+the coefficients by the Vandermonde determinant, and the recurrence
+gives the equality for all $n$. Galois conjugation permutes the
+pairs $(c_i,\alpha_i)$ transitively. Thus every $c_i$ is nonzero.
+
+Choose $W$ and a free basis $g_1,\ldots,g_s$ as in
+Section~\ref{sec:power}, using the splitting field. Write
+$\alpha_i^W=g^{a_i}$ with $a_i\in\Z^s$. The hypothesis on quotients
+makes the $a_i$ distinct. On the progression $Wm+r$ we evaluate
+\[
+       F_r(x)=\sum_{i=1}^k c_i\alpha_i^r x^{a_i}
+       \qquad\text{at}\qquad x=(g_1^m,\ldots,g_s^m).
+\]
+The group generated by the $\alpha_i^W$ is Galois invariant.
+The resulting linear action on the exponent lattice permutes the
+$a_i$ transitively. Since at least one of these points is a vertex
+of their convex hull, every one is a vertex.
+
+We claim that $F_r$ is squarefree in the Laurent polynomial ring.
+Suppose $F_r=H^2J$ with $H$ a nonunit. Choose an edge of the Newton
+polytope of $H$. Take a weight exposing this edge, generic in the
+relative interior of its normal cone. The face it exposes on the
+Newton polytope of $J$ is a point or a parallel edge. Indeed, ties
+between exponents of $J$ whose difference is not parallel to the
+chosen edge impose one of finitely many proper hyperplanes in the
+space of weights perpendicular to that edge. In dimension one take
+the zero weight.
+
+The terms of maximal weight multiply under products. Their convex
+hulls add by Minkowski addition, as is seen by taking maximal
+weights in each direction. Hence the exposed face for $F_r$ is an
+edge. Only its two endpoints can occur in the support, so the
+corresponding initial form is a binomial. Up to a unit it is
+$1+c x^a$ with $a\ne0$. For $a_j\ne0$ its logarithmic derivative
+$x_j\partial(1+c x^a)/\partial x_j$ is a unit in characteristic
+zero. This rules out a repeated factor, whereas the initial form
+of $H$ is a nonunit whose square divides the binomial.
+
+As $F_r$ has at least two terms, it has a prime factor. Apply
+Lemma~\ref{lem:isolation} to all its distinct prime factors,
+excluding the places where the scalar or any $g_j$ is a nonunit.
+For every $m$ beyond the computed bound $B_r$, one factor has
+valuation one at a place where all the others have valuation zero.
+Squarefreeness gives valuation one for $u_{Wm+r}$ itself. This
+valuation is the ramification index times the valuation at the
+underlying rational prime. Both integers must be one.
+
+We may take $B=W(1+\sum_{r=0}^{W-1}B_r)$. Below $B$ we include
+$0,1,-1$ whenever they occur as values. For $|u_n|>1$ it suffices
+to test $2\le d\le\lfloor\log_2|u_n|\rfloor$ by integer root
+extraction, retaining only odd exponents for negative values.
+\end{proof}
+
+\begingroup\footnotesize
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}
+
+\bibitem{CZ98}
+P.~Corvaja and U.~Zannier,
+\emph{Diophantine equations with power sums and universal Hilbert sets},
+Indag. Math. (N.S.) \textbf{9} (1998), 317--332.
+
+\bibitem{CZ02}
+P.~Corvaja and U.~Zannier,
+\emph{Finiteness of integral values for the ratio of two linear recurrences},
+Invent. Math. \textbf{149} (2002), 431--451.
+
+\bibitem{Goel}
+D.~Goel, \emph{Effective growth, Pisot $d$-th root, and sparse Hadamard
+quotient theorems for linear recurrence sequences}, preprint, December 2026,
+\href{https://hexagonmath.org/pdf/2612.01119v1}{Hexagon 2612.01119v1},
+\href{https://doi.org/10.5281/zenodo.25066979}{doi:10.5281/zenodo.25066979}.
+
+\bibitem{Vojta}
+OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
+preprint, December 11, 2026, family~383,
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{commit \texttt{0a7d702ba75d}}.
+
+\bibitem{Skolem}
+OurGoldbachProofs, \emph{Effective Skolem--Mahler--Lech, polynomial time
+in fixed order, and positivity for recurrences with simple dominant terms},
+preprint, December 2026,
+\href{https://github.com/OurGoldbachProofs/anon-manuscript/blob/6e177d52b8087397b9e191139e1068221692bfbf/13-general-skolem-decidability-and-positivity/paper/main.tex}{commit \texttt{6e177d52b808}}.
+
+\bibitem{Sutherland}
+A.~V.~Sutherland, \emph{Vojta's conjecture and strong Bombieri--Lang:
+verification status}, December 12, 2026,
+\url{https://math.mit.edu/~drew/vojta/}.
+
+\bibitem{Z00}
+U.~Zannier, \emph{A proof of Pisot's $d$th root conjecture},
+Ann. of Math. (2) \textbf{151} (2000), 375--383.
+
+\bibitem{Z05}
+U.~Zannier, \emph{Diophantine equations with linear recurrences.
+An overview of some recent progress},
+J. Th\'eor. Nombres Bordeaux \textbf{17} (2005), 423--435.
+
+\end{thebibliography}
+\endgroup
+\end{document}

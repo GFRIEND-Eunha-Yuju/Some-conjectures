@@ -14,6 +14,7 @@ Our Proof & Department of Mathematics, Imperial College London, United Kingdom
 - [Exterior zeros of symmetric Sobolev orthogonal polynomials](Exterior%20zeros%20of%20symmetric%20Sobolev%20orthogonal%20polynomials/paper.pdf) · [Lean](Exterior%20zeros%20of%20symmetric%20Sobolev%20orthogonal%20polynomials/Lean)
 - [The parity of the diameter of unlabelled trees](The%20parity%20of%20the%20diameter%20of%20unlabelled%20trees/paper.pdf) · [Lean](The%20parity%20of%20the%20diameter%20of%20unlabelled%20trees/Lean)
 - [The Goel conjecture on orbit intersections](The%20Goel%20conjecture%20on%20orbit%20intersections/paper.pdf) · [Lean](The%20Goel%20conjecture%20on%20orbit%20intersections/Lean)
+- [The Goel conjecture on sparse powers and quotients](The%20Goel%20conjecture%20on%20sparse%20powers%20and%20quotients/paper.pdf) · [Lean](The%20Goel%20conjecture%20on%20sparse%20powers%20and%20quotients/Lean)
 - [The Bays conjecture](The%20Bays%20conjecture/paper.pdf) · [Lean](The%20Bays%20conjecture/Lean)
 - [Effective dynamical Mordell-Lang for surface maps of small topological degree](Effective%20dynamical%20Mordell-Lang%20for%20surface%20maps%20of%20small%20topological%20degree/paper.pdf) · [Lean](Effective%20dynamical%20Mordell-Lang%20for%20surface%20maps%20of%20small%20topological%20degree/Lean)
 - [Uniform torsion over solvable extensions](Uniform%20torsion%20over%20solvable%20extensions/paper.pdf) · [Lean](Uniform%20torsion%20over%20solvable%20extensions/Lean)
