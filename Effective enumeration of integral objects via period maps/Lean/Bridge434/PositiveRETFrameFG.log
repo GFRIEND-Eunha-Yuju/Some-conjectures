@@ -1,0 +1,2 @@
+'Positive.ret_frame_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.ret_frame_map_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+PositiveRETFrameContinuous.lean:44:6: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+PositiveRETFrameContinuous.lean:59:6: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead

@@ -1,0 +1,2 @@
+'Bridge434.Cech.Datum.Frame.pairArrow_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.Frame.pairArrow_comp' depends on axioms: [propext, Classical.choice, Quot.sound]

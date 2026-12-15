@@ -1,0 +1,1 @@
+'Bridge434.Cech.Atlas.uniform_frame_card' depends on axioms: [propext, Classical.choice, Quot.sound]

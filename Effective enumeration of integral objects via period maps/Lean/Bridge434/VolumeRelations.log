@@ -1,0 +1,9 @@
+VolumeRelations.lean:35:10: warning: This simp argument is unused:
+  List.getElem?_eq_getElem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.get_eq_getElem]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Q478.External.relationRows_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.relationRows_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

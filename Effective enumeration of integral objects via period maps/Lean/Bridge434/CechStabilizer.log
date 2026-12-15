@@ -1,0 +1,4 @@
+CechStabilizer.lean:22:8: warning: `ext` did not consume the patterns `x`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+'Bridge434.Cech.Datum.Frame.frame_stabilizer_open' depends on axioms: [propext, Classical.choice, Quot.sound]

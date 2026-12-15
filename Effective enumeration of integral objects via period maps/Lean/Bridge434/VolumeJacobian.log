@@ -1,0 +1,1 @@
+'Q478.External.valid_of_jacobian_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

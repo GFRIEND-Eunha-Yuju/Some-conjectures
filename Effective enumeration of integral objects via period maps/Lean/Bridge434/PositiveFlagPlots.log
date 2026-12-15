@@ -1,0 +1,2 @@
+'Positive.flag_locallyHolSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.flag_horizontal_hol' depends on axioms: [propext, Classical.choice, Quot.sound]

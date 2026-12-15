@@ -1,0 +1,4 @@
+PositiveRETFinite.lean:30:38: warning: `Pi.algHom` has been deprecated: Use `AlgHom.pi` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.algHom` to `AlgHom.pi x`).
+'Positive.ret_finite_etale' depends on axioms: [propext, Classical.choice, Quot.sound]

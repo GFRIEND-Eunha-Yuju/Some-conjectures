@@ -1,0 +1,8 @@
+'Q478.External.generate_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.equation_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.equation_cut_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.uniform_galois_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.lift_le_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.projective_cut_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.enumerate_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.Desc.uniform_listed_residues' depends on axioms: [propext, Classical.choice, Quot.sound]

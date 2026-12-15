@@ -1,0 +1,2 @@
+'Q478.External.badPrime_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.badPrime_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

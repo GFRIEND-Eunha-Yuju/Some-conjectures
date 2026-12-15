@@ -1,0 +1,1 @@
+'Q478.External.common_fixes_relative' depends on axioms: [propext, Classical.choice, Quot.sound]

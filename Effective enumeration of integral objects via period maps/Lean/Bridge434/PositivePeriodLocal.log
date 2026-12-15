@@ -1,0 +1,2 @@
+PositivePeriodLocal.lean:16:37: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+'Positive.period_change_local' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+PositiveSingleNode.lean:63:40: warning: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PositiveSingleNode.lean:86:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PositiveSingleNode.lean:71:0: warning: automatically included section variable(s) unused in theorem `Positive.equivariant_of_single`:
+  [NumberField ↥K]
+  [GroupoidLaws D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField ↥K] [GroupoidLaws D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Positive.equivariant_of_single' depends on axioms: [propext, Classical.choice, Quot.sound]

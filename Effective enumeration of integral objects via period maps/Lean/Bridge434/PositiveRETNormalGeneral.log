@@ -1,0 +1,3 @@
+'Positive.ret_normal_maps_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.ret_chart_continuation_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.ret_period_extend_general' depends on axioms: [propext, Classical.choice, Quot.sound]

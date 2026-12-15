@@ -1,0 +1,1 @@
+'Bridge434.Cech.Datum.Frame.descend_galois_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

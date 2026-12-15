@@ -1,0 +1,2 @@
+'Q478.External.intPrimeTest_iff' depends on axioms: [propext, Quot.sound]
+'Q478.External.can_intPrimeTest' depends on axioms: [propext, Classical.choice, Quot.sound]

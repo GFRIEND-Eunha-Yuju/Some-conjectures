@@ -1,0 +1,5 @@
+'Bridge434.Cech.integral_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.genericEquiv_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.Frame.matching_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.localTrivialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.Frame.restrict_act' depends on axioms: [propext, Classical.choice, Quot.sound]

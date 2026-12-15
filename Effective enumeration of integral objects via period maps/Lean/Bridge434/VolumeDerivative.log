@@ -1,0 +1,10 @@
+VolumeDerivative.lean:55:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+VolumeDerivative.lean:77:40: warning: This simp argument is unused:
+  List.map_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Q478.External.derivativeCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.derivativeCode_val' depends on axioms: [propext, Classical.choice, Quot.sound]

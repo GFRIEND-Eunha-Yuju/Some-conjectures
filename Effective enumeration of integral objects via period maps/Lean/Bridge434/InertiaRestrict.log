@@ -1,0 +1,7 @@
+InertiaRestrict.lean:27:0: warning: automatically included section variable(s) unused in theorem `Bridge434.Inertia.mem_inertia_restrict`:
+  [NumberField K]
+  [NumberField E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [NumberField E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

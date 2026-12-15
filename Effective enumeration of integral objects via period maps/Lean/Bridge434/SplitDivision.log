@@ -1,0 +1,2 @@
+'Bridge434.Cech.div_triplet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.div_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

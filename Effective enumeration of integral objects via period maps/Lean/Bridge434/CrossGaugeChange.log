@@ -1,0 +1,1 @@
+'Bridge434.Cech.Datum.Frame.align_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]

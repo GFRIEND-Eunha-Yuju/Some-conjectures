@@ -1,0 +1,1 @@
+'Positive.dense_of_finite_image' depends on axioms: [propext, Classical.choice, Quot.sound]

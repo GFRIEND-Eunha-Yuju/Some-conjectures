@@ -1,0 +1,7 @@
+Q478/DescCert.lean:14:0: warning: automatically included section variable(s) unused in theorem `Q478.Desc.solution_excludes_unit`:
+  [Finite σ]
+  [IsAlgClosed Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite σ] [IsAlgClosed Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

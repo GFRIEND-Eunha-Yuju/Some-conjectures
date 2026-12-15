@@ -1,0 +1,1 @@
+'Positive.corner_glue' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+GaloisMatchTransition.lean:33:8: warning: automatically included section variable(s) unused in theorem `_private.GaloisMatchTransition.0.Bridge434.Cech.Datum.Frame.compose_actions`:
+  [Etale a]
+  [Surjective a]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Etale a] [Surjective a] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Bridge434.Cech.Datum.Frame.transition_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.Frame.transition_id' depends on axioms: [propext, Classical.choice, Quot.sound]

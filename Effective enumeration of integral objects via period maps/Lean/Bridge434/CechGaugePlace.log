@@ -1,0 +1,15 @@
+CechGaugePlace.lean:22:0: warning: automatically included section variable(s) unused in theorem `Bridge434.Cech.Twist.goodSheet_iff`:
+  [NumberField K]
+  [NumberField M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [NumberField M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CechGaugePlace.lean:40:0: warning: automatically included section variable(s) unused in theorem `Bridge434.Cech.Twist.sheet_stabilizer_eq`:
+  [NumberField K]
+  [NumberField M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [NumberField M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Bridge434.Cech.Twist.goodSheet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

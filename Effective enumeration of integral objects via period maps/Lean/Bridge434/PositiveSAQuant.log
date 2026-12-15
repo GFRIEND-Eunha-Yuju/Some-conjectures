@@ -1,0 +1,3 @@
+'Positive.Transfers.ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.Transfers.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.Transfers.closed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'OrbitChart.frame_of_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChart.rel_of_crossIso' depends on axioms: [propext, Classical.choice, Quot.sound]

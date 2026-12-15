@@ -1,0 +1,3 @@
+'Positive.wind_local_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.loopValue_local_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.multiplicity_ge_of_wind_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

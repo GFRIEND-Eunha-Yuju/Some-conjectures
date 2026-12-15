@@ -1,0 +1,1 @@
+'Q478.External.etale_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

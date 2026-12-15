@@ -1,0 +1,2 @@
+'Q478.External.positive_projective_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.positive_projective_fixed_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]

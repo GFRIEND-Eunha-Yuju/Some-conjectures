@@ -1,0 +1,14 @@
+CrossGaugeIso.lean:15:5: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CrossGaugeIso.lean:23:5: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Bridge434.Cech.crossLeft_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.crossRight_pre' depends on axioms: [propext, Classical.choice, Quot.sound]

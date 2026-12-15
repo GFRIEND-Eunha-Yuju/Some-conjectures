@@ -1,0 +1,2 @@
+'OrbitChart.unique_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChart.first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

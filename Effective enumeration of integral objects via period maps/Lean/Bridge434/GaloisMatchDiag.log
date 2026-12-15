@@ -1,0 +1,1 @@
+'Q478.GaloisMatch.eq_of_fromSpecResidueField' depends on axioms: [propext, Classical.choice, Quot.sound]

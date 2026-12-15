@@ -1,0 +1,1 @@
+'Bridge434.Cech.Datum.Frame.geometric_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]

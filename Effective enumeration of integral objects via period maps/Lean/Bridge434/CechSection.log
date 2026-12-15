@@ -1,0 +1,9 @@
+CechSection.lean:17:0: warning: automatically included section variable(s) unused in theorem `Bridge434.Cech.isOpen_integralLocus`:
+  [Algebra R D]
+  [IsScalarTower R D F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra R D] [IsScalarTower R D F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Bridge434.Cech.isOpen_integralLocus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.section_near' depends on axioms: [propext, Classical.choice, Quot.sound]

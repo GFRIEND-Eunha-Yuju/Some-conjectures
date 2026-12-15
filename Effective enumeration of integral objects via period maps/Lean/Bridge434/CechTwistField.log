@@ -1,0 +1,14 @@
+CechTwistField.lean:29:6: warning: `ext` did not consume the patterns `a`
+
+Note: This linter can be disabled with `set_option linter.unusedRCasesPattern false`
+CechTwistField.lean:38:0: warning: automatically included section variable(s) unused in theorem `Bridge434.Cech.Twist.sourceCoord_commutes`:
+  [MulAction Gal(M/K) B]
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MulAction Gal(M/K) B] [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+CechTwistField.lean:60:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Bridge434.Cech.Twist.sourcePoint_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

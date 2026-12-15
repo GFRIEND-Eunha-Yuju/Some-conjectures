@@ -1,0 +1,2 @@
+PositiveGeoOpen.lean:36:22: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+'Positive.cut_of_open' depends on axioms: [propext, Classical.choice, Quot.sound]

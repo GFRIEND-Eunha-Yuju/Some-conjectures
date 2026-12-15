@@ -1,0 +1,2 @@
+'Q478.External.canonicalInput_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.canonical_cut_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

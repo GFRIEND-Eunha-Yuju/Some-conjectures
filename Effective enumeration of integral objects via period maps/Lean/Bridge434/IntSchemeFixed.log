@@ -1,0 +1,20 @@
+IntSchemeFixed.lean:55:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+IntSchemeFixed.lean:66:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Q478.External.int_field_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.int_scheme_fixed_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.int_scheme_fixed_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.int_scheme_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

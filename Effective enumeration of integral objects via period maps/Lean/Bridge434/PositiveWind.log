@@ -1,0 +1,3 @@
+'Positive.wind_mul_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.wind_unit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.wind_unit_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]

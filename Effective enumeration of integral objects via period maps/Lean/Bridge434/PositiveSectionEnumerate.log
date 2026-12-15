@@ -1,0 +1,7 @@
+PositiveSectionEnumerate.lean:67:26: warning: Unused tactic linter: `(eff_apply ct; eff)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PositiveSectionEnumerate.lean:67:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Positive.can_section_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]

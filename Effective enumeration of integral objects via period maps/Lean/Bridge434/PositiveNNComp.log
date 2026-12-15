@@ -1,0 +1,8 @@
+PositiveNNComp.lean:20:41: warning: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PositiveNNComp.lean:32:4: warning: Try this: intro S ih Y l hl he a ha hs
+'Positive.nn_induction' depends on axioms: [propext, Classical.choice, Quot.sound]

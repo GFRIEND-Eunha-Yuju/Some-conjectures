@@ -1,0 +1,26 @@
+Q478/ArithHomogenize.lean:13:0: warning: automatically included section variable(s) unused in theorem `Q478.Arith.padTerms_degree`:
+  [Field K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Field K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Q478/ArithHomogenize.lean:29:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Q478/ArithHomogenize.lean:29:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q478/ArithHomogenize.lean:29:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Q478/ArithHomogenize.lean:54:8: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_ne_zero D hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Q478/ArithHomogenize.lean:90:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲

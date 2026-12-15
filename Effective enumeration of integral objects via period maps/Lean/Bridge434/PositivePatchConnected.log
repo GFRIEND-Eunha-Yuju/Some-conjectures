@@ -1,0 +1,6 @@
+PositivePatchConnected.lean:31:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+PositivePatchConnected.lean:31:31: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

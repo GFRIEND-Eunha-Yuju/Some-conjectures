@@ -1,0 +1,3 @@
+'Positive.boundary_multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.ram_ideal_of_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.eff_ram_of_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]

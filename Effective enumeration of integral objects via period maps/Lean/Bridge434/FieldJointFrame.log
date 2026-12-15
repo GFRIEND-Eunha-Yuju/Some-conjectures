@@ -1,0 +1,2 @@
+'Bridge434.Cech.joint_arrows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.joint_frame' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Q478.External.integer_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.integer_congr_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

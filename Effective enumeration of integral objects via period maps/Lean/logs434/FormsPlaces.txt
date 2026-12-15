@@ -1,0 +1,3 @@
+Q478/FormsPlaces.lean:74:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Q478/FormsPlaces.lean:79:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+Q478/FormsPlaces.lean:80:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead

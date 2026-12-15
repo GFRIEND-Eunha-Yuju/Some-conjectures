@@ -1,0 +1,2 @@
+'Positive.resolveLLP_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.resolveLLP_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

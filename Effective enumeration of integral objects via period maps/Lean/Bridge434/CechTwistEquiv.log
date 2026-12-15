@@ -1,0 +1,2 @@
+'Bridge434.Cech.Datum.Frame.targetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.Frame.targetEquiv_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

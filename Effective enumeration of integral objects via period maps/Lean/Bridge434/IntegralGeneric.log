@@ -1,0 +1,2 @@
+'Bridge434.extend_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.triple_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

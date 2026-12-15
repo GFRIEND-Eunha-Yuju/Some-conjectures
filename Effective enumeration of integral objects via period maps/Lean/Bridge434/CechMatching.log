@@ -1,0 +1,6 @@
+CechMatching.lean:34:14: warning: Unused tactic linter: `exact e` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CechMatching.lean:34:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

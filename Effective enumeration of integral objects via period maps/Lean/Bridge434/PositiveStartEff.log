@@ -1,0 +1,2 @@
+'Positive.can_start_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.can_start_eqns' depends on axioms: [propext, Classical.choice, Quot.sound]

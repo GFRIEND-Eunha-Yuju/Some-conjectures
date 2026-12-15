@@ -1,0 +1,3 @@
+'Positive.connected_test_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.connected_test_task' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.connected_test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

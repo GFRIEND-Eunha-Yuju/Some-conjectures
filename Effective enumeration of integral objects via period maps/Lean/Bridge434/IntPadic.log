@@ -1,0 +1,1 @@
+'Q478.External.intPadic_point' depends on axioms: [propext, Classical.choice, Quot.sound]

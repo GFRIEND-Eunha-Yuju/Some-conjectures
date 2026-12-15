@@ -1,0 +1,2 @@
+PositiveRETCoarseTransition.lean:42:51: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+'Positive.ret_coarse_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+CechTorsor.lean:72:16: warning: Unused tactic linter: `exact hn` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CechTorsor.lean:72:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

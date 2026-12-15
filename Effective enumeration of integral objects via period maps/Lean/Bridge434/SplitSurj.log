@@ -1,0 +1,2 @@
+'ZeroJoin.split_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroJoin.Chart.qc' depends on axioms: [propext, Classical.choice, Quot.sound]

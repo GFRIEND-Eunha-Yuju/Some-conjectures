@@ -1,0 +1,3 @@
+'ZeroTable.coords_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroTable.relations_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroTable.finite_coords' depends on axioms: [propext, Classical.choice, Quot.sound]

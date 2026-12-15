@@ -1,0 +1,1 @@
+'Positive.resolve_hfix' depends on axioms: [propext, Classical.choice, Quot.sound]

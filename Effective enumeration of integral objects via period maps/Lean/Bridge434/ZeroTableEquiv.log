@@ -1,0 +1,1 @@
+'ZeroTable.can_affine_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

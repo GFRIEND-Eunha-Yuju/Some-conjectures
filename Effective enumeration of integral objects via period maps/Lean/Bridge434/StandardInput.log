@@ -1,0 +1,2 @@
+'Q478.External.standardInput_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.CanonicalDatum.valid_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

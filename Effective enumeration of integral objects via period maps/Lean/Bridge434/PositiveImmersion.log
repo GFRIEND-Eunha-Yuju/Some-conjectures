@@ -1,0 +1,7 @@
+PositiveImmersion.lean:14:8: warning: automatically included section variable(s) unused in theorem `_private.PositiveImmersion.0.Positive.imm_change_derivative`:
+  [FiniteDimensional ℂ E]
+  [FiniteDimensional ℂ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

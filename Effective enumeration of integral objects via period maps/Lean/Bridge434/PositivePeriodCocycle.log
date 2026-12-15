@@ -1,0 +1,2 @@
+PositivePeriodCocycle.lean:17:42: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+'Positive.period_cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]

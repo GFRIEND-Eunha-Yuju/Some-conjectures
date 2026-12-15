@@ -1,0 +1,1 @@
+'Q478.External.minor_rename_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

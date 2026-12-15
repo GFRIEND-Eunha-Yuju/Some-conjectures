@@ -1,0 +1,2 @@
+'Positive.smoothRETBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.smoothRETFactor' depends on axioms: [propext, Classical.choice, Quot.sound]

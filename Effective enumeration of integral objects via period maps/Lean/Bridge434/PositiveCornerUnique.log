@@ -1,0 +1,4 @@
+PositiveCornerUnique.lean:41:4: warning: Unused tactic linter: `change (f z).fil = (g z).fil` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Positive.corner_agree' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+BadPrimeRing.lean:20:10: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.

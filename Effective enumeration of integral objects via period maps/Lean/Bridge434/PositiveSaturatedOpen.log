@@ -1,0 +1,1 @@
+'Positive.open_image_basic' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+PositiveBigSep.lean:25:41: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Positive.big_of_pseudoeffective_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.big_of_boundary_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

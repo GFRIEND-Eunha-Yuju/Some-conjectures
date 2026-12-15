@@ -1,0 +1,2 @@
+'Positive.big_log_of_eff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.eventually_big_log' depends on axioms: [propext, Classical.choice, Quot.sound]

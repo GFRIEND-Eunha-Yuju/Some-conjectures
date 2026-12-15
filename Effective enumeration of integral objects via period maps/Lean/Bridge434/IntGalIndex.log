@@ -1,0 +1,2 @@
+'Q478.External.int_gal_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.can_int_gal_index' depends on axioms: [propext, Classical.choice, Quot.sound]

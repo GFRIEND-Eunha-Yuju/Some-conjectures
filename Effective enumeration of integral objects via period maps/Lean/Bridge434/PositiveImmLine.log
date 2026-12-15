@@ -1,0 +1,7 @@
+PositiveImmLine.lean:10:0: warning: automatically included section variable(s) unused in theorem `Positive.imm_line`:
+  [FiniteDimensional ℂ E]
+  [FiniteDimensional ℂ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

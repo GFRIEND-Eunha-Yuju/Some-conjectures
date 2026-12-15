@@ -1,0 +1,2 @@
+'Q478.External.positive_local_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.positive_local_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+PositiveImmLinear.lean:17:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+PositiveImmLinear.lean:20:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+PositiveImmLinear.lean:17:45: warning: Unused tactic linter: `exact hp _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PositiveImmLinear.lean:20:45: warning: Unused tactic linter: `exact hi _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PositiveImmLinear.lean:25:0: warning: automatically included section variable(s) unused in theorem `Positive.imm_min_kernel`:
+  [FiniteDimensional ℂ E]
+  [FiniteDimensional ℂ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] [FiniteDimensional ℂ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PositiveImmLinear.lean:37:0: warning: automatically included section variable(s) unused in theorem `Positive.imm_kernel`:
+  [FiniteDimensional ℂ F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,7 @@
+PositiveSaturatedTensor.lean:53:20: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+PositiveSaturatedTensor.lean:57:75: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Positive.tensorEval_left' depends on axioms: [propext, Quot.sound]
+'Positive.tensorEval_right' depends on axioms: [propext, Quot.sound]
+'Positive.tensor_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

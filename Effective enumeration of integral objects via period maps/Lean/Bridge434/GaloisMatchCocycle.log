@@ -1,0 +1,5 @@
+GaloisMatchCocycle.lean:48:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Bridge434.Cech.Datum.Frame.galoisArrow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Datum.Frame.galoisArrow_one' depends on axioms: [propext, Classical.choice, Quot.sound]

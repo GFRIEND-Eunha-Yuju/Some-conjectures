@@ -1,0 +1,2 @@
+'Positive.periodFixers_restrict' depends on axioms: [propext, Quot.sound]
+'Positive.period_chart_change' depends on axioms: [propext, Classical.choice, Quot.sound]

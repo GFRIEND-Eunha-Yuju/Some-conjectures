@@ -1,0 +1,4 @@
+IntLocalTest.lean:22:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Q478.External.can_int_local_test' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Contract.lean:44:76: warning: This simp argument is unused:
+  decodeRat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contractStep, OAI.NumberTheory.EffectiveVojta.Coeff.eval, symb, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Q478.External.contractPoly_val' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Q478.External.badPrimeJointBound_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.badPrimeJoint_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.badPrimeJoint_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

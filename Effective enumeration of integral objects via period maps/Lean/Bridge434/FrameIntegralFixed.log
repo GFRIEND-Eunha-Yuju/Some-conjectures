@@ -1,0 +1,1 @@
+'Bridge434.Cech.Datum.Frame.integral_frame_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

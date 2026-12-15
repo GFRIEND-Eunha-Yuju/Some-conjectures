@@ -1,0 +1,1 @@
+'Bridge434.Cech.galoisPair_desc' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Positive.normalization_point_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.normalization_point_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.normalization_point_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

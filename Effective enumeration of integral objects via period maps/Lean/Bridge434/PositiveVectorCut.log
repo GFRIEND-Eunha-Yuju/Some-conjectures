@@ -1,0 +1,17 @@
+PositiveVectorCut.lean:17:8: warning: automatically included section variable(s) unused in theorem `_private.PositiveVectorCut.0.Q478.External.vector_eval_map`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PositiveVectorCut.lean:23:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PositiveVectorCut.lean:44:21: warning: This simp argument is unused:
+  List.getElem?_ofFn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [i.isLt, hvi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Q478.External.positive_vector_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

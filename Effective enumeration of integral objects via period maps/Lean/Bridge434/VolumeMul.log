@@ -1,0 +1,2 @@
+'Q478.External.polyMul_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.polyMul_val' depends on axioms: [propext, Classical.choice, Quot.sound]

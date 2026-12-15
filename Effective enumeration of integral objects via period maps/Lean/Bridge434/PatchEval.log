@@ -1,0 +1,2 @@
+'Q478.External.expandCoeff_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.expandPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+PositiveRETCoarseOpen.lean:11:6: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+PositiveRETCoarseOpen.lean:11:6: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+'Positive.ret_open_descend_on' depends on axioms: [propext, Classical.choice, Quot.sound]

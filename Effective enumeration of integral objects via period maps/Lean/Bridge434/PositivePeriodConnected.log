@@ -1,0 +1,14 @@
+PositivePeriodConnected.lean:13:68: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:18:49: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:19:47: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:24:44: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:25:41: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:34:41: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:35:41: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:62:69: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:68:71: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:70:55: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:71:47: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+PositivePeriodConnected.lean:85:42: warning: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+'Positive.period_connected_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.period_connected_germ' depends on axioms: [propext, Classical.choice, Quot.sound]

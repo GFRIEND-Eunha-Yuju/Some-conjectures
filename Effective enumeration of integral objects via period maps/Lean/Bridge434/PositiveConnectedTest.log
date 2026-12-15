@@ -1,0 +1,16 @@
+PositiveConnectedTest.lean:8:0: warning: automatically included section variable(s) unused in theorem `Positive.coverCrosses_iff_formula`:
+  [TopologicalSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PositiveConnectedTest.lean:41:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Positive.connectedSpace_iff_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.can_connected_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]

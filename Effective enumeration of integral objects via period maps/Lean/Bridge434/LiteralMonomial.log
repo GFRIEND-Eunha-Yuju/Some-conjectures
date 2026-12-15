@@ -1,0 +1,2 @@
+'Q478.External.literalMonomial_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.literalMonomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

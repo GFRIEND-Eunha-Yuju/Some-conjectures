@@ -1,0 +1,1 @@
+'Positive.can_reduced_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]

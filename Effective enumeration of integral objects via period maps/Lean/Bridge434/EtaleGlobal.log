@@ -1,0 +1,1 @@
+'Q478.External.finite_arrow_global' depends on axioms: [propext, Classical.choice, Quot.sound]

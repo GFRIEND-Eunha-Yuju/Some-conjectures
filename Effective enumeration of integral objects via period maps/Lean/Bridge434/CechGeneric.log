@@ -1,0 +1,1 @@
+'Bridge434.Cech.genericEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+CechTwist.lean:65:16: warning: Unused tactic linter: `exact h` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CechTwist.lean:65:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CechTwist.lean:67:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CechTwist.lean:70:0: warning: Definition `Bridge434.Cech.Twist.action` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+'Bridge434.Cech.Twist.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.Twist.move_source' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+IntImage.lean:44:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Q478.External.int_mem_image_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.can_int_mem_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.can_int_image_list' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Q478.External.literalTuples_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.literalTuples_computable' depends on axioms: [propext, Classical.choice, Quot.sound]

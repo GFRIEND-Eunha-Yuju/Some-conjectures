@@ -1,0 +1,1 @@
+'Bridge434.Cech.integral_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]

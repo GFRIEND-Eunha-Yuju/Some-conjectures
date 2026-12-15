@@ -1,0 +1,2 @@
+PositiveDiagonal.lean:10:20: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+'Q478.External.positive_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

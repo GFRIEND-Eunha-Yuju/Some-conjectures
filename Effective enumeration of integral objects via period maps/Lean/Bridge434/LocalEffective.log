@@ -1,0 +1,13 @@
+LocalEffective.lean:91:26: warning: Unused tactic linter: `(eff_change getE (((d * p : ℕ) : E) * x); eff)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LocalEffective.lean:91:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LocalEffective.lean:74:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Q478.External.can_integralAt_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.integralAt_residue_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.can_integralAt_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.can_abv_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]

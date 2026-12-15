@@ -1,0 +1,1 @@
+'Q478.External.singleInput_encoded' depends on axioms: [propext, Classical.choice, Quot.sound]

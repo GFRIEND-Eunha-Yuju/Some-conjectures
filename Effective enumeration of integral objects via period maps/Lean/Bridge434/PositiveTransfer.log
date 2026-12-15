@@ -1,0 +1,2 @@
+'PositiveTransfer.transfer_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveTransfer.transfer_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]

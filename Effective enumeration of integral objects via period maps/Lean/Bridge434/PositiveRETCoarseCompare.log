@@ -1,0 +1,8 @@
+PositiveRETCoarseCompare.lean:39:43: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+PositiveRETCoarseCompare.lean:28:16: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Positive.ret_coarse_compare' depends on axioms: [propext, Classical.choice, Quot.sound]

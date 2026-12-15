@@ -1,0 +1,2 @@
+ArrowRigidity.lean:15:22: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+'Q478.External.arrow_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

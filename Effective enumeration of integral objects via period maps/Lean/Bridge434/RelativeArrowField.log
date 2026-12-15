@@ -1,0 +1,2 @@
+'Q478.External.unramified_coordinate_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.unramified_arrow_field' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Positive.ret_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.ret_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+PositiveTensorLift.lean:14:20: warning: `TensorProduct.induction_on` has been deprecated: Use `TensorProduction.inductionOn` instead
+PositiveTensorLift.lean:24:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Positive.tensor_lift' depends on axioms: [propext, Quot.sound]
+'Positive.ringHom_ext_generators' depends on axioms: [propext, Classical.choice, Quot.sound]

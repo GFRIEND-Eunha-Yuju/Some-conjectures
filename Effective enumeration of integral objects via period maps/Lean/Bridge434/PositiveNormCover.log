@@ -1,0 +1,7 @@
+PositiveNormCover.lean:25:69: warning: Unused tactic linter: `infer_instance` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PositiveNormCover.lean:25:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Positive.complex_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

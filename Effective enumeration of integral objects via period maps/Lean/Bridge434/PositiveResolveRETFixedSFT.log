@@ -1,0 +1,2 @@
+'Positive.resolve_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.resolve_fixed_sft' depends on axioms: [propext, Classical.choice, Quot.sound]

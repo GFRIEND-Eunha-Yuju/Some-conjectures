@@ -1,0 +1,1 @@
+'Q478.External.can_positive_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

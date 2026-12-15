@@ -1,0 +1,19 @@
+GaloisMatchFpqc.lean:63:16: warning: Unused tactic linter: `exact Category.assoc k l x` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GaloisMatchFpqc.lean:63:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GaloisMatchFpqc.lean:77:0: warning: automatically included section variable(s) unused in theorem `Bridge434.Cech.Datum.Frame.fpqc_sheaf`:
+  [GroupoidLaws D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [GroupoidLaws D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GaloisMatchFpqc.lean:93:16: warning: Unused tactic linter: `exact e` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+GaloisMatchFpqc.lean:93:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Bridge434.Cech.Datum.Frame.fpqc_sheaf' depends on axioms: [propext, Classical.choice, Quot.sound]

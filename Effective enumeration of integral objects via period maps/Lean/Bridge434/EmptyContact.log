@@ -1,0 +1,4 @@
+EmptyContact.lean:25:6: warning: Try `simp at hl` instead of `simpa using hl`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Q478.External.empty_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

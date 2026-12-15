@@ -1,0 +1,2 @@
+'Positive.exists_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.apply_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'OrbitChart.same_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitChart.unique_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

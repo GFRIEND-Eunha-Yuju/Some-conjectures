@@ -1,0 +1,1 @@
+'ZeroJoin.Chart.joint_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Nonempty.lean:36:6: warning: Try `simp at hh` instead of `simpa using hh`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OAI.NumberTheory.Transcendence.Effective.hasPoint478_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Transcendence.Effective.hasPoint478_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

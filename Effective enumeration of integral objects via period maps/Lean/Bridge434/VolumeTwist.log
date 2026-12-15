@@ -1,0 +1,8 @@
+VolumeTwist.lean:33:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+VolumeTwist.lean:33:2: warning: Unused tactic linter: `all_goals ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Q478.External.twistCode_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.twistCode_val' depends on axioms: [propext, Classical.choice, Quot.sound]

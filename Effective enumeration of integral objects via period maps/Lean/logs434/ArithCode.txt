@@ -1,0 +1,3 @@
+Q478/ArithCode.lean:58:49: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

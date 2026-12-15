@@ -1,0 +1,2 @@
+'Q478.External.intLocalRestrict_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q478.External.intLocalRestrict_ker' depends on axioms: [propext, Classical.choice, Quot.sound]

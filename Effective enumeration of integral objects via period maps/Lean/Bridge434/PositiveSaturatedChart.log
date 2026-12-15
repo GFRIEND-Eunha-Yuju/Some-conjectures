@@ -1,0 +1,24 @@
+PositiveSaturatedChart.lean:32:11: warning: automatically included section variable(s) unused in theorem `Positive.chartPoint_scalar`:
+  [NumberField ↥K]
+  [GroupoidLaws D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField ↥K] [GroupoidLaws D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PositiveSaturatedChart.lean:40:11: warning: automatically included section variable(s) unused in theorem `Positive.chartPoint_proj`:
+  [NumberField ↥K]
+  [GroupoidLaws D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField ↥K] [GroupoidLaws D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+PositiveSaturatedChart.lean:51:0: warning: automatically included section variable(s) unused in theorem `Positive.chart_polynomial`:
+  [NumberField ↥K]
+  [GroupoidLaws D]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField ↥K] [GroupoidLaws D] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Positive.chartPoint_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.chartPoint_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Positive.chart_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

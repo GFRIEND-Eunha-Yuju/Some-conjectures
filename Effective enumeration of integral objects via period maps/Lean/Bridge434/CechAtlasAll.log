@@ -1,0 +1,4 @@
+'Bridge434.Cech.atlas_from_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.atlas_with_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.branch_generic_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge434.Cech.integral_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]

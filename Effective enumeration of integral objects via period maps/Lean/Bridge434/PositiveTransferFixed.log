@@ -1,0 +1,3 @@
+'PositiveTransfer.qbar_dnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveTransfer.qbar_dnf_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveTransfer.transfer_predicate_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
