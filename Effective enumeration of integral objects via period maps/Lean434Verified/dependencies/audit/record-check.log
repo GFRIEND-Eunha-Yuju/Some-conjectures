@@ -1,0 +1,7 @@
+Source hash rows match the 2057-module object inventory exactly.
+Historical base: source + Lean version + mathlib HEAD + transitive input signatures: 1905 matches.
+Final expansion: matching recorded source and object hashes: 100
+Supplemental records from original build logs (file names normalized to OAI-relative paths).
+104 entries
+Matching supplemental source and object pairs: 52
+PASS: 1905 historical input signatures + 152 source/object records.

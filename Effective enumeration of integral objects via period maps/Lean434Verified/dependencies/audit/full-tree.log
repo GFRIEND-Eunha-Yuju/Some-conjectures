@@ -1,0 +1,4 @@
+Recursive check of extracted lean/OAI; includes directories without direct blobs.
+Expected 544a724ef26a588fb94664d82be9171941f72e35 actual 544a724ef26a588fb94664d82be9171941f72e35 files Counter({'.lean': 210925}) directories with / without direct blobs 4357 66
+Nonmatching entries: []
+PASS: full extracted OAI subtree equals the public Git tree.

@@ -1,0 +1,122 @@
+{
+  "OAI.NumberTheory.Transcendence.Geo.HodgeComparison.assembled": [
+    "Q478HodgeAssembly",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.TheoremSix.Descent56.effective_enumeration": [
+    "TestPower60Enumeration",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.TheoremSix.Descent56.no_projective_obstruction": [
+    "TestPower60Enumeration",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.TheoremSix.Descent56.program_isolated_or_klt": [
+    "TestPower60Enumeration",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.TheoremSix.Descent56.theorem_6_1": [
+    "TestPower60Enumeration",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.ConnectedCurve.enumeration_from_hypothesis": [
+    "TestGrowth55Hypothesis",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.ConnectedCurve.proposition_4_2": [
+    "TestGrowth55Hypothesis",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.HypothesisCut.checked_hypothesis21": [
+    "WholeHypothesisCut",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.HypothesisCut.hypothesis21_iff_cutsTarget": [
+    "WholeHypothesisCut",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.NormalModification.lemma41_43": [
+    "TestWhole43Lemma",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.certificate_enumeration_of_cut": [
+    "WholeDetEnumeration",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.lemma41_of_node43": [
+    "TestWhole43Lemma",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole.theorem_3_2": [
+    "WholeTheoremThree",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole43.compatible43": [
+    "TestWhole43Lemma",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Positive.Whole43.polarized43": [
+    "TestWhole43Lemma",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.TheoremSeven.Seven56.minima": [
+    "TestSeven56Min",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.TheoremSeven.Seven56.section_seven": [
+    "TestSeven56",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.TheoremSeven.Seven56.theorem_7_1_complete": [
+    "TestSeven56",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.Twelve.TwelveJoint.twelve_by_generic_period": [
+    "TwelveJoint",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.Twelve.TwelvePeriodStack.twelve_by_period": [
+    "TwelvePeriodStack",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.Weak60.WeakPeriod.toSeven": [
+    "TestWeak60Period",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.Weak60.dominate": [
+    "TestWeak60Resolution",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.Weak60.theorem_6_1_weak": [
+    "TestWeak60Enumeration",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "Q478.Weak60.weak_iff_seven": [
+    "TestWeak60Equivalence",
+    "theorem",
+    "propext,Classical.choice,Quot.sound"
+  ]
+}

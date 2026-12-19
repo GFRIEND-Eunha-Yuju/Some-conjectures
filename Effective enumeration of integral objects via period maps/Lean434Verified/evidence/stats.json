@@ -1,0 +1,441 @@
+{
+  "axioms": {
+    "Classical.choice": 46082,
+    "Quot.sound": 48271,
+    "propext": 49165
+  },
+  "declarations": 57100,
+  "duplicates": {
+    "AlgebraicGeometry.Scheme.germOs.congr_simp": [
+      "JacRatios",
+      "TestPower60Fermat"
+    ],
+    "Bridge434.Cech.CrossIso.comp.congr_simp": [
+      "PathAction",
+      "StackEquivalence"
+    ],
+    "Bridge434.Cech.CrossLeft.congr_simp": [
+      "CrossGaugeExtend",
+      "GenericIsomorphism"
+    ],
+    "Bridge434.Cech.CrossLeft.eq_1": [
+      "CrossGaugeExtend",
+      "CrossLaws",
+      "GenericIsomorphism"
+    ],
+    "Bridge434.Cech.CrossRight.congr_simp": [
+      "CrossGaugeExtend",
+      "GenericIsomorphism"
+    ],
+    "Bridge434.Cech.CrossRight.eq_1": [
+      "CrossGaugeExtend",
+      "CrossLaws",
+      "GenericIsomorphism"
+    ],
+    "Bridge434.Cech.CrossSquare.eq_1": [
+      "CrossGaugeExtend",
+      "CrossLaws",
+      "GenericIsomorphism"
+    ],
+    "Bridge434.Cech.Datum.Frame.mk.congr_simp": [
+      "CechSheaf",
+      "GaloisMatchFpqc",
+      "RecoverSplitFrame"
+    ],
+    "Bridge434.Cech.Datum.Frame.restrict.eq_1": [
+      "CechSheaf",
+      "GaloisMatchFpqc"
+    ],
+    "Bridge434.Cech.arrowJoin.eq_1": [
+      "TwistGauge",
+      "ZeroJoinUnit"
+    ],
+    "Bridge434.Jac.rawOmega.eq_1": [
+      "JacLocal",
+      "JacUnit"
+    ],
+    "OAI.NumberTheory.Transcendence.Analytic.HolOs.pull.congr_simp": [
+      "DengLogDerivative",
+      "SixNormalTransfer"
+    ],
+    "OAI.NumberTheory.Transcendence.Analytic.Kahler.KForm.P.congr_simp": [
+      "DengBigMetric",
+      "GenusKahler40",
+      "OAI.NumberTheory.Transcendence.Geo.Kahler.Harmonic"
+    ],
+    "OAI.NumberTheory.Transcendence.Cx.Hom.HLinear.congr_simp": [
+      "OAI.NumberTheory.Transcendence.Geo.Deligne.Descent",
+      "OAI.NumberTheory.Transcendence.Geo.Cx.RBCExact"
+    ],
+    "OAI.NumberTheory.Transcendence.Cx.Hom.HSemilinear.congr_simp": [
+      "OAI.NumberTheory.Transcendence.Geo.Deligne.Descent",
+      "OAI.NumberTheory.Transcendence.Geo.Cx.RBCExact"
+    ],
+    "OAI.NumberTheory.Transcendence.GA.Piece.mk.congr_simp": [
+      "OAI.NumberTheory.Transcendence.Geo.Log.FormsBC",
+      "OAI.NumberTheory.Transcendence.Geo.Log.TwistExact"
+    ],
+    "OAI.NumberTheory.Transcendence.IsBC.basis.congr_simp": [
+      "DengAlgebraicBlocks",
+      "SevenNormalModel"
+    ],
+    "OAI.NumberTheory.Transcendence.MumfordTate.H.VHS.Flag.chart.congr_simp": [
+      "FlagIsometry",
+      "ResolutionSubmersion"
+    ],
+    "OAI.NumberTheory.Transcendence.MumfordTate.H.VHS.Flag.energy.congr_simp": [
+      "HiggsPluckerFrame",
+      "SixKltGerm"
+    ],
+    "OAI.NumberTheory.Transcendence.RingSh.holScalar.congr_simp": [
+      "PMSlice42",
+      "PMEval42"
+    ],
+    "OAI.NumberTheory.Vojta.Geometry.SmoothN.volume.congr_simp": [
+      "ConeDiscrepancy",
+      "WholeConnectedCurveLocal"
+    ],
+    "Positive.Active.Deng.GradeDet.gradedVector.eq_1": [
+      "DengGradeLiftDet",
+      "DengGradeNorm"
+    ],
+    "Positive.Active.Deng.GradeDet.hodgeCoords.congr_simp": [
+      "DengGraphNorm",
+      "DengTensorHiggsNorm"
+    ],
+    "Positive.Active.Deng.GradeDet.tensorHodgeCoords.eq_1": [
+      "DengBoundaryMetricFrame",
+      "DengTensorHiggsNorm"
+    ],
+    "Positive.Active.Deng.ProjectedFrame.mk.congr_simp": [
+      "DengGradeBounds",
+      "DengMatrixChange"
+    ],
+    "Positive.Active.Deng.SatSingular.DualCurve45.pair.congr_simp": [
+      "TestAmpleSq45",
+      "TestNefPerturb45",
+      "TestNefLimit45",
+      "TestLossGeom45",
+      "TestNefLower45"
+    ],
+    "Positive.Active.Deng.away.eq_1": [
+      "DengExtraDense",
+      "DengLineMonic",
+      "DengWeightHiggs",
+      "DengWeightRestrict",
+      "DengWeightSplit",
+      "HiggsPluckerFrame"
+    ],
+    "Positive.Active.Deng.punct.eq_1": [
+      "DengHolomorphicGerm",
+      "HiggsPluckerFrame"
+    ],
+    "Positive.Active.Higgs.Plucker.graphTensor.congr_simp": [
+      "DengGraphGradeChart",
+      "DengGraphHomogeneous"
+    ],
+    "Positive.Active.Higgs.Plucker.hodgeNorm.eq_1": [
+      "DengRankDisk",
+      "HiggsSchwarzBlock"
+    ],
+    "Positive.Active.Higgs.Plucker.markedDet.congr_simp": [
+      "DengBaseCompare",
+      "DengBaseGauge"
+    ],
+    "Positive.Active.Higgs.Plucker.stepRank.eq_1": [
+      "DengGradedFrame",
+      "DengGraphQuotient"
+    ],
+    "Positive.Active.PureFrameTate.effective.congr_simp": [
+      "DengTensorFiltration",
+      "HiggsPluckerFrame"
+    ],
+    "Positive.Active.SelectedFrame.GriffithsPatch.baseMetric.eq_1": [
+      "DengBasePositive",
+      "DengBasePullback"
+    ],
+    "Positive.Active.SelectedFrame.Restriction.BoxMarking.QuotColumns.lift.eq_1": [
+      "DengGradeBounds",
+      "DengMatrixChange"
+    ],
+    "Positive.Active.SelectedFrame.Restriction.BoxMarking.QuotColumns.projected.eq_1": [
+      "DengGradeBounds",
+      "DengMatrixChange"
+    ],
+    "Positive.Active.SelectedFrame.Restriction.ResolvedPluckerChart.graphSection.congr_simp": [
+      "DengGraphHorizontal",
+      "DengGraphNormalized"
+    ],
+    "Positive.PlaceInput.Presents.generic.congr_simp": [
+      "WholeAtlasReduction",
+      "TestSeven55Fibre"
+    ],
+    "Positive.monodromyWord.eq_1": [
+      "PositiveLocalWord",
+      "WordCriterion"
+    ],
+    "Positive.points.eq_1": [
+      "PositiveCoreEff",
+      "PositiveGeoOpen"
+    ],
+    "Q478.Cone.QuotientModel.Resolution.ComplexCharts.base.eq_1": [
+      "ConeBirational",
+      "ConeIndex"
+    ],
+    "Q478.Cover.boundaryWord.eq_1": [
+      "PositiveTorsionFree",
+      "Q478.BoundaryInertia"
+    ],
+    "Q478.External.badBound.eq_1": [
+      "FieldJointContain",
+      "FrameAffine",
+      "PositiveJointBound"
+    ],
+    "Q478.External.badPrimeJointBound.eq_1": [
+      "FieldJointContain",
+      "FrameAffine",
+      "PositiveJointBound"
+    ],
+    "Q478.External.badPrimeListBound.eq_1": [
+      "FieldJointContain",
+      "FrameAffine",
+      "PositiveJointBound"
+    ],
+    "Q478.External.jointBase.congr_simp": [
+      "PlaceCodes",
+      "WholeKEquations"
+    ],
+    "Q478.Power60.Ramify.divisors.eq_1": [
+      "TestPower60Single",
+      "TestPower60RamifyRootAdapted"
+    ],
+    "Q478.Twelve.CentralPolarization.pair.congr_simp": [
+      "PolarizedCurvature",
+      "PureFrameTate"
+    ]
+  },
+  "kinds": {
+    "constructor": 652,
+    "definition": 17388,
+    "inductive": 520,
+    "recursor": 520,
+    "theorem": 38020
+  },
+  "modules": 2947,
+  "skipped_theorems": 0,
+  "unique": 57037,
+  "uniqueKinds": {
+    "constructor": 652,
+    "definition": 17388,
+    "inductive": 520,
+    "recursor": 520,
+    "theorem": 37957
+  },
+  "unsafe_partial": [
+    [
+      "DengActiveIterate",
+      "Positive.Active.Deng.BlockRead.activePower._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengActiveIterate",
+      "Positive.Active.Deng.BlockRead.iterIndex._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengActiveIterate",
+      "Positive.Active.Deng.BlockRead.logPower._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengActiveIterate",
+      "Positive.Active.Deng.BlockRead.arrowIterate._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengGradingTop",
+      "Positive.Active.Deng.gradingOfBlocks._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengHiggsIntegrable",
+      "Positive.Active.Deng.Integrable.iter._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengHiggsIteration",
+      "Positive.Active.Deng.Chain.ofGrading._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengHiggsIteration",
+      "Positive.Active.Deng.Chain.κ._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengHiggsIteration",
+      "Positive.Active.Deng.power._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengSymBoundary",
+      "Positive.Active.Deng.SymBoundary.powerMap._unsafe_rec",
+      "definition"
+    ],
+    [
+      "DengWordRead",
+      "Positive.Active.Deng.WordRead.word._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsKernel",
+      "Positive.Active.Higgs.Grading.weight._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsKernel",
+      "Positive.Active.Higgs.Grading.kills._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsKernel",
+      "Positive.Active.Higgs.Grading.contraction._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsKernel",
+      "Positive.Active.Higgs.Grading.agree._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsKernel",
+      "Positive.Active.Higgs.Grading.rank._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsKernel",
+      "Positive.Active.Higgs.Grading.source._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsMinor",
+      "Positive.Active.Higgs.Grading.Reduced._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsUniform",
+      "Positive.Active.Higgs.Grading.boundedDuals._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsUniform",
+      "Positive.Active.Higgs.Grading.parityRanks._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsUnipotentSNC",
+      "Positive.Active.Higgs.Plucker.Unipotent.gaugeBound._unsafe_rec",
+      "definition"
+    ],
+    [
+      "HiggsUnipotentSNC",
+      "Positive.Active.Higgs.Plucker.Unipotent.orderedGauge._unsafe_rec",
+      "definition"
+    ],
+    [
+      "LiteralTuples",
+      "Q478.External.literalTuples._unsafe_rec",
+      "definition"
+    ],
+    [
+      "PathAction",
+      "Positive.PathGeneration.Walk.follow._unsafe_rec",
+      "definition"
+    ],
+    [
+      "PositiveProjectedUnion",
+      "Positive.Projected.unions._unsafe_rec",
+      "definition"
+    ],
+    [
+      "Q478.ArithClear",
+      "Q478.Arith.evalInverse._unsafe_rec",
+      "definition"
+    ],
+    [
+      "Q478.ArithClear",
+      "Q478.Arith.clearMinor._unsafe_rec",
+      "definition"
+    ],
+    [
+      "Q478.DescentRun",
+      "Q478.runSearch._unsafe_rec",
+      "definition"
+    ],
+    [
+      "Q478.FormsOrbit",
+      "Q478.Forms.orbitReps._unsafe_rec",
+      "definition"
+    ],
+    [
+      "ResolutionLoops",
+      "_private.ResolutionLoops.0.Q478.Res.Glue.FibreNerve.route._unsafe_rec",
+      "definition"
+    ],
+    [
+      "ResolutionLoops",
+      "_private.ResolutionLoops.0.Q478.Res.Glue.FibreNerve.along._unsafe_rec",
+      "definition"
+    ],
+    [
+      "ResolutionLoops",
+      "_private.ResolutionLoops.0.Q478.Res.Glue.FibreNerve.Walk.map._unsafe_rec",
+      "definition"
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.GodAction",
+      "OAI.NumberTheory.Transcendence.CxSh.toStep._unsafe_rec",
+      "definition"
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Kahler.CupOp",
+      "OAI.NumberTheory.Transcendence.CupOp.powMul._unsafe_rec",
+      "definition"
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Contract",
+      "OAI.NumberTheory.Transcendence.Diff.eval._unsafe_rec",
+      "definition"
+    ],
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.ResidueRow",
+      "_private.OAI.NumberTheory.Transcendence.Geo.Log.ResidueRow.0.OAI.NumberTheory.Transcendence.LogResidue.extract._unsafe_rec",
+      "definition"
+    ],
+    [
+      "TestHigher52TopCut",
+      "Positive.Active.Deng.Higher52.hdDiff._unsafe_rec",
+      "definition"
+    ],
+    [
+      "TestCurveUpper45",
+      "Positive.Active.Deng.SatSingular.Surface44.stripBound._unsafe_rec",
+      "definition"
+    ],
+    [
+      "TestSurfaceRR45",
+      "Positive.Active.Deng.SatSingular.SurfaceRR45.sliceSum._unsafe_rec",
+      "definition"
+    ],
+    [
+      "TestStrict46Tower",
+      "Positive.TheoremSix.Isolated.Strict46.Stage.tower._unsafe_rec",
+      "definition"
+    ],
+    [
+      "TestProjective48Iteration",
+      "Positive.Whole.AtlasAction.ArithmeticStage.tower._unsafe_rec",
+      "definition"
+    ]
+  ]
+}

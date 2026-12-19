@@ -1,0 +1,177 @@
+{
+  "anchors": 24,
+  "flags": [
+    "-DwarningAsError=true",
+    "-j1",
+    "-s65536"
+  ],
+  "identical": 15,
+  "modules": 15,
+  "records": [
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "Q478HodgeAssembly",
+      "object_sha256": "34cf02496134c6e08a0d3924dc7813ea92869dead5c27caf597bcedd8a2a577d",
+      "rebuilt_sha256": "34cf02496134c6e08a0d3924dc7813ea92869dead5c27caf597bcedd8a2a577d",
+      "seconds": 18.49,
+      "source_sha256": "1623d9892a783004fce2e9e23d744b58465e07cb7d3380f5ed27c15e5b881e15",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "9e199eb608fc8f04c0edcabb854f580eb6d34e6752a15e3bd77bd94512334ab6",
+      "module": "TestGrowth55Hypothesis",
+      "object_sha256": "0a1c4005ff03d5f686d763825a096619d96e348762dfa31144b06d5fd7ae170f",
+      "rebuilt_sha256": "0a1c4005ff03d5f686d763825a096619d96e348762dfa31144b06d5fd7ae170f",
+      "seconds": 31.06,
+      "source_sha256": "c353fdd2d583777cde851de70dd69fb6b69746b935f23ab364c7c9b8fbc9c497",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "9504a5e5ebeb185f3f2f8a775cf69298ba93a0f805c42f7ef8d6ae428f1b3e5f",
+      "module": "TestPower60Enumeration",
+      "object_sha256": "b88557e6ea5540b2c63d53be1e17141a3e714e880ec6ffa22e0cc6841b5237aa",
+      "rebuilt_sha256": "b88557e6ea5540b2c63d53be1e17141a3e714e880ec6ffa22e0cc6841b5237aa",
+      "seconds": 30.06,
+      "source_sha256": "ac21ef1c973017b3b9b4f3339853fea0cda3dbec91994616e5797fec54ebb894",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "TestSeven56",
+      "object_sha256": "4158b5ace4595aa384efaabd00eff67f72c90421def1924ba8e6ab100919870f",
+      "rebuilt_sha256": "4158b5ace4595aa384efaabd00eff67f72c90421def1924ba8e6ab100919870f",
+      "seconds": 35.39,
+      "source_sha256": "971f6c539be69fe727903fb54a0712faa345c960907be2494e6d759e40aaa7c8",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "TestSeven56Min",
+      "object_sha256": "973902983ee10ec49ad6b8656e008703637b95b95af577d90d5454daa23b2837",
+      "rebuilt_sha256": "973902983ee10ec49ad6b8656e008703637b95b95af577d90d5454daa23b2837",
+      "seconds": 29.09,
+      "source_sha256": "0fe8b47bf5f6461354b6ef83d38ead08dcb9ccfb138f757dc1a76c3532f89b26",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "819688f7a771c39a245694bf34ad714a17c23c41379fdc857fa1188aa54a2aa7",
+      "module": "TestWeak60Enumeration",
+      "object_sha256": "6002a67dc2abfb6e72105313516f066aeabe0d481f451b3aa03c67292f8175f3",
+      "rebuilt_sha256": "6002a67dc2abfb6e72105313516f066aeabe0d481f451b3aa03c67292f8175f3",
+      "seconds": 33.42,
+      "source_sha256": "5551741565a7d80b9f66662a422e94f3ad8e114e68cf2ceb224366850d2381d8",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "73025a9d16527e1a146d2a64173b0707343d145d229555dbfc3e82d63df18808",
+      "module": "TestWeak60Equivalence",
+      "object_sha256": "bb6e0e0465a28262c39b1ffaa8618a0dd3dbd93cda33cd91dc7156695f371e7c",
+      "rebuilt_sha256": "bb6e0e0465a28262c39b1ffaa8618a0dd3dbd93cda33cd91dc7156695f371e7c",
+      "seconds": 29.34,
+      "source_sha256": "9fdca35956cd8aa16ed126165c26354c3d01201666891c182079311ceb1b76da",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "ccf09e869bf751ee5f148633b61d04e5fab3f3cf92955140ebcc9f743a903514",
+      "module": "TestWeak60Period",
+      "object_sha256": "fecaa93dc04fc6e93e9c27a6385d4272a5338176b1e09bb0cedcfa76b6df9109",
+      "rebuilt_sha256": "fecaa93dc04fc6e93e9c27a6385d4272a5338176b1e09bb0cedcfa76b6df9109",
+      "seconds": 23.59,
+      "source_sha256": "0ebbed9527d47da992bb80566584f14ca301f6193a2cd989638db87ee2336240",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "f5e82d3b35f43caa5c7a1800e602d8cb2c7f751ab54e932ff62cd9f4c8b9e0e2",
+      "module": "TestWeak60Resolution",
+      "object_sha256": "601cd23c928c5ce382be88d2f6a5a2c5f626222df5e19f9edc79e344fbf3a688",
+      "rebuilt_sha256": "601cd23c928c5ce382be88d2f6a5a2c5f626222df5e19f9edc79e344fbf3a688",
+      "seconds": 27.46,
+      "source_sha256": "5986791ed3c58367e2edb025cddb894fa3c930404f3eff6ce8552157a5c09930",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "cd365d7c0722e980f74255bdda9ac2f83ea75f3bff3ee859e341c79489dc1ce5",
+      "module": "TestWhole43Lemma",
+      "object_sha256": "bf435e4f8b990b1df8963dd0d9853ab6e8f00265257abfe8c1581132a77aa8ac",
+      "rebuilt_sha256": "bf435e4f8b990b1df8963dd0d9853ab6e8f00265257abfe8c1581132a77aa8ac",
+      "seconds": 31.01,
+      "source_sha256": "88690cf405b24e78698a40f2cab9ba5e7a533dc0b560c29299b8c9da1e9c52a4",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "488c60af573319d844cbd5b9305e6cfeb94cef575cc5240c11e50ce08600eaf4",
+      "module": "TwelveJoint",
+      "object_sha256": "9b50345d9c5d019b961e9bd45dbf322b0e834b22cb3a4cd6310ffb49383977a2",
+      "rebuilt_sha256": "9b50345d9c5d019b961e9bd45dbf322b0e834b22cb3a4cd6310ffb49383977a2",
+      "seconds": 22.08,
+      "source_sha256": "a85e6787eb76f9b458ee9c25b384b56c772b4d21ef4d7f7621cb104595b2d91f",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "TwelvePeriodStack",
+      "object_sha256": "41e4656e670f95c3da8d9402af0de41e86d1015f880872f890628d0988276572",
+      "rebuilt_sha256": "41e4656e670f95c3da8d9402af0de41e86d1015f880872f890628d0988276572",
+      "seconds": 39.03,
+      "source_sha256": "a235afdf34582a488193400baf9079150b6ea9edef4d492fdb637af2c5a3f155",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "3dab7a1814b4d8839de0041ff6acbbcf8882fe67e042af2625d677ca6626b704",
+      "module": "WholeDetEnumeration",
+      "object_sha256": "7b7898216630268a515b36ed8bd6567e861ea635f6ba9cc7a8fc95bd708e5770",
+      "rebuilt_sha256": "7b7898216630268a515b36ed8bd6567e861ea635f6ba9cc7a8fc95bd708e5770",
+      "seconds": 22.33,
+      "source_sha256": "62e51fb068a156531e9aa449597dfeafdcb8ffb920e90d1b1f8486a9d6f89bb4",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "2daa7cee611d1a8fcf17f6c83f95c69d3d77444a3cf5ce6438212f2553b4b422",
+      "module": "WholeHypothesisCut",
+      "object_sha256": "2c64ae6bb6b97d64ea2aae5f6059f5d29a7d8955311febdb3af5b63d24991bf3",
+      "rebuilt_sha256": "2c64ae6bb6b97d64ea2aae5f6059f5d29a7d8955311febdb3af5b63d24991bf3",
+      "seconds": 410.3,
+      "source_sha256": "d697388fe4ba39d409128f696210ce15ec0762158ba3478ec66b86955cb6f91d",
+      "warnings": 0
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "log": "4ebbcd950aceb33d559f69e3155a7c49487d2d4b6f98e9c45286b360c1d2c01e",
+      "module": "WholeTheoremThree",
+      "object_sha256": "6fcbc9410d1b7c4804cf4d0ff6dde8ceccc3899ce2a010c6167de37c446242ea",
+      "rebuilt_sha256": "6fcbc9410d1b7c4804cf4d0ff6dde8ceccc3899ce2a010c6167de37c446242ea",
+      "seconds": 20.51,
+      "source_sha256": "efbc83b6a815853420251976ca65106fb43a6b9b4e2346fa54dcc5b832c0bf57",
+      "warnings": 0
+    }
+  ]
+}

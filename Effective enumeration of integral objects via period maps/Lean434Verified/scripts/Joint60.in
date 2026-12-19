@@ -1,0 +1,35 @@
+open Lean Elab Command
+set_option maxHeartbeats 0
+
+-- A single environment, not a fresh-kernel replay of the frozen baseline.
+run_cmd do
+  let env ← getEnv
+  let kind := fun (c : ConstantInfo) => match c with
+    | .thmInfo _ => "theorem"
+    | .axiomInfo _ => "axiom"
+    | .defnInfo _ => "definition"
+    | .opaqueInfo _ => "opaque"
+    | .inductInfo _ => "inductive"
+    | .ctorInfo _ => "constructor"
+    | .recInfo _ => "recursor"
+    | .quotInfo _ => "quotient"
+  for m in env.header.moduleNames do
+    IO.println s!"PATH\t{m}\t{← findOLean m}"
+  for line in ← IO.FS.lines "all.txt" do
+    let m := line.toName
+    let some idx := env.getModuleIdx? m | throwError "missing new module {m}"
+    let md := env.header.moduleData[idx.toNat]!
+    unless md.constNames.size == md.constants.size do throwError "bad module data {m}"
+    IO.println s!"NEW\t{m}\t{md.constNames.size}"
+    for n in md.constNames, c in md.constants do
+      let some actual := env.find? n | throwError "missing declaration {m} {n}"
+      unless n == c.name && kind c == kind actual && c.type == actual.type &&
+          c.levelParams == actual.levelParams && c.value? true == actual.value? true &&
+          c.isUnsafe == actual.isUnsafe && c.isPartial == actual.isPartial do
+        throwError "conflicting declaration {m} {n}"
+      let deps ← collectAxioms n
+      unless deps.all (fun a => #[``propext, ``Classical.choice, ``Quot.sound].contains a) do
+        throwError "unapproved dependency for {n}: {deps}"
+      let axs := String.intercalate "," (deps.toList.map toString)
+      IO.println s!"DECL\t{m}\t{n}\t{isPrivateName n}\t{n.isInternal}\t{c.isUnsafe}\t{c.isPartial}\t{kind c}\t{axs}"
+  IO.println "JOINT_DONE"

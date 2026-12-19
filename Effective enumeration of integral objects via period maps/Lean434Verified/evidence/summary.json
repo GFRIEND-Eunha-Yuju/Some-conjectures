@@ -1,0 +1,92 @@
+{
+  "audit": {
+    "additional_dependency_modules": 150,
+    "anchors": 24,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_rows": 57100,
+    "modules": 2947,
+    "nonstandard_axioms": 0,
+    "skipped_theorems": 0,
+    "theorem_rows": 38020,
+    "unique_names": 57037,
+    "unique_theorems": 37957,
+    "unsafe_rec_helpers": 41
+  },
+  "baseline_source_pin": "59a69a9d9c76fa0d455c9c766109d64bde25073d6804796ca4c6c9bcfcdd5343",
+  "extension": {
+    "accepted": {
+      "run02": 2,
+      "run04": 24,
+      "run1": 273,
+      "seal01": 2,
+      "sprintB": 38,
+      "sprintC": 73,
+      "sprintE": 56,
+      "sprintF": 223
+    },
+    "sources": 691,
+    "warningAsError": true
+  },
+  "kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "conflicting_declarations": 0,
+    "declaration_rows": 50861,
+    "invocations": 1,
+    "late_dependency_modules": 2,
+    "modules": 2797,
+    "overlap": {
+      "external": 8,
+      "project": 57
+    },
+    "pass_records": 2797,
+    "preloaded_external": 13320,
+    "skipped_theorems": 0,
+    "theorem_rows": 33408,
+    "unique_names": 50802,
+    "unique_theorems": 33349,
+    "unresolved_imports": 0,
+    "unsafe_rec_helpers": 37
+  },
+  "project": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_rows": 50796,
+    "modules": 2795,
+    "skipped_theorems": 0,
+    "theorem_rows": 33370,
+    "unique_names": 50737,
+    "unique_theorems": 33311,
+    "unsafe_rec_helpers": 37
+  },
+  "sha256": {
+    "Joint60.lean": "b7feb711095d115aafcb004619e7308fa777808c75527bf7d7349714a35d777b",
+    "anchors.txt": "09b0a7fc1a6f5b772a8cdb5a1c8543960888b4847d0847bb5edf033a433d112e",
+    "audit01/Audit60.lean.log": "7173f75638f35e07f26c3f3b5dcb905ce65e7461b838206828827d19ff4e51d0",
+    "audit01/Inventory60.lean.log": "e3e511b9e8dc46bed2f4fa63215c06adb2fb5d2b98033f8d4aa50febddf56004",
+    "audit01/stats.json": "e0d2df549e51929b87a8720384c0897bcc5dee60bb1b47b9796212976a4785b8",
+    "delivered.json": "6440862c37960221cde2193f13b175950e907ad4bc2dd61a9560bf35582883ca",
+    "extension.txt": "b5ce47c00fab42b40e97a56d0c9abd3cee3edc19a843fa3f62ae99fae4487ff4",
+    "imports.tsv": "4d71d49630a33611273469f8a3172f7bfab5da0b92f44f438f0b92e332d4911c",
+    "modules.txt": "45748b85d1bcc687c04296aa65143c284125f5724a2037ad395d58f327b6b573",
+    "names.tsv": "a5f61d65bd810322b78266741c5535e967188267a0352ef08fe289cbcb846f52",
+    "origins01/Origins60.lean": "f65a538a115d06d6f249044ce03ab4c46d312c13e97c311ad56fa23546a544f0",
+    "origins01/origins.log": "ade93832e88e24b55dabb844d8ead4a37257dc5d728b5b5e60174b897ee00ac1",
+    "replay.log": "a33eae3213e34c07d66af0b63e204e1fb49e4e0d57b5e5599efed2aeb9f65d4f",
+    "replay1.run": "e52c740186f63d16ee5a7b3063a3d90d5b51d7fe5f028d898339012d40bfe501",
+    "resolved.tsv": "842e90cf50b8509825e19b5b3b1fcbd6cd051c5fc7fc85e355c3cfefcc8f893f",
+    "validate60.py": "7e5b1f73f5b22928e9e1ba0e0195e61b97c54b4fda97ae477c79fc2b9907e08a"
+  },
+  "status": "pass",
+  "time": "2026-12-19T11:17:55+08:00"
+}

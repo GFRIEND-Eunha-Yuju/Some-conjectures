@@ -1,0 +1,8 @@
+No OAI Git metadata; checking the pinned source snapshot by content.
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+Checked mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 and 7 compiled package paths.
+Checked 2057 OAI sources, 4828 edges, 920 distinct external imports. Acyclic and OAI-closed.
+Building OAI.NumberTheory.Transcendence.Basic
+Building OAI.NumberTheory.Transcendence.Eff.Coefficients
+Built 2 OAI modules. Library: lib/lean under --build-dir.

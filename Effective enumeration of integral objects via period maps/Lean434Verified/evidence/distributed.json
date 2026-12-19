@@ -1,0 +1,200 @@
+{
+  "DistriLake": "3e58f2f0c2ec7a4b16c3b2b0f0ae7a17a6784123",
+  "batches": {
+    "P60T": {
+      "broadcasts": 60,
+      "compiler_slots": {
+        "1": 10,
+        "2": 11,
+        "3": 9
+      },
+      "count": 30,
+      "cross": 23,
+      "expected_build_maps": 6902,
+      "failures": 0,
+      "independent_reader": {
+        "compared": 30,
+        "decls": 308,
+        "public": 111,
+        "theorems": 223
+      },
+      "mapped": 6902,
+      "owners": {
+        "TestPower60AmbientWedge": 1,
+        "TestPower60AmbientWedgeForms": 1,
+        "TestPower60BranchDim": 2,
+        "TestPower60BranchForm": 1,
+        "TestPower60BranchPair": 2,
+        "TestPower60BranchPrepared": 2,
+        "TestPower60BranchRootCover": 1,
+        "TestPower60BranchRoots": 2,
+        "TestPower60BranchTower": 2,
+        "TestPower60Cyclic": 3,
+        "TestPower60CyclicCover": 1,
+        "TestPower60CyclicDescent": 2,
+        "TestPower60CyclicGlue": 3,
+        "TestPower60CyclicLocal": 3,
+        "TestPower60Single": 3,
+        "TestPower60Torsion": 3,
+        "TestPower60TorsionCover": 1,
+        "TestTop60Axis": 3,
+        "TestTop60Bridge": 3,
+        "TestTop60Canonical": 1,
+        "TestTop60Cartier": 3,
+        "TestTop60Chart": 2,
+        "TestTop60Compare": 2,
+        "TestTop60Div": 2,
+        "TestTop60Equations": 2,
+        "TestTop60Log": 1,
+        "TestTop60Pole": 3,
+        "TestTop60Regular": 1,
+        "TestTop60Transfer": 2,
+        "TestTop60Wedge": 1
+      },
+      "receipt_sha256": "26e06b474724ec616926e859fb1b1e746ef5629678e5552b2ad6efe8c3019358",
+      "supplement_files_expected": 2408,
+      "supplement_files_mapped": 2408,
+      "trace_sha256": "9e8eb2f69f5766b69d1be395455e62795d807ee91f3508600c1e733ca0afccd5",
+      "warnings": []
+    },
+    "P60W": {
+      "broadcasts": 60,
+      "compiler_slots": {
+        "1": 11,
+        "2": 12,
+        "3": 7
+      },
+      "count": 30,
+      "cross": 24,
+      "expected_build_maps": 8370,
+      "failures": 0,
+      "independent_reader": {
+        "compared": 30,
+        "decls": 212,
+        "public": 119,
+        "theorems": 168
+      },
+      "mapped": 8370,
+      "owners": {
+        "TestPower60BranchEndpoint": 2,
+        "TestPower60BranchIterate": 1,
+        "TestPower60BranchPropagate": 1,
+        "TestPower60BranchSelected": 1,
+        "TestPower60BranchSurvive": 2,
+        "TestPower60BranchVanish": 1,
+        "TestPower60Component": 2,
+        "TestPower60ComponentCover": 1,
+        "TestPower60ComponentPole": 3,
+        "TestPower60FieldTracePole": 3,
+        "TestPower60FieldTracePoleChart": 3,
+        "TestPower60FieldTracePoleCohom": 1,
+        "TestPower60FieldTracePoleDescent": 1,
+        "TestPower60FieldTracePoleRegular": 1,
+        "TestPower60FieldTracePoleSNC": 1,
+        "TestPower60FieldTracePoleSheaf": 1,
+        "TestPower60RamifyRootAdapted": 2,
+        "TestPower60RamifyRootCorrection": 3,
+        "TestPower60RamifyRootLocal": 3,
+        "TestPower60RamifyRootWedge": 2,
+        "TestPower60SingleCorrection": 3,
+        "TestPower60TorsionEtale": 1,
+        "TestPower60TorsionWedge": 3,
+        "TestTop60AdjChart": 2,
+        "TestTop60AdjDet": 2,
+        "TestTop60AdjExterior": 2,
+        "TestTop60AdjGlue": 2,
+        "TestTop60AdjModel": 2,
+        "TestTop60AdjRegular": 2,
+        "TestTop60AdjStalk": 2
+      },
+      "receipt_sha256": "162354c727e5a484fd43b84bc7ac0dd2f5bbaffc05d1e71fe532ca698c652a94",
+      "supplement_files_expected": 1996,
+      "supplement_files_mapped": 1996,
+      "trace_sha256": "14d35ac32e5e37747e770e4a2f0847da805af6382ed1e5b002688b62388f45b8",
+      "warnings": []
+    },
+    "P60X": {
+      "batch": "P60X",
+      "graph_sha256": "4790988bebaf111773bb21e04844c4044c34b12e5e3f01519ae2ebad01076f8b",
+      "joint": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "exports": 60,
+        "rc": 0,
+        "remote_outputs": 7,
+        "tracked_maps_expected": 1361,
+        "tracked_maps_observed": 1361
+      },
+      "limits": {
+        "cache_input_keys_differ": true,
+        "formal_acceptance": false,
+        "full_source_identity": false,
+        "independent_kernel_replay": false,
+        "older_pm_differences": 3,
+        "project_closure": 661,
+        "project_graph": 691,
+        "reused": 651,
+        "reused_source_differences": 7
+      },
+      "native_p2p": {
+        "broadcasts": 10,
+        "compiled_by_peer": [
+          7,
+          3
+        ],
+        "complete_process_frames": 10,
+        "cross_peer_body_edges": 1,
+        "internal_edges": 8,
+        "ir_pairs": 410,
+        "peers": 2,
+        "profile_check_build_collect_rc": 0,
+        "same_sha256_files": 40,
+        "unique": 10,
+        "weighted": false
+      },
+      "owners": {
+        "Q478HodgeAssembly": 1,
+        "TestPower60Enumeration": 1,
+        "TestWeak60Birational": 2,
+        "TestWeak60Chow": 1,
+        "TestWeak60Enumeration": 1,
+        "TestWeak60Equivalence": 1,
+        "TestWeak60Period": 1,
+        "TestWeak60Resolution": 1,
+        "TestWhole43Hodge": 2,
+        "TestWhole43Lemma": 2
+      },
+      "readback": {
+        "byte_equal_to_dev_objects": 0,
+        "corrected_rc": 0,
+        "hosts": 4,
+        "initial_reader_rejected": true,
+        "matching_declaration_rows": 100,
+        "objects_each": 10
+      },
+      "roots": [
+        "TestWeak60Enumeration",
+        "TestWeak60Equivalence",
+        "TestWhole43Lemma"
+      ],
+      "scope": "freeze09_incremental_only",
+      "sha256": {
+        "artifact_manifest": "94f420d86338d73c55e61e0532fc7e6e29f86ea48280c84241f40b2c4933f108",
+        "joint_log": "1a3f6118a0c981dd63bdd64c6803f2d9d3ee560139f84e2f61b2a5ced2ce0cc4",
+        "trace": "eab3416a551d3b849a89cdd0e27b3241640484740b2ee30d1075812b2d82b462"
+      },
+      "status": "pass_with_reuse_limits",
+      "tool": {
+        "commit": "3e58f2f0c2ec7a4b16c3b2b0f0ae7a17a6784123",
+        "lean": "4.34.1",
+        "name": "ScienceGradient DistriLake",
+        "sha256": "9aa0780fa8ee60e52b715e4742ec9a0b4ee5ea33d1f4d65d6eb6a55d3a61a0c6"
+      }
+    }
+  },
+  "peers": 4,
+  "use": "incremental verification only; excluded from release acceptance"
+}

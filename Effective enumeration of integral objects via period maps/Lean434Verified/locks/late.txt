@@ -1,0 +1,2 @@
+OAI.NumberTheory.Transcendence.Geo.Deligne.MixedLog
+OAI.NumberTheory.Transcendence.Geo.Deligne.MixedAssembly

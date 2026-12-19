@@ -1,0 +1,33 @@
+Lean and Lake release (Linux x86_64)
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+lean-4.34.1-linux.tar.zst 47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4
+lib/lean/libLake_shared.so ef0eb8942cd68ffb61ae573850a7181f70860580959e296c6e1a0e31ec50a38a release match
+lib/lean/libleanshared.so 6b30cc963d065fc9d2f87f7e9cbe0682b23000ae5425bccd769c5d477fa74f13 release match
+bin/lean e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550 release match
+bin/lake 6f53827dab18010d6c690d14c8401cacabc1db958edb3552a877ed4cf1dd995d release match
+mathlib4 and Lake packages: HEAD, tree, clean status, manifest pin
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 efa132418a56d0e38c56cc412a06df22178dac5c clean, pinned
+plausible 118aa17ee84656b8bd727fef7c458ee8c833385c 65aa28b2b3ba59d49736535935e4190f835b6ebc clean, pinned
+LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707 04caafd1f6cc74938c7ad7d67a718c5104d5c95a clean, pinned
+importGraph e928b72544873815af278d38681b31c0293588e3 92d47162cff41653a118b5fe376ab1428bd2e623 clean, pinned
+proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5 1a37533eb21ffa2595b3b782cd3a4909110a872c clean, pinned
+aesop 355695d523e41d0554926416cba2a2b3544fbbc9 141698829a678f60c8a7fd0e54f9493ad05b986c clean, pinned
+Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259 c43f2cecf2a68cb6ef836660ec4d276ab5f9dcb4 clean, pinned
+batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2 d6c196fbbaafd91f64547af4d95a36bd17d50c38 clean, pinned
+Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204 6357519cce94feba4126121f34ea73cfdefc9b72 clean, pinned
+mathlib4/lean-toolchain d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b
+mathlib4/lakefile.lean 274e720ccc7dbabeb9fbf362290dc7e5ed2c5175fbade0ef20cc19b1331affaf
+mathlib4/lake-manifest.json 8f67b2cf24143ac091cdb425e886c2164b2fc2d6fbccd6db9454b697f9541a67
+openai/math lean/lean-toolchain d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b matches Git blob ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5
+openai/math lean/lake-manifest.json b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168 matches Git blob 96a8aea368379c8c445bd622c6b98fde7659f45e
+openai/math lean/LICENSE c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4 matches Git blob 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64
+Archive check: sparse extraction plus a complete OAI subtree
+original archive SHA-256: 44cc2a1789f4d90c6ae1466eb9c78f1730d80d5b44604f84759fea525ee88b73
+excluded umbrella SHA-256: 4bf38fecda70abce4198fa096c5ddee320ea5512281ed074ccc2ccc89f871259
+archive comment 0a7d702ba75db81ba09de7600adeefcd637588c1
+other files under lean/: ['lean/LICENSE', 'lean/lake-manifest.json', 'lean/lean-toolchain']
+archive/extracted bytes and SHA-256 agree for 2057 selected files + 1 excluded umbrella.
+archives files: 210925 trees without direct blobs: 66
+archive actual complete subtree: 544a724ef26a588fb94664d82be9171941f72e35
+PASS: release files, repository pins, source manifests and complete archive tree.

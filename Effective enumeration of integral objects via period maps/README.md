@@ -1,5 +1,19 @@
 # Q478 · Effective enumeration of integral objects via period maps
 
+## Lean 4.34.1 联合核验版 · 2026-12-19
+
+[论文 PDF](paper.pdf) · [源码与定理入口](Lean434Verified/README.md) · [逐节对应与假设](Lean434Verified/FIDELITY.md) · [公理及签名](Lean434Verified/evidence/signatures.txt) · [验收报告](Lean434Verified/evidence/summary.json) · [复现步骤](Lean434Verified/REPRODUCE.md)
+
+新版位于 `Lean434Verified/`，与下方旧版独立。定理 5.1、6.1 的归约保留假设 2.1，算术实例化另列。形式化证明的是同一部分递归程序在满足前提的有限输入上停机、无重无漏地列出同构类并计数，不要求把周期映射或解消作为程序输入。
+
+- [联合内核回放](Lean434Verified/evidence/replay.log)：2,795 个项目模块和 2 个依赖模块，50,861 条声明记录，零定理跳过、零冲突。
+- [声明审计](Lean434Verified/evidence/declarations.tsv)：含另 150 个依赖模块，共 57,100 条记录。仅使用 `propext`、`Classical.choice`、`Quot.sound`。
+- [DistriLake 增量验证](Lean434Verified/evidence/distributed.json)覆盖 70 个模块。四台服务器核对了同一份[发布清单](Lean434Verified/SHA256SUMS)，不是四次全量冷构建。
+
+## 历史版本 `Lean/`
+
+以下是 2026-12-15 的交接记录，其中的待办、版本和校验清单仅适用于旧目录。请勿混用两版 `.olean`。
+
 [论文PDF](paper.pdf) · [逐节覆盖与核验记录](Lean/README.md) · [相对核验版的源码变化](changes.txt)
 
 ## 交接说明 · 2026-12-15

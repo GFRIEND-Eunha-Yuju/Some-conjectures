@@ -1,0 +1,20 @@
+{
+  "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+  "DistriLake": "3e58f2f0c2ec7a4b16c3b2b0f0ae7a17a6784123",
+  "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+  "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+  "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+  "baseline_oai_inventory_sha256": "5869a1b041b777819fcfb93bbe8d1a3c2d99bbfc36a62de43b0180e690bbd51b",
+  "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+  "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+  "lake_manifest": "8f67b2cf24143ac091cdb425e886c2164b2fc2d6fbccd6db9454b697f9541a67",
+  "lean": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "oai_lake_manifest_sha256": "b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168",
+  "oai_selection_sha256": "d08aa3f367c906307eacec925a9effe575db8ee72ed936cb1812ff71683929f8",
+  "openai_math": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "paper": "846b13f23c0eaf4ed5303e6f6726056718a91dfd",
+  "paper_pdf_sha256": "ffd873a4b406c4c0199d6e199486d845e31e50db68fad140395994fd6ae8392a",
+  "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+  "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+}

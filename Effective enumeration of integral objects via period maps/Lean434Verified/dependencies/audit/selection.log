@@ -1,0 +1,17 @@
+Distinct OAI modules in the effective library: 2057
+Object inventory by source batch: [1, 4, 15, 32, 100, 1905]
+Lean --deps-json --stdin: parsed 2057 headers, 2042 in module mode
+Distinct external imports by namespace: {'Init': 1, 'Lean': 12, 'Mathlib': 907}
+Distinct internal edges: 4828 root modules: 51 leaves: 173
+Longest dependency chain (nodes): 35
+Small two-file smoke candidates:
+1244 OAI.NumberTheory.Transcendence.Eff.Coefficients ['OAI.NumberTheory.Transcendence.Basic']
+2255 OAI.NumberTheory.ABC.Polar.Repeat ['OAI.NumberTheory.ABC.Polar.Moments']
+2524 OAI.NumberTheory.ABC.Rational.Base ['OAI.NumberTheory.ABC.Basic']
+3060 OAI.NumberTheory.ABC.Seed ['OAI.NumberTheory.ABC.Scale']
+3379 OAI.NumberTheory.EffectiveVojta.Obstruction.ProbeParameters ['OAI.NumberTheory.ABC.Scale']
+OAI.NumberTheory.Transcendence.Geo.Deligne.MixedLog closure: 275
+Total selected source bytes: 19015522
+674d7cbbd5dd529232e8e8ad60eb3be5938398f91aaee0750167c48ab0ee8997 modules.txt
+d08aa3f367c906307eacec925a9effe575db8ee72ed936cb1812ff71683929f8 sources.sha256
+PASS: no missing OAI imports, no cycles.

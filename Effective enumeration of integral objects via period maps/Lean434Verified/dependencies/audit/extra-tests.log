@@ -1,0 +1,10 @@
+PASS: all ten files from the two-module build equal their recorded hashes and reference bytes.
+Checked mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 and 7 compiled package paths.
+Checked 2057 OAI sources, 4828 edges, 920 distinct external imports. Acyclic and OAI-closed.
+PASS: scheduler-only simulation (1 workers), 2057 unique nodes, every dependency finished first. No compilation.
+PASS: scheduler-only simulation (3 workers), 2057 unique nodes, every dependency finished first. No compilation.
+PASS: rejected one-byte change to modules.txt
+PASS: rejected one-byte change to sources.sha256
+PASS: rejected one-byte change to the first selected OAI source in a temporary snapshot
+PASS: rejected nonempty output directory
+PASS: rejected output directory equal to the source root

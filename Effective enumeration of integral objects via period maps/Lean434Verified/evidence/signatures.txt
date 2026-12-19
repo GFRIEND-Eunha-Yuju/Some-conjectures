@@ -1,0 +1,162 @@
+Positive.Whole.HypothesisCut.hypothesis21_iff_cutsTarget : Positive.Whole.HypothesisCut.Hypothesis21 ↔
+  ∃ g, Partrec g ∧ Q478.External.CutsTarget g
+'Positive.Whole.HypothesisCut.hypothesis21_iff_cutsTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Positive.Whole.HypothesisCut.checked_hypothesis21 : Positive.Whole.HypothesisCut.Hypothesis21
+'Positive.Whole.HypothesisCut.checked_hypothesis21' depends on axioms: [propext, Classical.choice, Quot.sound]
+Positive.Whole.theorem_3_2 : ∃ g,
+  Partrec g ∧
+    Partrec (Positive.Output.PlaceCount.count (Positive.Output.PlaceDecodeSearch.answers g)) ∧
+      Positive.Whole.EnumeratesWithCertificates g
+'Positive.Whole.theorem_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Positive.Whole.certificate_enumeration_of_cut : ∀
+  (cut :
+    OAI.NumberTheory.EffectiveVojta.Coeff × OAI.NumberTheory.EffectiveVojta.EqProjective →.
+      OAI.NumberTheory.EffectiveVojta.Poly),
+  Partrec cut →
+    Q478.External.CutsTarget cut →
+      ∃ g,
+        Partrec g ∧
+          Partrec (Positive.Output.PlaceCount.count (Positive.Output.PlaceDecodeSearch.answers g)) ∧
+            Positive.Whole.EnumeratesWithCertificates g
+'Positive.Whole.certificate_enumeration_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Positive.Whole43.compatible43 : ∀ {W V : Type} [inst : AddCommGroup W] [inst_1 : _root_.Module ℝ W]
+  [inst_2 : NormedAddCommGroup V] [inst_3 : NormedSpace ℂ V] [inst_4 : FiniteDimensional ℂ V]
+  {b : TensorProduct ℝ ℂ W ≃ₗ[ℂ] V} {S S₀ : AlgebraicGeometry.Scheme} {R : Bridge434.Cech.Atlas S}
+  {R₀ : Bridge434.Cech.Atlas S₀} {J : Positive.PathGeneration.ComplexAtlas R}
+  {J₀ : Positive.PathGeneration.ComplexAtlas R₀} {f : J.obj ⟶ J₀.obj} {D : Positive.Active.PeriodDomainInput.Data W}
+  {Γ : Subgroup (W ≃ₗ[ℝ] W)} [inst_5 : Countable ↥Γ] {hΓ : Γ ≤ Positive.PathGeneration.FlagIsometry.realIsometries D.Q}
+  (L : D.Lifts b Γ hΓ J₀.reduced) (F : Positive.Whole43.Family (↥Γ) W (Positive.Active.PureFrameTate.actual L) f),
+  Positive.Active.PureFrameGrading.Compatible b (↥Γ) F.U F.q
+'Positive.Whole43.compatible43' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Positive.Whole43.polarized43 : ∀ {W V G : Type} [inst : AddCommGroup W] [inst_1 : _root_.Module ℝ W]
+  [inst_2 : NormedAddCommGroup V] [inst_3 : NormedSpace ℂ V] [inst_4 : FiniteDimensional ℂ V]
+  {b : TensorProduct ℝ ℂ W ≃ₗ[ℂ] V} {S S₀ : AlgebraicGeometry.Scheme} {R : Bridge434.Cech.Atlas S}
+  {R₀ : Bridge434.Cech.Atlas S₀} {J : Positive.PathGeneration.ComplexAtlas R}
+  {J₀ : Positive.PathGeneration.ComplexAtlas R₀} {f : J.obj ⟶ J₀.obj} [inst_5 : Group G] [inst_6 : DistribMulAction G W]
+  [inst_7 : SMulCommClass G ℝ W] {M : OAI.NumberTheory.Transcendence.MumfordTate.H.VHS.Model V}
+  [inst_8 : MulAction G (OAI.NumberTheory.Transcendence.MumfordTate.H.VHS.Flag M)]
+  {L :
+    (x : AlgebraicGeometry.SFT.ratPt J₀.obj) →
+      Positive.PathGeneration.LiftGerm (OAI.NumberTheory.Transcendence.MumfordTate.H.VHS.Flag M) x}
+  (F : Positive.Whole43.Family G W L f) (H : Positive.Active.PureFrameGrading.Compatible b G F.U F.q),
+  Positive.Whole43.Polarized43 F H
+'Positive.Whole43.polarized43' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Positive.Whole.NormalModification.lemma41_43 : ∀ {S Z : AlgebraicGeometry.Scheme} {D : Bridge434.Cech.Atlas S}
+  {a : Z ⟶ D.U} {π : Z ⟶ AlgebraicGeometry.Sp ℂ} {b : AlgebraicGeometry.Sp ℂ ⟶ S} [inst : Bridge434.Cech.GroupoidLaws D]
+  [inst_1 : AlgebraicGeometry.IsSFT (CategoryTheory.Limits.pullback.fst b D.p)]
+  (e : CategoryTheory.CategoryStruct.comp π b = CategoryTheory.CategoryStruct.comp a D.p)
+  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Limits.pullback.lift π a e)]
+  (L : Positive.Active.RealLocalLift (Positive.Active.RelativeDiagonal.J₀ D b)) [inst_3 : AlgebraicGeometry.IsAffine Z]
+  [inst_4 : AlgebraicGeometry.LocallyOfFiniteType π] {A : Positive.Whole.AtlasAction D a π}
+  (N : Positive.Whole.NormalModification A), ∃ F, Positive.Whole43.Polarized43 F ⋯
+'Positive.Whole.NormalModification.lemma41_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Positive.Whole.lemma41_of_node43 : ∀ {S Z : AlgebraicGeometry.Scheme} {D : Bridge434.Cech.Atlas S} {a : Z ⟶ D.U}
+  {π : Z ⟶ AlgebraicGeometry.Sp ℂ} {b : AlgebraicGeometry.Sp ℂ ⟶ S} [inst : Bridge434.Cech.GroupoidLaws D]
+  [inst_1 : AlgebraicGeometry.IsSFT (CategoryTheory.Limits.pullback.fst b D.p)]
+  (e : CategoryTheory.CategoryStruct.comp π b = CategoryTheory.CategoryStruct.comp a D.p)
+  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Limits.pullback.lift π a e)]
+  (L : Positive.Active.RealLocalLift (Positive.Active.RelativeDiagonal.J₀ D b))
+  [AlgebraicGeometry.IsAffine (CategoryTheory.Limits.pullback b D.p)] [AlgebraicGeometry.IsReduced Z],
+  Positive.Whole.NodeSaturated D a π →
+    ∃ (x : AlgebraicGeometry.IsAffine Z) (x_1 : AlgebraicGeometry.LocallyOfFiniteType π),
+      ∃ A N,
+        N.O = AlgebraicGeometry.Scheme.Hom.smoothLocus π ∧
+          Bridge434.Cech.GroupoidLaws (N.complexGroupoid e) ∧ ∃ F, Positive.Whole43.Polarized43 F ⋯
+'Positive.Whole.lemma41_of_node43' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Positive.Whole.ConnectedCurve.proposition_4_2 : ∀ {S Z : AlgebraicGeometry.Scheme} {D : Bridge434.Cech.Atlas S}
+  [Bridge434.Cech.GroupoidLaws D] [AlgebraicGeometry.IsAffineHom D.p] [AlgebraicGeometry.LocallyOfFiniteType D.p]
+  [AlgebraicGeometry.QuasiCompact D.t] [AlgebraicGeometry.QuasiSeparated D.t] {K : IntermediateField ℚ ℂ}
+  [NumberField ↥K] {b : AlgebraicGeometry.Sp ↥K ⟶ S} (ρ : ↥K →+* ℂ)
+  [inst :
+    AlgebraicGeometry.IsSFT
+      (CategoryTheory.Limits.pullback.fst (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Sp.map ρ) b) D.p)]
+  (L :
+    Positive.Active.RealLocalLift
+      (Positive.Active.RelativeDiagonal.J₀ D (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Sp.map ρ) b)))
+  {z : Z ⟶ AlgebraicGeometry.Sp ↥K} {α : Z ⟶ D.U}
+  (e : CategoryTheory.CategoryStruct.comp z b = CategoryTheory.CategoryStruct.comp α D.p)
+  [AlgebraicGeometry.IsClosedImmersion (CategoryTheory.Limits.pullback.lift z α e)] [AlgebraicGeometry.IsReduced Z],
+  0 < topologicalKrullDim ↥Z → Positive.Whole.NodeSaturated D α z → Positive.Whole.HasNormalizedCertificate D α z
+'Positive.Whole.ConnectedCurve.proposition_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Positive.Whole.ConnectedCurve.enumeration_from_hypothesis : Positive.Whole.HypothesisCut.Hypothesis21 →
+  ∃ g,
+    Partrec g ∧
+      Partrec (Positive.Output.PlaceCount.count (Positive.Output.PlaceDecodeSearch.answers g)) ∧
+        Positive.Whole.EnumeratesWithCertificates g ∧
+          (Positive.Whole.EnumeratesWithLift g fun {D} {J} x => True) ∧
+            Positive.Whole.ConnectedCurve.EnumeratesAfterResolution g fun {R} =>
+              Positive.Whole.ConnectedCurve.isolatedLocus
+'Positive.Whole.ConnectedCurve.enumeration_from_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q478.Twelve.TwelveJoint.twelve_by_generic_period : Nat.card Q478.Twelve.TwelveGeneric.Classes = 12
+'Q478.Twelve.TwelveJoint.twelve_by_generic_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q478.Twelve.TwelvePeriodStack.twelve_by_period : Nat.card Q478.Twelve.TwelvePeriodStack.Classes = 12
+'Q478.Twelve.TwelvePeriodStack.twelve_by_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+OAI.NumberTheory.Transcendence.Geo.HodgeComparison.assembled : OAI.NumberTheory.Transcendence.Geo.HodgeComparison
+'OAI.NumberTheory.Transcendence.Geo.HodgeComparison.assembled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Positive.TheoremSix.Descent56.no_projective_obstruction : ¬Positive.TheoremSix.Descent56.ProjectiveObstruction
+'Positive.TheoremSix.Descent56.no_projective_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Positive.TheoremSix.Descent56.program_isolated_or_klt : ∀
+  {g : Positive.Output.PlaceRaw.Input →. Positive.Output.PlaceDecodeSearch.Reply},
+  Positive.Whole.EnumeratesWithCertificates g →
+    Positive.Whole.ConnectedCurve.EnumeratesAfterResolution g fun {R} => Positive.TheoremSix.Descent56.isolatedOrKlt
+'Positive.TheoremSix.Descent56.program_isolated_or_klt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Positive.TheoremSix.Descent56.effective_enumeration : Positive.Whole.HypothesisCut.Hypothesis21 →
+  ∃ g,
+    Partrec g ∧
+      Partrec (Positive.Output.PlaceCount.count (Positive.Output.PlaceDecodeSearch.answers g)) ∧
+        Positive.Whole.EnumeratesWithCertificates g ∧
+          (Positive.Whole.EnumeratesWithLift g fun {D} {J} x => True) ∧
+            (Positive.Whole.ConnectedCurve.EnumeratesAfterResolution g fun {R} =>
+                Positive.TheoremSix.Descent56.isolatedOrQuotient) ∧
+              Positive.Whole.ConnectedCurve.EnumeratesAfterResolution g fun {R} =>
+                Positive.TheoremSix.Descent56.isolatedOrKlt
+'Positive.TheoremSix.Descent56.effective_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+Positive.TheoremSix.Descent56.theorem_6_1 : Positive.Whole.HypothesisCut.Hypothesis21 →
+  ∃ g,
+    Partrec g ∧
+      Partrec (Positive.Output.PlaceCount.count (Positive.Output.PlaceDecodeSearch.answers g)) ∧
+        Positive.Whole.ConnectedCurve.EnumeratesAfterResolution g fun {R} => Positive.TheoremSix.Descent56.isolatedOrKlt
+'Positive.TheoremSix.Descent56.theorem_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Q478.Weak60.dominate : ∀ {X Y : AlgebraicGeometry.Scheme} [AlgebraicGeometry.IsAffine X]
+  (f : X ⟶ AlgebraicGeometry.Sp ℂ) [AlgebraicGeometry.LocallyOfFiniteType f] (p : Y ⟶ X) [AlgebraicGeometry.IsProper p],
+  AlgebraicGeometry.Scheme.BirationalOver p (CategoryTheory.CategoryStruct.id X) →
+    AlgebraicGeometry.Smooth (CategoryTheory.CategoryStruct.comp p f) →
+      ∃ U i,
+        AlgebraicGeometry.IsOpenImmersion i ∧
+          DenseRange ⇑i ∧ ∃ M a, M.Resolves i f (CategoryTheory.CategoryStruct.comp a p)
+'Q478.Weak60.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Q478.Weak60.WeakPeriod.toSeven : ∀ {R : Bridge434.Cech.Atlas (AlgebraicGeometry.Sp ℂ)} [AlgebraicGeometry.IsAffine R.U]
+  {J : Positive.PathGeneration.ComplexAtlas R}, Q478.Weak60.WeakPeriod J → Positive.Whole.Seven44.SevenPeriod J
+'Q478.Weak60.WeakPeriod.toSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Q478.Weak60.weak_iff_seven : ∀ {R : Bridge434.Cech.Atlas (AlgebraicGeometry.Sp ℂ)} [AlgebraicGeometry.IsAffine R.U]
+  (J : Positive.PathGeneration.ComplexAtlas R), Q478.Weak60.WeakPeriod J ↔ Positive.Whole.Seven44.SevenPeriod J
+'Q478.Weak60.weak_iff_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q478.Weak60.theorem_6_1_weak : Positive.Whole.HypothesisCut.Hypothesis21 →
+  ∃ g,
+    Partrec g ∧
+      Partrec (Positive.Output.PlaceCount.count (Positive.Output.PlaceDecodeSearch.answers g)) ∧
+        Q478.Weak60.EnumeratesWeak g fun {R} => Positive.TheoremSix.Descent56.isolatedOrKlt
+'Q478.Weak60.theorem_6_1_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q478.TheoremSeven.Seven56.theorem_7_1_complete : Q478.TheoremSeven.Seven56.TheoremSevenOne
+'Q478.TheoremSeven.Seven56.theorem_7_1_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q478.TheoremSeven.Seven56.minima : IsLeast {d | Q478.TheoremSeven.Seven56.Realized AlgebraicGeometry.IsReduced d} 2 ∧
+  IsLeast {d | Q478.TheoremSeven.Seven56.Realized Positive.nnNormal d} 3
+'Q478.TheoremSeven.Seven56.minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+Q478.TheoremSeven.Seven56.section_seven : Q478.TheoremSeven.Seven56.TheoremSevenOne ∧
+  Positive.Whole.Seven44.ReducedLowerBound ∧
+    Positive.Whole.Seven44.NormalLowerBound ∧
+      (IsLeast {d | Q478.TheoremSeven.Seven56.Realized AlgebraicGeometry.IsReduced d} 2 ∧
+          IsLeast {d | Q478.TheoremSeven.Seven56.Realized Positive.nnNormal d} 3) ∧
+        (IsLeast {d | Q478.TheoremSeven.Seven56.FailureDimension AlgebraicGeometry.IsReduced d} 2 ∧
+            IsLeast {d | Q478.TheoremSeven.Seven56.FailureDimension Positive.nnNormal d} 3) ∧
+          ∀ {k : Type} [inst : Field k] [IsAlgClosed k] {X Y : AlgebraicGeometry.SchFT k} (f : Y ⟶ X)
+            [AlgebraicGeometry.IsProper f.hom] {T : Type u_3} (period : AlgebraicGeometry.SFT.ratPt X → T),
+            (∀ (t : T), {y | period (AlgebraicGeometry.SFT.Hom.pt f y) = t}.Finite) →
+              AlgebraicGeometry.IsFinite f.hom ∧
+                (AlgebraicGeometry.IsReduced Y.X →
+                  Positive.nnNormal X.X →
+                    AlgebraicGeometry.Scheme.BirationalOver f.hom (CategoryTheory.CategoryStruct.id X.X) →
+                      CategoryTheory.IsIso f.hom)
+'Q478.TheoremSeven.Seven56.section_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
